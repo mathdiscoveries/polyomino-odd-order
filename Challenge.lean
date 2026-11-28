@@ -581,4 +581,145 @@ theorem corollaryA19_no_five_copy_tiling (P : Finset Cell) (hP : IsPolyomino P)
     ¬ IsTiling P a b t := by
   sorry
 
+/-! ## Order of a polyomino, Theorem 8 (search families), and Propositions 3–6
+
+Added in v2.0.0 alongside the original seven v1 statements (which are unchanged).
+Zero `by` tactic blocks appear in any definition. -/
+
+/-- `P` tiles some grid rectangle `R a b` with `k` congruent copies (`k ≥ 1`). -/
+def TilesRectangle (P : Finset Cell) (k : ℕ) : Prop :=
+  1 ≤ k ∧ ∃ (a b : ℤ) (t : Fin k → Finset Cell), IsTiling P a b t
+
+/-- The order of a polyomino `P` is the least positive integer `k` such that
+`k` congruent copies of `P` tile some rectangle. -/
+def HasOrder (P : Finset Cell) (k : ℕ) : Prop :=
+  TilesRectangle P k ∧ ∀ m : ℕ, TilesRectangle P m → k ≤ m
+
+/-- The 1×1 monomino `{(0, 0)}`. -/
+def monomino : Finset Cell := {(0, 0)}
+
+/-- The L-tromino `{(0, 0), (1, 0), (0, 1)}`. -/
+def lTromino : Finset Cell := {(0, 0), (1, 0), (0, 1)}
+
+/-- The 6-cell disconnected prototile from the paper's Section 1 check box. -/
+def discProto : Finset Cell :=
+  {(0, 0), (0, 1), (0, 3), (3, 0), (3, 1), (3, 3)}
+
+/-- The 5 congruent disconnected tiles partitioning `R 5 6` with the four corner
+cells in four distinct tiles. -/
+def discTiles : Fin 5 → Finset Cell :=
+  ![{(0, 0), (0, 1), (0, 3), (3, 0), (3, 1), (3, 3)},
+    {(0, 2), (0, 4), (0, 5), (3, 2), (3, 4), (3, 5)},
+    {(1, 0), (2, 0), (4, 0), (1, 3), (2, 3), (4, 3)},
+    {(1, 1), (2, 1), (4, 1), (1, 4), (2, 4), (4, 4)},
+    {(1, 2), (2, 2), (4, 2), (1, 5), (2, 5), (4, 5)}]
+
+/-- Tiling an arbitrary translated grid rectangle `[x₀, x₀ + a) × [y₀, y₀ + b)`
+is equivalent to tiling `R a b`. -/
+theorem tilesTranslatedRectangle_iff (P : Finset Cell) {k : ℕ} (x₀ y₀ a b : ℤ) :
+    (∃ t : Fin k → Finset Cell,
+      (∀ i, Congruent P (t i)) ∧
+      (∀ i j, i ≠ j → Disjoint (t i) (t j)) ∧
+      Finset.univ.biUnion t = Finset.Ico x₀ (x₀ + a) ×ˢ Finset.Ico y₀ (y₀ + b)) ↔
+    ∃ t : Fin k → Finset Cell, IsTiling P a b t := by
+  sorry
+
+/-- Every rectangular polyomino has order 1. -/
+theorem isRectangular_hasOrder_one (P : Finset Cell) (hP : IsPolyomino P)
+    (hr : IsRectangular P) : HasOrder P 1 := by
+  sorry
+
+/-- Every cell set of order 1 is rectangular. -/
+theorem isRectangular_of_hasOrder_one {P : Finset Cell} (h : HasOrder P 1) :
+    IsRectangular P := by
+  sorry
+
+/-- Stewart–Wormstein (1992) / Maltby (1994) consequence for order: no polyomino has order 3. -/
+theorem hasOrder_ne_three (P : Finset Cell) (hP : IsPolyomino P) : ¬ HasOrder P 3 := by
+  sorry
+
+/-- Corollary 67 (`cor:order`): no polyomino has order 5. -/
+theorem corollary67_no_polyomino_order_five (P : Finset Cell) (hP : IsPolyomino P) :
+    ¬ HasOrder P 5 := by
+  sorry
+
+/-- Non-vacuity witness: the monomino has order 1. -/
+theorem monomino_hasOrder_one : HasOrder monomino 1 := by
+  sorry
+
+/-- Non-vacuity witness: the L-tromino has order 2. -/
+theorem lTromino_hasOrder_two : HasOrder lTromino 2 := by
+  sorry
+
+/-- Theorem 8 (`thm:c5t`, all `n`): for every `n : ℕ`, no tuple of the five search
+families has a proper (connected) non-rectangular solution. -/
+theorem theorem8_no_nonrectangular_search_solution (num : Placement → ℕ) (n : ℕ) :
+    ¬ ∃ (a b w h : ℤ) (X : Finset Cell),
+      IsSearchSolution num n a b w h X ∧ ¬ IsRectangular X := by
+  sorry
+
+/-- Theorem 8 (`thm:c5t`, `1 ≤ n ≤ 460`): specialization to the recorded search frontier. -/
+theorem theorem8_c5t_le_460 (num : Placement → ℕ) (n : ℕ) (_hn1 : 1 ≤ n) (_hn460 : n ≤ 460) :
+    ¬ ∃ (a b w h : ℤ) (X : Finset Cell),
+      IsSearchSolution num n a b w h X ∧ ¬ IsRectangular X := by
+  sorry
+
+/-- Small-`n` emptiness (`n ≤ 2`): all five search families are empty. -/
+theorem search_families_empty_small (num : Placement → ℕ) (n : ℕ) (hn : n ≤ 2)
+    (a b w h : ℤ) :
+    (∀ g : Fin 5 → Placement, ¬ FamilyI 5 num n a b w h g) ∧
+    (∀ g : Fin 5 → Placement, ¬ FamilyH1 5 num n a b w h g) ∧
+    (∀ g : Fin 5 → Placement, ¬ FamilyH2 5 num n a b w h g) ∧
+    (∀ g : Fin 3 → Placement, ¬ FamilyH1 3 num n a b w h g) ∧
+    (∀ g : Fin 3 → Placement, ¬ FamilyH2 3 num n a b w h g) := by
+  sorry
+
+/-- Proposition 3 (`thm:corners`): in any 5-copy tiling of `R(a, b)` by a non-rectangular
+polyomino, the four corner cells lie in four distinct tiles. -/
+theorem proposition3_corners_in_distinct_tiles (P : Finset Cell) (hP : IsPolyomino P)
+    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
+    (ht : IsTiling P a b t) :
+    CornersInDistinctTiles a b t ∧
+      ∀ (i : Fin 5) (j j' : Fin 4), j ≠ j' → ¬ (corner a b j ∈ t i ∧ corner a b j' ∈ t i) := by
+  sorry
+
+/-- Proposition 4 (`thm:intervals`): every tile in a 5-copy tiling meets each of the four
+sides of `R(a, b)` in an interval of cells (possibly empty). -/
+theorem proposition4_sides_are_intervals (P : Finset Cell) (hP : IsPolyomino P)
+    (_hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
+    (ht : IsTiling P a b t) (_hI : CornersInDistinctTiles a b t) (i : Fin 5) :
+    RowInterval (t i) 0 ∧ RowInterval (t i) (b - 1) ∧
+      ColInterval (t i) 0 ∧ ColInterval (t i) (a - 1) := by
+  sorry
+
+/-- Proposition 5 (`thm:corner-sides`): in case (I), a corner tile meets only the two sides
+of `R(a, b)` incident to its corner. -/
+theorem proposition5_corner_tile_sides (P : Finset Cell) (hP : IsPolyomino P)
+    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
+    (ht : IsTiling P a b t) (hI : CornersInDistinctTiles a b t)
+    (i : Fin 5) (j : Fin 4) (hj : corner a b j ∈ t i)
+    (s : Fin 4) (hs : Meets (t i) (side a b s)) :
+    corner a b j ∈ side a b s := by
+  sorry
+
+/-- Proposition 6 (`thm:free-tile`): in case (I), the non-corner tile meets at most one
+side of `R(a, b)`. -/
+theorem proposition6_free_tile_one_side (P : Finset Cell) (hP : IsPolyomino P)
+    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
+    (ht : IsTiling P a b t) (hI : CornersInDistinctTiles a b t)
+    (i : Fin 5) (hi : ∀ j : Fin 4, corner a b j ∉ t i) :
+    (¬ ∃ s s' : Fin 4, s ≠ s' ∧ Meets (t i) (side a b s) ∧ Meets (t i) (side a b s')) ∧
+      ((∀ s : Fin 4, ¬ Meets (t i) (side a b s)) ∨
+        ∃! s : Fin 4, Meets (t i) (side a b s)) := by
+  sorry
+
+/-- Connectedness cannot be dropped: five congruent copies of a non-rectangular
+disconnected 6-cell set tile `R 5 6` with the four corner cells in four distinct tiles. -/
+theorem disconnected_five_copy_witness :
+    ¬ EdgeConnected discProto ∧
+    ¬ IsRectangular discProto ∧
+    IsTiling discProto 5 6 discTiles ∧
+    CornersInDistinctTiles 5 6 discTiles := by
+  sorry
+
 end PolyominoOddOrder

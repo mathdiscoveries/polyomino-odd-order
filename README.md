@@ -1,110 +1,26 @@
-# Five congruent copies of a non-rectangular polyomino do not tile a rectangle (`PolyominoOddOrder`)
+# No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino
 
-Lean 4 + Mathlib formalization of 7 statements on tilings of a rectangle of
-unit cells by congruent copies of one polyomino, rotations and reflections allowed.
-Corollary A19 is proved in Lean: no rectangle is tiled by exactly five congruent copies of a polyomino that is not a rectangle.
-Companion paper: No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino (https://mathdiscoveries.org/results/polyomino-odd-order).
+Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of **all 4 of 4 main results** (**5 of 5** abstract claims, **66 of 66** numbered claims across **78** axiom-audited declarations in `PolyominoOddOrder.VerifyMaxLean`, `0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only).
 
-AI research agents built and directed by Tyler B. Hughes generated and checked this work.
-No human mathematician has yet refereed the proof.
+- **Companion result page and Draft 2 preprint:** https://mathdiscoveries.org/results/polyomino-odd-order
+- **Prior registration:** `PALOMAR-2026-11-26-000037` (v1 compared 7 statements; v2 preserves all 7 unchanged and expands Comparator coverage to 22 headline theorems while formalizing all 66 numbered claims of the paper).
+- **Author:** Tyler B. Hughes (AI research agents built and directed by Tyler B. Hughes generated and checked this work).
+- **Review status:** Unrefereed. No human mathematician has yet refereed the proof.
 
-## Scope
+## Main formalized results (`Challenge.lean` / `Solution.lean`, 22 compared theorems)
 
-- Proved in Lean: 7 of 7 statements, all witnessed, with the axioms `propext`, `Quot.sound` and
-  `Classical.choice` only.
-- *Witnessed* means that `PolyominoOddOrder/Sanity.lean` gives an example meeting the
-  hypotheses of the statement.
-- Corollary A19 (statement 7 below) answers the question that A. Winslow lists as Open
-  Problem 11 in the author's version of "Some Open Problems in Polyomino Tilings"
-  (DLT 2018): "Is there a polyomino of order 5?". The Springer version of record is
-  unread `[to check]`. The notion of order is not defined in this package; what is
-  proved is the Lean statement of A19.
-- Theorem 62 (three copies) is printed prior work; the proof here is a second proof.
-- Internal theorems, not compared statements and not counted: `corners_in_distinct_tiles`,
-  `sides_are_intervals`, `corner_tile_sides` and `free_tile_one_side` (Corollary 63,
-  Proposition 57 (a) and (b), and Corollary 59 with Proposition 60 of the companion
-  work). They are steps of the proof of A19; `Verify.lean` prints their axioms.
-- Theorem 21 has a search without hits, at a given number of cells, as a hypothesis. The
-  search results of the companion paper (its C5-T statements) are external to this
-  package: no search is run or checked in Lean.
+1. **Theorem 1 (`corollaryA19_no_five_copy_tiling`):** No rectangle $R(a, b)$ is tiled by exactly five congruent copies of a non-rectangular polyomino (rotations and reflections allowed).
+2. **Corollary 67 (`corollary67_no_polyomino_order_five`):** Using formal polyomino order `HasOrder` (with non-vacuity witnesses `monomino_hasOrder_one`, `lTromino_hasOrder_two`, and translated-rectangle equivalence `tilesTranslatedRectangle_iff`), no polyomino has order 5 (and `hasOrder_ne_three` gives order $\neq 3$).
+3. **Theorem 2 (`theoremA18_no_case_one_tiling`):** Case (I), in which the four corner cells of $R(a, b)$ lie in four distinct tiles, does not occur for a non-rectangular polyomino.
+4. **Theorem 7 (`theorem21_search_bridge`) & Theorem 8 (`theorem8_no_nonrectangular_search_solution`, `theorem8_c5t_le_460`):** Formal bridge from the five search families $I(5), H_1(5), H_2(5), H_1(3), H_2(3)$ to 3- and 5-copy tilings, plus unconditional pure-kernel proof that no tuple of those five families has a proper (connected) non-rectangular solution for any $n \ge 1$ (including $1 \le n \le 460$).
+5. **Three-copy theorem (`theorem62_no_three_copy_tiling`):** Independent Lean 4 proof of the polyomino case of Stewart–Wormstein (1992) and Maltby (1994).
+6. **Structural results & connectedness witness:** `corollary1a_crossing`, `lemma2_no_opposite_corners`, `lemma3_adjacent_corners_full_row`, `proposition3_corners_in_distinct_tiles`–`proposition6_free_tile_one_side`, and `disconnected_five_copy_witness` (proving connectedness cannot be dropped).
 
-## The compared statements (`Challenge.lean`)
-
-1. `PolyominoOddOrder.corollary1a_crossing` (Corollary 1a (crossing)): Let a, b >= 2. If S is a connected subset of R meeting both the left and the right column, and S' is a connected subset of R meeting both the bottom and the top row, then S and S' share a cell.
-2. `PolyominoOddOrder.lemma2_no_opposite_corners` (Lemma 2 (no tile holds two opposite corners)): No tile contains two opposite corner cells of R. (Setting: P is a polyomino, k >= 2, and T_1, ..., T_k is a k-copy tiling of R(a, b) by P.)
-3. `PolyominoOddOrder.lemma3_adjacent_corners_full_row` (Lemma 3 (two adjacent corners force the whole side)): Suppose a tile T contains the two corner cells (0, 0) and (a - 1, 0). Then T contains every cell of row 0. (Setting: P is a polyomino, k >= 2, and T_1, ..., T_k is a k-copy tiling of R(a, b) by P.)
-4. `PolyominoOddOrder.theorem62_no_three_copy_tiling` (Theorem 62 (three copies)): No rectangle is tiled by exactly three congruent non-rectangular polyominoes (grid isometries, reflections included).
-5. `PolyominoOddOrder.theorem21_search_bridge` (Theorem 21 (what a search without hits proves)): Fix n. Suppose that, over all rectangles and boxes allowed in section 1, no tuple of I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle. Then no rectangle is tiled by exactly 3, and none by exactly 5, congruent copies of a non-rectangular polyomino with n cells.
-6. `PolyominoOddOrder.theoremA18_no_case_one_tiling` (Theorem A18 (case (I) does not occur)): Let P be a polyomino that is not a rectangle. There is no 5-copy tiling T_1, ..., T_5 of a rectangle R(a, b) by P in which the four corner cells of R lie in four distinct tiles.
-7. `PolyominoOddOrder.corollaryA19_no_five_copy_tiling` (Corollary A19 (five copies)): No rectangle is tiled by exactly five congruent copies of a non-rectangular polyomino.
-
-`Challenge.lean` holds the definitions and the statements and imports Mathlib only.
-`Solution.lean` proves the same statements from the library `PolyominoOddOrder`.
-Comments that name `Spec.lean` mean `Challenge.lean`. Comments that name `BLUEPRINT.md`,
-`SPEC-CHANGES.md`, `report.md`, `report-2.md`, `report-3.md`, `report-4.md` or
-`report-A2.md` mean working papers that are not part of this package.
-
-## Prior work
-
-- I. N. Stewart and A. Wormstein, "Polyominoes of order 3 do not exist", J. Combin. Theory
-  Ser. A 61 (1992), 130-136. Read in full: if three congruent copies of a connected
-  polyomino tile a rectangle, the polyomino is itself rectangular. It contains Theorem 62.
-- S. J. Maltby, "Trisecting a rectangle", J. Combin. Theory Ser. A 66 (1994). Read in full
-  by an earlier agent unit of this work: it generalises the three-copy result to all
-  trisections of a rectangle.
-- A. Winslow, "Some Open Problems in Polyomino Tilings", DLT 2018, 74-82. Read in full in
-  the author's copy, where Open Problem 11 is "Is there a polyomino of order 5?". The
-  Springer version is unread `[to check]`.
-- M. Reid, "Tiling Rectangles and Half Strips with Congruent Polyominoes", J. Combin. Theory
-  Ser. A 80 (1997), 106-123. Read in the author's preprint: rectangles tiled by an odd
-  number of copies.
-- A. Talon, thesis, arXiv:2002.11615, chapter 4 read: page 96 says it is not known whether
-  there are polyominoes of order 5.
-- An exhaustive computer search in the repository
-  [fransys-code/polyomino-odd-rectangles](https://github.com/fransys-code/polyomino-odd-rectangles)
-  (2026-11-22), README read: no non-rectangular polyomino with at most 24 cells tiles a
-  rectangle with exactly 5, 7 or 9 copies (its French summary says that size 24 is still
-  running). It calls the general question open and says the search has not been checked by a
-  third party.
-- A comment by "Zomulgustar" on MathOverflow question 11753 (2016-04-27), read in full: an
-  exhaustive search of the non-rectangular polyominoes with at most 13 cells found no rectangle
-  tiled by 5, 7 or 9 copies, with "a few 13-ominos left".
-- Squares cut into five congruent pieces. A 2022 comment in the same MathOverflow thread says that
-  the case of five pieces "was resolved negatively in a paper" and links to L. Yuan, C. T. Zamfirescu
-  and T. I. Zamfirescu, "Dissecting the square into five congruent parts", Discrete Math. 339 (2016),
-  unread `[to check]`. H. Rao, L. Ren and Y. Wang, "Dissecting a square into congruent polygons",
-  Discrete Math. Theor. Comput. Sci. 22 (2020) (arXiv version 3 read), and G. L. Maldonado and
-  E. Roldán-Pensado, "Dissecting the square into seven or nine congruent parts", Discrete Math.
-  (2022) (arXiv version 4 read; published version `[to check]`), report that it proves, for five
-  tiles, that a square tiled by
-  congruent copies of a convex polygon is tiled by rectangles. Maldonado and Roldán-Pensado report
-  that a conjecture attributed to Danzer, for five congruent polygons that need not be convex,
-  remains open. A polyomino that is not a rectangle is not convex, so these results do not cover
-  Corollary A19.
-
-The other statements were not found in the searches logged on 2026-11-25 and 2026-11-26 (arXiv, OEIS,
-CORE, zbMATH Open, OpenAlex with the works citing Stewart and Wormstein, Winslow and Reid, Google
-Scholar, Stack Exchange, GitHub and pages read by hand). Not searched: the free text of Semantic
-Scholar (HTTP 429), the full text of CORE (titles and abstracts only), MathSciNet, ScienceDirect and
-Springer Link. Unread: Reid,
-"Many L-Shaped Polyominoes Have Odd Rectangular Packings" (2014) `[to check]`; Jepsen, Vaughn
-and Brantley, "Orders of L-shaped Polyominoes" (2003-2004) `[to check]`; Yuan, Zamfirescu and
-Zamfirescu, "Dissecting the square into five congruent parts" (2016) `[to check]`; Golomb,
-*Polyominoes*, chapter 8 `[to check]`; Bernat, "Quelques questions ouvertes sur les
-polyominos" (2013) `[to check]`; a thesis of the University of Central Florida, "Tiling with
-Polyominoes, Polycubes, and Rectangles" (2015) `[to check]`.
-
-## Build
+## Building and verifying locally
 
 ```sh
-lake exe cache get
-lake build
-lake build PolyominoOddOrder.Sanity PolyominoOddOrder.Verify
+lake build Challenge Solution PolyominoOddOrder.VerifyMaxLean
+lake env lean PolyominoOddOrder/VerifyMaxLean.lean
 ```
 
-The last line builds the non-vacuity receipts and prints the axioms of each statement
-and of the four internal theorems.
-
-## License
-
-Apache-2.0 (see `LICENSE`).
+All 78 declarations in `PolyominoOddOrder/VerifyMaxLean.lean` depend exclusively on subsets of `[propext, Classical.choice, Quot.sound]`.

@@ -1,11 +1,12 @@
 module
 
--- The library root is the proved library: the definitions (`Basic`) and the
--- frozen statements with their proofs (`Main`). It no longer imports `Spec`,
--- `Sanity` or `Verify`. `Spec` and `Main` declare the same names, so they can
--- never be imported together, and `Sanity` and `Verify` now import `Main`, so
--- they are built as modules of their own (`check-lean` builds them by name).
--- This is the switch from the statement-first increment; see `BLUEPRINT.md`,
--- section "Comparator".
+-- The library root exports the definitions (`Basic`), the original compared
+-- theorems (`Main`), and the four pure-kernel Max-Lean modules covering all
+-- 66 of 66 numbered paper claims (`MaxLeanOrderSearch`, `MaxLeanSetup`,
+-- `MaxLeanCaseII`, `MaxLeanCaseI`).
 public import PolyominoOddOrder.Basic
 public import PolyominoOddOrder.Main
+public import PolyominoOddOrder.MaxLeanOrderSearch
+public import PolyominoOddOrder.MaxLeanSetup
+public import PolyominoOddOrder.MaxLeanCaseII
+public import PolyominoOddOrder.MaxLeanCaseI

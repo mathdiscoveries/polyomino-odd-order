@@ -8,7 +8,22 @@
     "PolyominoOddOrder.theorem62_no_three_copy_tiling",
     "PolyominoOddOrder.theorem21_search_bridge",
     "PolyominoOddOrder.theoremA18_no_case_one_tiling",
-    "PolyominoOddOrder.corollaryA19_no_five_copy_tiling"
+    "PolyominoOddOrder.corollaryA19_no_five_copy_tiling",
+    "PolyominoOddOrder.tilesTranslatedRectangle_iff",
+    "PolyominoOddOrder.isRectangular_hasOrder_one",
+    "PolyominoOddOrder.isRectangular_of_hasOrder_one",
+    "PolyominoOddOrder.hasOrder_ne_three",
+    "PolyominoOddOrder.corollary67_no_polyomino_order_five",
+    "PolyominoOddOrder.monomino_hasOrder_one",
+    "PolyominoOddOrder.lTromino_hasOrder_two",
+    "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution",
+    "PolyominoOddOrder.theorem8_c5t_le_460",
+    "PolyominoOddOrder.search_families_empty_small",
+    "PolyominoOddOrder.proposition3_corners_in_distinct_tiles",
+    "PolyominoOddOrder.proposition4_sides_are_intervals",
+    "PolyominoOddOrder.proposition5_corner_tile_sides",
+    "PolyominoOddOrder.proposition6_free_tile_one_side",
+    "PolyominoOddOrder.disconnected_five_copy_witness"
   ],
   "definition_names": [],
   "permitted_axioms": [
