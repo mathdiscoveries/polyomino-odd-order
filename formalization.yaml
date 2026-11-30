@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem"
-  description: "Lean 4.35 + Mathlib pure-kernel formalization of 22 compared statements (78 audited public declarations across 41 closure files, covering all 4 of 4 main results and all 66 of 66 numbered paper claims with zero sorry, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Corollary A19 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 62 (three-copy theorem, independently proved), formal polyomino order (hasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including n <= 460), Propositions 3-6, and the disconnected 5-copy witness. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order . AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  description: "Lean 4.35 + Mathlib pure-kernel formalization of 22 compared statements (78 audited public declarations across 41 closure files, covering all 4 of 4 main results and all 66 of 66 numbered paper claims with zero sorry, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Corollary A19 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 62 (three-copy theorem, independently proved), formal polyomino order (hasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including n <= 460), Propositions 3-6, and the disconnected 5-copy witness. No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order."
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -24,7 +24,7 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (Draft 2). Main results: 4 of 4 in Lean (100%);
+      The companion paper (version 2). Main results: 4 of 4 in Lean (100%);
       abstract claims: 5 of 5 in Lean (100%); all 66 of 66 numbered theorems,
       propositions, lemmas, and corollaries proved unconditionally in pure-kernel
       Lean 4.35 + Mathlib (78 audited declarations across 41 hashed closure files,
@@ -192,7 +192,7 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first formalization of written proofs."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
@@ -206,7 +206,7 @@ review:
   reviewers:
     - "AI review agents directed by Tyler B. Hughes"
   notes: >-
-    Separate cross-family agents audited all 66 numbered claims (7 Draft 1 + 59
+    Separate cross-family agents audited all 66 numbered claims (7 version 1 + 59
     Max-Lean claims, 66 of 66 exact) against the manuscript text. Axioms across
     all 78 audited declarations are printed by PolyominoOddOrder/VerifyMaxLean.lean.
     Independent kernel verification is left to Palomar's report. No human
