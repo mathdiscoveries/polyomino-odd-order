@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import Mathlib.Algebra.Polynomial.Eval.Coeff
@@ -28,7 +33,7 @@ Nothing here mentions cells or tilings. The statements:
 The proof was written and compiled by the algebra unit of this increment; this
 file is its copy in the library.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 7.2.
+Source: `report-A2.md`, section 7.2.
 -/
 
 @[expose] public section

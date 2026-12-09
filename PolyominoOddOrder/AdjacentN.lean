@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.AllEqual
@@ -24,7 +29,7 @@ Entry statements (binding): `Adjacent.full`, `lemma61_bottom`, `lemma61_top`,
 `lemma61_left`, `lemma61_right` (used by `AdjacentO.lean`) and `adj_N`. A proof
 unit may reshape the nodes marked PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 6.
+Source: `report-A2.md`, section 6.
 -/
 
 @[expose] public section

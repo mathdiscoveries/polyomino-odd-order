@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.AllEqual
@@ -23,7 +28,7 @@ side.
 Entry statements for the other files of section 5: `Three.full_N`,
 `Three.full_O`, `lemma51_bottom`, `lemma51_top`, `lemma51_left`, `lemma51_right`.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 5.
+Source: `report-A2.md`, section 5.
 -/
 
 @[expose] public section

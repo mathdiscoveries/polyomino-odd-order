@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.ThreeCorners
@@ -20,7 +25,7 @@ barrier (4) (`o53_four`), `p = q` (`o53_sq`), and for a tall `T_5` the cases (a)
 Entry statements (binding): `o53_four`, `o53_sq` (used by `ThreeOWide.lean`) and
 `o53_tall`. A proof unit may reshape the nodes marked PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 5.3.
+Source: `report-A2.md`, section 5.3.
 -/
 
 @[expose] public section

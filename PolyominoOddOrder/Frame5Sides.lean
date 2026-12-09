@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.Frame5
@@ -24,7 +29,7 @@ for the bottom side through `Frame5.flipY` and `Frame5.transpose`.
 | (T1) mirror partners | `mirror_lt`, `Frame5.T1_bottom`, `T1_top`, `T1_left`, `T1_right` |
 | patterns N and O exist | `Frame5.exists_of_tiling`, `Frame5.pattern`, `exists_frame` |
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), sections 1, 2.
+Source: `report-A2.md`, sections 1, 2.
 -/
 
 @[expose] public section

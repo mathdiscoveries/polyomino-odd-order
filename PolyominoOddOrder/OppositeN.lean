@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.Frame5Lemmas
@@ -34,7 +39,7 @@ Entry statements (binding): `OppFull`, `Opposite.full`, `Opposite.mark`,
 `Opposite.hrun`, `Opposite.vrun`, `Alt`, `opp_alt` (used by `OppositeO.lean`)
 and `opp_N`.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 7.
+Source: `report-A2.md`, section 7.
 -/
 
 @[expose] public section

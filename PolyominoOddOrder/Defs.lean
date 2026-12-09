@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import Mathlib.Data.Fin.VecNotation
@@ -8,11 +13,11 @@ public import Mathlib.Logic.Relation
 /-!
 # Definitions of the proved library (`Defs.lean`)
 
-A character-for-character copy of the definitions of `Spec.lean` (the trusted
+A character-for-character copy of the definitions of `Challenge.lean` (the trusted
 surface), made by `tools/gen_defs.py` (see `BLUEPRINT.md`, section "Comparator").
 The proved library declares the same names as the Spec, so no module of the
-library imports `Spec.lean`; the Stage 3 comparator checks that the two sets of
-kernel terms are identical. Never edit this file by hand: change `Spec.lean`
+library imports `Challenge.lean`; the Stage 3 comparator checks that the two sets of
+kernel terms are identical. Never edit this file by hand: change `Challenge.lean`
 through its own process and regenerate.
 -/
 

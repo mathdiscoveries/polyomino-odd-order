@@ -1,6 +1,11 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
-public import PolyominoOddOrder.Main
+public import PolyominoOddOrder
 public import Mathlib.Data.Fintype.Prod
 public import Mathlib.Logic.Encodable.Basic
 public import Mathlib.Tactic.IntervalCases
@@ -12,18 +17,18 @@ public import Mathlib.Tactic.FinCases
 /-!
 # Sanity witnesses and planted mutants for the frozen Spec (`Sanity.lean`)
 
-Named, kernel-checked tests of the definitions in `PolyominoOddOrder/Spec.lean`
+Named, kernel-checked tests of the definitions in `Challenge.lean`
 (no `sorry`, no `native_decide`; `decide` runs in the kernel):
 
 * non-vacuity witnesses, one per Spec theorem: each has the type
-  `∃ b₁ … bₙ, True` over every binder of that theorem, as `ourotrix check-lean`
+  `∃ b₁ … bₙ, True` over every binder of that theorem, as the verification script
   binds them;
 * for every definition of the trusted surface, at least one affirmative test
   and one negative test (a planted mutant that the definition must reject).
 
-The definitions `RowInterval`, `ColInterval` and `side` are outside the trusted
-surface since the third increment (no frozen statement reaches them); their tests
-are kept. This file imports the proved library `Main` and not the Spec: the two
+The definitions `RowInterval` and `ColInterval` are on the trusted surface via
+`sides_are_intervals`; `side` remains outside the compared surface since the third
+increment, and its tests are kept. This file imports the proved library `Main` and not the Spec: the two
 declare the same names, so only one of them can be imported. The gate checks
 that every definition reached here is the one in the Spec.
 
@@ -42,7 +47,7 @@ takes the two conditions as hypotheses, and planted mutants of the statements:
 each drops or changes one hypothesis and is false, shown by an explicit
 tiling. The frozen statements themselves are not used.
 
-Attribution: AI research agents built and directed by Tyler B. Hughes.
+Attribution: Generated and checked by AI systems.
 -/
 
 @[expose] public section
@@ -1322,5 +1327,138 @@ theorem mutantA19_not_congruent :
   refine h 3 6 mixed5 ⟨mixed5_isPolyomino, ?_, by decide, by decide⟩
   unfold IsRectangular
   decide
+
+/-! ## v2 order, search, and Case (II) sanity tests & non-vacuity witnesses -/
+
+/-- Affirmative test of `TilesRectangle`: the 1×1 monomino tiles `R 1 1` with 1 copy. -/
+theorem monomino_tilesRectangle_one : TilesRectangle monomino 1 :=
+  ⟨le_refl _, 1, 1, ![monomino], ⟨fun i => by fin_cases i; exact Congruent.refl _, by decide, by decide⟩⟩
+
+/-- Negative test of `TilesRectangle`: zero copies never satisfy `TilesRectangle` (`1 ≤ 0` fails). -/
+theorem monomino_not_tilesRectangle_zero : ¬ TilesRectangle monomino 0 := by
+  intro h
+  exact absurd h.1 (by decide)
+
+/-- Affirmative test of `HasOrder`: the monomino has formal order 1. -/
+theorem monomino_hasOrder_one_sanity : HasOrder monomino 1 :=
+  ⟨monomino_tilesRectangle_one, fun _ hm => hm.1⟩
+
+/-- Negative test of `HasOrder`: the monomino does not have order 2 (since it tiles with 1 copy). -/
+theorem monomino_not_hasOrder_two : ¬ HasOrder monomino 2 := by
+  intro h
+  have hle := h.2 1 monomino_tilesRectangle_one
+  omega
+
+/-- Affirmative test of `lTromino`: `(0, 0)` belongs to `lTromino`. -/
+theorem lTromino_mem_origin : (0, 0) ∈ lTromino := by decide
+
+/-- Negative test of `lTromino`: `(1, 1)` does not belong to `lTromino`. -/
+theorem lTromino_not_mem_diag : (1, 1) ∉ lTromino := by decide
+
+/-- Affirmative test of `discProto`: `discProto` has 6 cells. -/
+theorem discProto_card_six : discProto.card = 6 := by decide
+
+/-- Negative test of `discProto`: `(1, 0)` is outside `discProto`. -/
+theorem discProto_not_mem_gap : (1, 0) ∉ discProto := by decide
+
+/-- Affirmative test of `discTiles`: tile 0 equals `discProto`. -/
+theorem discTiles_zero_eq : discTiles 0 = discProto := by decide
+
+/-- Negative test of `discTiles`: tile 0 and tile 1 are distinct. -/
+theorem discTiles_zero_ne_one : discTiles 0 ≠ discTiles 1 := by decide
+
+/-- Non-vacuity witness for `tilesTranslatedRectangle_iff`. -/
+theorem tilesTranslatedRectangle_iff_nonvacuous :
+    ∃ (_P : Finset Cell) (_k : ℕ) (_x₀ _y₀ _a _b : ℤ), True :=
+  ⟨monomino, 1, 0, 0, 1, 1, trivial⟩
+
+/-- Non-vacuity witness for `isRectangular_hasOrder_one`. -/
+theorem isRectangular_hasOrder_one_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P) (_ : IsRectangular P), True :=
+  ⟨domino, domino_isPolyomino, domino_isRectangular, trivial⟩
+
+/-- Non-vacuity witness for `isRectangular_of_hasOrder_one`. -/
+theorem isRectangular_of_hasOrder_one_nonvacuous :
+    ∃ (P : Finset Cell) (_ : HasOrder P 1), True :=
+  ⟨monomino, monomino_hasOrder_one_sanity, trivial⟩
+
+/-- Non-vacuity witness for `hasOrder_ne_three`. -/
+theorem hasOrder_ne_three_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P), True :=
+  ⟨ltromino, ltromino_isPolyomino, trivial⟩
+
+/-- Non-vacuity witness for `corollary67_no_polyomino_order_five`. -/
+theorem corollary67_no_polyomino_order_five_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P), True :=
+  ⟨ltromino, ltromino_isPolyomino, trivial⟩
+
+/-- Non-vacuity witness for `theorem8_no_nonrectangular_search_solution`. -/
+theorem theorem8_no_nonrectangular_search_solution_nonvacuous :
+    ∃ (_num : Placement → ℕ) (_n : ℕ), True :=
+  ⟨placementNum, 3, trivial⟩
+
+/-- Non-vacuity witness for `theorem8_c5t_le_460`. -/
+theorem theorem8_c5t_le_460_nonvacuous :
+    ∃ (_num : Placement → ℕ) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 460), True :=
+  ⟨placementNum, 3, by decide, by decide, trivial⟩
+
+/-- Non-vacuity witness for `search_families_empty_small`. -/
+theorem search_families_empty_small_nonvacuous :
+    ∃ (_num : Placement → ℕ) (n : ℕ) (_ : n ≤ 2) (_a _b _w _h : ℤ), True :=
+  ⟨placementNum, 1, by decide, 1, 1, 1, 1, trivial⟩
+
+/-- Non-vacuity witness for `proposition3_corners_in_distinct_tiles` (Case II). -/
+theorem proposition3_corners_in_distinct_tiles_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P) (_a : ℤ) (_b : ℤ)
+      (_t : Fin 5 → Finset Cell), True :=
+  ⟨ltromino, ltromino_isPolyomino, ltromino_not_isRectangular, 0, 0, fun _ => ∅, trivial⟩
+
+/-- Equivalence of the non-vacuous Case (II) form of Proposition 3 with the implication form. -/
+theorem proposition3_form_iff :
+    (∀ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P) (a b : ℤ)
+        (t : Fin 5 → Finset Cell), ¬ (IsTiling P a b t ∧ ¬ CornersInDistinctTiles a b t)) ↔
+      (∀ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P) (a b : ℤ)
+        (t : Fin 5 → Finset Cell) (_ : IsTiling P a b t), CornersInDistinctTiles a b t) :=
+  ⟨fun h P hP hnr a b t ht => Classical.byContradiction fun hnc => h P hP hnr a b t ⟨ht, hnc⟩,
+    fun h P hP hnr a b t hh => hh.2 (h P hP hnr a b t hh.1)⟩
+
+/-- Planted mutant for Proposition 3: dropping `¬ IsRectangular P` makes Case (II) occur
+(five horizontal dominoes tiling `R 2 5` place two bottom corners in tile 0). -/
+theorem mutantProp3_rectangular_allowed :
+    ¬ ∀ (P : Finset Cell) (_ : IsPolyomino P) (a b : ℤ) (t : Fin 5 → Finset Cell),
+      ¬ (IsTiling P a b t ∧ ¬ CornersInDistinctTiles a b t) := by
+  intro h
+  let rows5 : Fin 5 → Finset Cell :=
+    ![{(0, 0), (1, 0)}, {(0, 1), (1, 1)}, {(0, 2), (1, 2)}, {(0, 3), (1, 3)}, {(0, 4), (1, 4)}]
+  have hT : IsTiling domino 2 5 rows5 := by
+    refine ⟨fun i => ?_, by decide, by decide⟩
+    fin_cases i
+    · exact ⟨⟨false, false, false, (0, 0)⟩, by decide⟩
+    · exact ⟨⟨false, false, false, (0, 1)⟩, by decide⟩
+    · exact ⟨⟨false, false, false, (0, 2)⟩, by decide⟩
+    · exact ⟨⟨false, false, false, (0, 3)⟩, by decide⟩
+    · exact ⟨⟨false, false, false, (0, 4)⟩, by decide⟩
+  exact h domino domino_isPolyomino 2 5 rows5 ⟨hT, rows5_not_cornersInDistinctTiles⟩
+
+/-- Non-vacuity witness for `sides_are_intervals` (general Proposition 4):
+four L-trominoes tiling `R 2 6` at tile `0`. -/
+theorem sides_are_intervals_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P) (k : ℕ) (a b : ℤ)
+      (t : Fin k → Finset Cell) (_ : IsTiling P a b t) (_ : Fin k), True :=
+  ⟨ltromino, ltromino_isPolyomino, 4, 2, 6, tiling26, tiling26_isTiling, 0, trivial⟩
+
+/-- Planted mutant for `sides_are_intervals`: dropping connectedness (`IsPolyomino P`
+replaced by `P.Nonempty`) makes the theorem false, witnessed by `scat5` on `R 5 6`
+where tile `0` (`scattered`) contains `(0, 0)` and `(3, 0)` on row `0` but omits `(1, 0)`. -/
+theorem mutant_sides_are_intervals_not_connected :
+    ¬ ∀ (P : Finset Cell) (_ : P.Nonempty) (k : ℕ) (a b : ℤ)
+      (t : Fin k → Finset Cell) (_ : IsTiling P a b t) (i : Fin k),
+      RowInterval (t i) 0 ∧ RowInterval (t i) (b - 1) ∧
+        ColInterval (t i) 0 ∧ ColInterval (t i) (a - 1) := by
+  intro h
+  have hrow := (h scattered ⟨(0, 0), by decide⟩ 5 5 6 scat5 scat5_isTiling 0).1
+  have h10 : (1, 0) ∈ scat5 0 :=
+    hrow 0 1 3 (by decide) (by decide) (by decide) (by decide)
+  exact absurd h10 (by decide)
 
 end PolyominoOddOrder.Sanity

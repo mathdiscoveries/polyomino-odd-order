@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.OppositeN
@@ -26,7 +31,7 @@ arguments.
 
 Entry statement (binding): `opp_O`.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 7.3.
+Source: `report-A2.md`, section 7.3.
 -/
 
 @[expose] public section

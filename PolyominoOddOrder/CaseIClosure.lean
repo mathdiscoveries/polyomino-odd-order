@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.FourCorners
@@ -33,7 +38,7 @@ one of the normal forms `Four`, `Three`, `Adjacent`, `Opposite`, and
 The two targets are `case_one_absurd` (Theorem A18) and `no_five_copy`
 (Corollary A19); the second uses Corollary 63 (`corners_in_distinct_tiles`).
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 8.
+Source: `report-A2.md`, section 8.
 -/
 
 @[expose] public section

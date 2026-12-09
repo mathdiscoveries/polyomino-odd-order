@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import Mathlib.Data.Fin.VecNotation
@@ -11,19 +16,14 @@ public import Mathlib.Logic.Relation
 The definitions below are the trusted surface; the theorems are the statements
 to be compared, with `sorry` in place of their proofs. `Solution.lean` proves
 the same statements from the library. Comments of the library that name
-`Spec.lean` mean this file.
-Attribution: AI research agents built and directed by Tyler B. Hughes.
+`Challenge.lean` mean this file.
+Attribution: Generated and checked by AI systems.
 
 Every quotation but those of statements (i) and (j) is verbatim from the sister
-pod's theoretician reports at commit `e5ca51d` (main of the lab
-`ourotrix_ourotrix_20261124_0906`), files
-`pods/polyomino-odd-order/theoretician/report.md`,
-`pods/polyomino-odd-order/theoretician/report-3.md` and
-`pods/polyomino-odd-order/theoretician/report-4.md`. These reports are
+working drafts (`report.md`, `report-3.md`, and `report-4.md`). These reports are
 working papers and are not part of this package; each quotation is complete here.
 The quotations of statements (i) and (j) are verbatim from
-`pods/goal-finish-polyomino-odd-order/theoretician/report-A2.md` at commit
-`076d663` (main of the lab `goals_ourotrix_20261125_0141`), a working paper too.
+`report-A2.md`, a working paper too.
 
 The conventions follow `report.md`, section 1 (lines 29-48), quoted here:
 
@@ -48,11 +48,11 @@ The conventions follow `report.md`, section 1 (lines 29-48), quoted here:
 > Standing assumptions for sections 2 and 3: P is a polyomino, k >= 2, and T_1, ..., T_k
 > is a k-copy tiling of R(a, b) by P. Where P is assumed non-rectangular this is said.
 
-The statements are (a) to (d), (h), (i) and (j). Statements (e), (f) and (g) of the
-second increment were retired in the third (`SPEC-CHANGES.md`): they speak of a
-5-copy tiling by a non-rectangular polyomino, which Corollary A19 (j) excludes.
-The definitions `RowInterval`, `ColInterval` and `side` are used by the library
-and by no frozen statement.
+The 7 original v1 statements are (a) to (d), (h), (i) and (j); 13 additional
+v2 compared statements below bring `comparator.json` to 20 compared theorems
+(statements (e), (f) and (g) of the second increment were retired in `SPEC-CHANGES.md`).
+The definitions `RowInterval` and `ColInterval` are used by `sides_are_intervals`
+below, while `side` is used by the library.
 A statement in this file is a frozen text with a `sorry` proof: that it stands
 here says nothing about whether it is proved.
 -/
@@ -267,7 +267,7 @@ commit `e5ca51d`:
 > (`prior-work/three-copy-theorem.md`). Report 4, Theorem 62, proves the polyomino case
 > independently.
 
-The statement is kept as `report-4.md` prints it; the pod's own proof is a
+The statement is kept as `report-4.md` prints it; this proof is a
 second route, not a new result. -/
 theorem theorem62_no_three_copy_tiling (P : Finset Cell) (hP : IsPolyomino P)
     (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 3 → Finset Cell) :
@@ -581,9 +581,9 @@ theorem corollaryA19_no_five_copy_tiling (P : Finset Cell) (hP : IsPolyomino P)
     ¬ IsTiling P a b t := by
   sorry
 
-/-! ## Order of a polyomino, Theorem 8 (search families), and Propositions 3–6
+/-! ## Order of a polyomino, Theorem 8 (search families), and Propositions 3–4
 
-Added in v2.0.0 alongside the original seven v1 statements (which are unchanged).
+Added in v2 alongside the original seven v1 statements (which are unchanged).
 Zero `by` tactic blocks appear in any definition. -/
 
 /-- `P` tiles some grid rectangle `R a b` with `k` congruent copies (`k ≥ 1`). -/
@@ -638,7 +638,7 @@ theorem isRectangular_of_hasOrder_one {P : Finset Cell} (h : HasOrder P 1) :
 theorem hasOrder_ne_three (P : Finset Cell) (hP : IsPolyomino P) : ¬ HasOrder P 3 := by
   sorry
 
-/-- Corollary 67 (`cor:order`): no polyomino has order 5. -/
+/-- Corollary 66 (`cor:order`): no polyomino has order 5. -/
 theorem corollary67_no_polyomino_order_five (P : Finset Cell) (hP : IsPolyomino P) :
     ¬ HasOrder P 5 := by
   sorry
@@ -674,43 +674,12 @@ theorem search_families_empty_small (num : Placement → ℕ) (n : ℕ) (hn : n 
     (∀ g : Fin 3 → Placement, ¬ FamilyH2 3 num n a b w h g) := by
   sorry
 
-/-- Proposition 3 (`thm:corners`): in any 5-copy tiling of `R(a, b)` by a non-rectangular
-polyomino, the four corner cells lie in four distinct tiles. -/
+/-- Proposition 3 (`thm:corners`): there is no 5-copy tiling of `R(a, b)` by a
+non-rectangular polyomino in which two of the four corner cells lie in the same tile
+(equivalently, in every such tiling the four corner cells lie in four distinct tiles). -/
 theorem proposition3_corners_in_distinct_tiles (P : Finset Cell) (hP : IsPolyomino P)
-    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
-    (ht : IsTiling P a b t) :
-    CornersInDistinctTiles a b t ∧
-      ∀ (i : Fin 5) (j j' : Fin 4), j ≠ j' → ¬ (corner a b j ∈ t i ∧ corner a b j' ∈ t i) := by
-  sorry
-
-/-- Proposition 4 (`thm:intervals`): every tile in a 5-copy tiling meets each of the four
-sides of `R(a, b)` in an interval of cells (possibly empty). -/
-theorem proposition4_sides_are_intervals (P : Finset Cell) (hP : IsPolyomino P)
-    (_hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
-    (ht : IsTiling P a b t) (_hI : CornersInDistinctTiles a b t) (i : Fin 5) :
-    RowInterval (t i) 0 ∧ RowInterval (t i) (b - 1) ∧
-      ColInterval (t i) 0 ∧ ColInterval (t i) (a - 1) := by
-  sorry
-
-/-- Proposition 5 (`thm:corner-sides`): in case (I), a corner tile meets only the two sides
-of `R(a, b)` incident to its corner. -/
-theorem proposition5_corner_tile_sides (P : Finset Cell) (hP : IsPolyomino P)
-    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
-    (ht : IsTiling P a b t) (hI : CornersInDistinctTiles a b t)
-    (i : Fin 5) (j : Fin 4) (hj : corner a b j ∈ t i)
-    (s : Fin 4) (hs : Meets (t i) (side a b s)) :
-    corner a b j ∈ side a b s := by
-  sorry
-
-/-- Proposition 6 (`thm:free-tile`): in case (I), the non-corner tile meets at most one
-side of `R(a, b)`. -/
-theorem proposition6_free_tile_one_side (P : Finset Cell) (hP : IsPolyomino P)
-    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
-    (ht : IsTiling P a b t) (hI : CornersInDistinctTiles a b t)
-    (i : Fin 5) (hi : ∀ j : Fin 4, corner a b j ∉ t i) :
-    (¬ ∃ s s' : Fin 4, s ≠ s' ∧ Meets (t i) (side a b s) ∧ Meets (t i) (side a b s')) ∧
-      ((∀ s : Fin 4, ¬ Meets (t i) (side a b s)) ∨
-        ∃! s : Fin 4, Meets (t i) (side a b s)) := by
+    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell) :
+    ¬ (IsTiling P a b t ∧ ¬ CornersInDistinctTiles a b t) := by
   sorry
 
 /-- Connectedness cannot be dropped: five congruent copies of a non-rectangular
@@ -720,6 +689,16 @@ theorem disconnected_five_copy_witness :
     ¬ IsRectangular discProto ∧
     IsTiling discProto 5 6 discTiles ∧
     CornersInDistinctTiles 5 6 discTiles := by
+  sorry
+
+/-- General Proposition 4 (`thm:intervals`): in any `k`-copy tiling of `R(a, b)`
+by a polyomino `P` (for any natural number `k` and any polyomino `P`, rectangular
+or not), every tile `t i` meets each of the four sides of `R(a, b)` — row `0`,
+row `b - 1`, column `0`, and column `a - 1` — in an interval of cells (possibly empty). -/
+theorem sides_are_intervals (P : Finset Cell) (hP : IsPolyomino P) (k : ℕ) (a b : ℤ)
+    (t : Fin k → Finset Cell) (ht : IsTiling P a b t) (i : Fin k) :
+    RowInterval (t i) 0 ∧ RowInterval (t i) (b - 1) ∧
+      ColInterval (t i) 0 ∧ ColInterval (t i) (a - 1) := by
   sorry
 
 end PolyominoOddOrder

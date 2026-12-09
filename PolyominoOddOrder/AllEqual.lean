@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.Frame5Lemmas
@@ -17,7 +22,7 @@ The report's `e_i` (which direction of `box(P)` is horizontal at `T_i`) is
 Entry statements (binding): `allEqual_N`, `allEqual_O`. The other nodes are the
 steps of the report; a proof unit may reshape those marked PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 3.
+Source: `report-A2.md`, section 3.
 -/
 
 @[expose] public section

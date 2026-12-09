@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.SearchBridge
@@ -34,7 +39,7 @@ Lean indices: `t 0, ..., t 4` are `T_1, ..., T_5`, and `o i` is the code of
 | pattern N / O | `FrameN` / `FrameO` |
 | line counts (2) | `Frame5.col_sum`, `Frame5.row_sum` |
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), sections 1
+Source: `report-A2.md`, sections 1
 and 2. The statements of this file were tested outside Lean on random cell sets
 and codes (`tools/frame5_check.py`).
 -/

@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.SearchBridge
@@ -7,13 +12,13 @@ public import PolyominoOddOrder.CaseIClosure
 /-!
 # The frozen statements, proved (`Main.lean`)
 
-The frozen statements of `Spec.lean` under the Spec's names, each copied character
+The frozen statements of `Challenge.lean` under the Spec's names, each copied character
 for character from the Spec by `tools/gen_main.py` (see `BLUEPRINT.md`, section
 "Comparator") and proved from the internal statement of the library that
 carries the mathematics. No proof unit edits this file: a unit proves the
 internal statements, and the lines below do not change.
 
-This module and `Spec.lean` declare the same names and are never imported
+This module and `Challenge.lean` declare the same names and are never imported
 together.
 -/
 
@@ -97,7 +102,7 @@ commit `e5ca51d`:
 > (`prior-work/three-copy-theorem.md`). Report 4, Theorem 62, proves the polyomino case
 > independently.
 
-The statement is kept as `report-4.md` prints it; the pod's own proof is a
+The statement is kept as `report-4.md` prints it; this proof is a
 second route, not a new result. -/
 theorem theorem62_no_three_copy_tiling (P : Finset Cell) (hP : IsPolyomino P)
     (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 3 → Finset Cell) :

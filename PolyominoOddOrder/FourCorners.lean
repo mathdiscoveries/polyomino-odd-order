@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.AllEqual
@@ -16,7 +21,7 @@ equations (1) are equations between the widths `W_i` alone.
 Entry statements (binding): `four_O`, `four_N`. A proof unit may reshape the
 nodes marked PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 4.
+Source: `report-A2.md`, section 4.
 -/
 
 @[expose] public section

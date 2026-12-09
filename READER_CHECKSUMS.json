@@ -1,0 +1,73 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "BLUEPRINT.md",
+      "source_sha256": "c31cb28b6d492a4a87183f22595aaa216fefc49c1b20afecfd599123374c3fef",
+      "source_lines": 1021,
+      "reader_sha256": "0080d406bb1e640d615088a3c385c3f35d1f0229e25930d31576ed67fada84cb",
+      "reader_lines": 1021,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Challenge.lean",
+      "source_sha256": "6c5a9a9d28f80b0a2614f89b9edc8c804fa8c0d030d32309012380ddf6a9e2b7",
+      "source_lines": 704,
+      "reader_sha256": "6c5a9a9d28f80b0a2614f89b9edc8c804fa8c0d030d32309012380ddf6a9e2b7",
+      "reader_lines": 704,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "625d542e902a99b0f0c4e4c51f419c077e455cbdf91af4cb200740579cbe6503"
+    },
+    {
+      "path": "PolyominoOddOrder/MaxLeanOrderSearch.lean",
+      "source_sha256": "24e881471a3fed25499f536dc139bf524ace800f31d5c16a49607ea0ab33175a",
+      "source_lines": 793,
+      "reader_sha256": "24e881471a3fed25499f536dc139bf524ace800f31d5c16a49607ea0ab33175a",
+      "reader_lines": 793,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9373c1ba0abfe3147e876491f75a9be0a019fe641da9ec98853f5987051fec7f"
+    },
+    {
+      "path": "PolyominoOddOrder/fidelity.json",
+      "source_sha256": "ea4f24a6491f0321993eed141552dc2c3e16cb8d9fff20aaae7039df81adab36",
+      "source_lines": 318,
+      "reader_sha256": "99622fa7a0c2b0a2725dadb4167ba250aef81cfa451f28223c7c2d9cada52149",
+      "reader_lines": 259,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "PolyominoOddOrder/receipt.json",
+      "source_sha256": "7e862d997b8cd973e144cfec153e7d47ac9353406febe490b538f9e15dd65222",
+      "source_lines": 14900,
+      "reader_sha256": "f294137a50f6afe17a873469de38f16ab55b33776d484f293405f341baddfe47",
+      "reader_lines": 14712,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "a3859857923dc3a18a6ed6f00952e0f860f47dc6233792cc52432443e3e7d60a",
+      "source_lines": 43,
+      "reader_sha256": "ae74551f32e7d53954a7c3c600be93e634e8948c9ce450554ba49dd122ead44e",
+      "reader_lines": 45,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SPEC-CHANGES.md",
+      "source_sha256": "809b2615fb9c0d19e2fb2b67f821255ee141bc4d24f910f0e6a1cff39694368e",
+      "source_lines": 98,
+      "reader_sha256": "8c40831af2c1d7e31107ad8935a497d305cb4b3627e8b535c51fc335e5f3a23f",
+      "reader_lines": 98,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Solution.lean",
+      "source_sha256": "17225e005bd6173099acc0abb5f828ec9a572e7ce8836077e9df845069f90235",
+      "source_lines": 27,
+      "reader_sha256": "17225e005bd6173099acc0abb5f828ec9a572e7ce8836077e9df845069f90235",
+      "reader_lines": 27,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "cc56be55a5c0f8c00e298269a4953ab7de4242ee2e4785b6d532d904edd93bd5"
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.Frame5Tools
@@ -19,7 +24,7 @@ shared lemma states it in its own file.
   occupied corners is in one of the normal forms of `report-A2.md`, sections 3
   to 7.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), sections 1.2
+Source: `report-A2.md`, sections 1.2
 and 3 ("Consequences").
 -/
 

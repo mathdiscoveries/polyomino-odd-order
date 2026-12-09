@@ -2,11 +2,11 @@
   "creators": [
     {
       "name": "Hughes, Tyler B.",
-      "orcid": "https://orcid.org/0000-0001-6221-9014"
+      "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino (Full Pure-Kernel Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization (zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only) proving all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered claims (78 audited declarations in PolyominoOddOrder.VerifyMaxLean; 22 compared theorems in Palomar Comparator) of the companion preprint: no rectangle is tiled by five congruent copies of a non-rectangular polyomino (rotations and reflections allowed), hence no polyomino has order 5 (Corollary 67 via formal HasOrder); no tuple of the five search families has a proper non-rectangular solution for any n >= 1 (Theorem 8); plus an independent proof of the three-copy theorem (Stewart-Wormstein 1992; Maltby 1994) and the disconnected 5-copy tiling witness. AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof.",
+  "title": "Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem",
+  "description": "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims; zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) on tilings of a rectangle by congruent copies of one polyomino, proving Corollary A19 (no rectangle is tiled by five congruent copies of a non-rectangular polyomino), Corollary 66 (no polyomino has order 5), Theorem 8, and Theorem 62. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -15,8 +15,7 @@
     "Lean 4",
     "formalized mathematics",
     "theorem proving",
-    "combinatorics",
-    "polyomino"
+    "combinatorics"
   ],
   "related_identifiers": [
     {
@@ -50,5 +49,5 @@
       "resource_type": "publication-article"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }

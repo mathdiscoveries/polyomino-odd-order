@@ -1,0 +1,259 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "7fa67744abeb332d903769e65e118de99ef96ecfb204dfacfa53e54a516864c6",
+  "source_doc": "sources/statements.md",
+  "claims": [
+    {
+      "claim_id": "C1a",
+      "informal_statement": "Let a, b >= 2. If S is a connected subset of R meeting both the left and the right column, and S' is a connected subset of R meeting both the bottom and the top row, then S and S' share a cell.",
+      "lean_theorem": "PolyominoOddOrder.corollary1a_crossing",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous",
+      "lean_statement_sha256": "717a1134391e97fbefc18a7588a96e58ba723f5c841033fe62128ccd7b78ca03",
+      "comparison": "Both dimensions are at least two. Each connected set lies in R and meets its specified opposite sides. The shared cell is existential."
+    },
+    {
+      "claim_id": "L2",
+      "informal_statement": "No tile contains two opposite corner cells of R.",
+      "lean_theorem": "PolyominoOddOrder.lemma2_no_opposite_corners",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.lemma2_no_opposite_corners_nonvacuous",
+      "lean_statement_sha256": "083039e43e13b8ae099f2d7e3a3429ab36f770bbb020c47f90453cf688b1e266",
+      "comparison": "Under the standing tiling assumptions with k ≥ 2, each tile separately excludes both diagonal pairs. Thin rectangles use the same corner labels."
+    },
+    {
+      "claim_id": "L3",
+      "informal_statement": "Suppose a tile T contains the two corner cells (0, 0) and (a - 1, 0). Then T contains every cell of row 0.",
+      "lean_theorem": "PolyominoOddOrder.lemma3_adjacent_corners_full_row",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.lemma3_adjacent_corners_full_row_nonvacuous",
+      "lean_statement_sha256": "71f7a293bbf1b5529f7fa9879aa7c45bc42562802cc9e3862c66ee6ded0053d0",
+      "comparison": "Both bottom corners belong to the selected tile. The conclusion ranges over every integer 0 ≤ x < a on row zero, including the single-cell row when a = 1."
+    },
+    {
+      "claim_id": "T62",
+      "informal_statement": "No rectangle is tiled by exactly three congruent non-rectangular polyominoes (grid isometries, reflections included).",
+      "lean_theorem": "PolyominoOddOrder.theorem62_no_three_copy_tiling",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem62_no_three_copy_tiling_nonvacuous",
+      "lean_statement_sha256": "654b31f700922d3cb6d34f3d6b4e268690711585a0ee68eda960fe988b105f2e",
+      "comparison": "Each Fin 3 family is excluded for every integer rectangle and every non-rectangular polyomino. Congruence includes reflections."
+    },
+    {
+      "claim_id": "T21",
+      "informal_statement": "Fix n. Suppose that, over all rectangles and boxes allowed in section 1, no tuple of I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle. Then no rectangle is tiled by exactly 3, and none by exactly 5, congruent copies of a non-rectangular polyomino with n cells.",
+      "lean_theorem": "PolyominoOddOrder.theorem21_search_bridge",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem21_search_bridge_nonvacuous",
+      "lean_statement_sha256": "28c94b7e8a10dd45b5ac17e03323e2da645472137b96ff8d23f012769dbbcae2",
+      "comparison": "An injective numbering implements the fixed numbering of placements. Absence of a non-rectangular proper solution in all five families over all boxes implies both tiling exclusions for each P of cardinality n."
+    },
+    {
+      "claim_id": "A18",
+      "informal_statement": "Let P be a polyomino that is not a rectangle. There is no 5-copy tiling T_1, ..., T_5 of a rectangle R(a, b) by P in which the four corner cells of R lie in four distinct tiles.",
+      "lean_theorem": "PolyominoOddOrder.theoremA18_no_case_one_tiling",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous",
+      "lean_statement_sha256": "ed5bcaebab7f17a7cf9f824a4e58f6b31a51cfdb861be6e5e36f0e4ee3d43681",
+      "comparison": "The negation encloses the five-copy tiling together with distinct corner ownership. Coverage supplies an owner for every corner and disjointness makes each owner unique."
+    },
+    {
+      "claim_id": "A19",
+      "informal_statement": "No rectangle is tiled by exactly five congruent copies of a non-rectangular polyomino.",
+      "lean_theorem": "PolyominoOddOrder.corollaryA19_no_five_copy_tiling",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
+      "lean_statement_sha256": "8cb89544b1cb957e8d78a0fe94148efdb5cbbbaaf8857dab66982ff02c30dd8b",
+      "comparison": "Every Fin 5 candidate fails the tiling predicate for a nonempty connected shape unequal to its bounding box. The exclusion has no corner condition."
+    },
+    {
+      "claim_id": "T_trans",
+      "informal_statement": "Tiling an arbitrary translated grid rectangle [x0, x0 + a) x [y0, y0 + b) with k congruent copies of P is equivalent to tiling R(a, b) with k congruent copies of P.",
+      "lean_theorem": "PolyominoOddOrder.tilesTranslatedRectangle_iff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.tilesTranslatedRectangle_iff_nonvacuous",
+      "lean_statement_sha256": "7beca7ac673d664b962677572310d8f1e5a1179afd641078f06c6f2a59f3a423",
+      "comparison": "Existence on each side of the equivalence has its own tile family. The same P, natural k, integer dimensions and specified offset are used, with half-open coordinate intervals."
+    },
+    {
+      "claim_id": "O_rect",
+      "informal_statement": "Every rectangular polyomino has formal polyomino order 1.",
+      "lean_theorem": "PolyominoOddOrder.isRectangular_hasOrder_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous",
+      "lean_statement_sha256": "d76a92f0cc1a1d9302a7471cf7b5892d6afee927b17053f7ec7ab6c6a1939e42",
+      "comparison": "For a polyomino equal to its bounding box, one copy attains the least positive tiling count."
+    },
+    {
+      "claim_id": "O_one",
+      "informal_statement": "Every cell set of formal polyomino order 1 is rectangular.",
+      "lean_theorem": "PolyominoOddOrder.isRectangular_of_hasOrder_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.isRectangular_of_hasOrder_one_nonvacuous",
+      "lean_statement_sha256": "9c9901ff214c20232e8895ee3d0cd6c91d0386787122357550ddadb1951615a7",
+      "comparison": "The implication from attained order one to equality with the bounding box covers every finite cell set, including the empty set."
+    },
+    {
+      "claim_id": "O_ne3",
+      "informal_statement": "No polyomino has formal polyomino order 3.",
+      "lean_theorem": "PolyominoOddOrder.hasOrder_ne_three",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous",
+      "lean_statement_sha256": "1c92256815aed9f6bdb5e0c6930970cde244650db5365364a742e84b4c918310",
+      "comparison": "For every polyomino the least positive tiling count cannot be three. This permits rectangular polyominoes that admit a three-copy tiling."
+    },
+    {
+      "claim_id": "C67",
+      "informal_statement": "No polyomino has formal polyomino order 5.",
+      "lean_theorem": "PolyominoOddOrder.corollary67_no_polyomino_order_five",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
+      "lean_statement_sha256": "2ebd4b8b41154435d09bbb9107fca0ecb321f43991cebfd19f68309d571684c8",
+      "comparison": "For every polyomino the least positive tiling count cannot be five. Rectangular polyominoes are included."
+    },
+    {
+      "claim_id": "W_mono",
+      "informal_statement": "The 1-cell monomino {(0, 0)} has formal polyomino order 1.",
+      "lean_theorem": "PolyominoOddOrder.monomino_hasOrder_one",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "lean_statement_sha256": "1aa15060896712f5993ed6e18eea33f38f415d7cf3718230df559d0da045343e",
+      "comparison": "The closed statement asserts attained minimum one for the specified singleton."
+    },
+    {
+      "claim_id": "W_ltrom",
+      "informal_statement": "The 3-cell L-tromino {(0, 0), (1, 0), (0, 1)} has formal polyomino order 2.",
+      "lean_theorem": "PolyominoOddOrder.lTromino_hasOrder_two",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "lean_statement_sha256": "8e61c926489f06f51c2a7afe14e481eadfcd74db648b35f3493eafbe119f2f8f",
+      "comparison": "The closed statement asserts a two-copy tiling and minimality for precisely the three specified cells of the L."
+    },
+    {
+      "claim_id": "T8_all",
+      "informal_statement": "For every placement numbering num and every n >= 0, no tuple of the five search families I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle.",
+      "lean_theorem": "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem8_no_nonrectangular_search_solution_nonvacuous",
+      "lean_statement_sha256": "6def413aedbf96a9e6d6deb42629be6ddb69cc71c6edcffcbf45a97fa4fef988",
+      "comparison": "All natural n, including zero, and all numbering functions are quantified. The existential exclusion covers all integer dimensions, all five families, and proper non-rectangular solutions."
+    },
+    {
+      "claim_id": "T8_460",
+      "informal_statement": "For every placement numbering num and every n with 1 <= n <= 460, no tuple of the five search families I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle.",
+      "lean_theorem": "PolyominoOddOrder.theorem8_c5t_le_460",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem8_c5t_le_460_nonvacuous",
+      "lean_statement_sha256": "fdaddc7f35b68598b7b3dfd4faf3a98647f9287872b555900b688985e0f3b66c",
+      "comparison": "The same five-family exclusion holds for every numbering at both endpoints and all natural n between 1 and 460."
+    },
+    {
+      "claim_id": "T8_small",
+      "informal_statement": "For every placement numbering num, every n <= 2, and all integers a, b, w, h, all five search families I(5), H1(5), H2(5), H1(3), and H2(3) are empty.",
+      "lean_theorem": "PolyominoOddOrder.search_families_empty_small",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.search_families_empty_small_nonvacuous",
+      "lean_statement_sha256": "1e641654e40089691b60588eb3a408fd82e422024be0f2a648e940acf4affdc2",
+      "comparison": "At n = 0, 1, 2 every tuple fails family membership itself, for all four integer dimensions and every numbering. Fin 5 and Fin 3 match the five named alternatives."
+    },
+    {
+      "claim_id": "P3",
+      "informal_statement": "Let P be a non-rectangular polyomino and let a, b be integers. There is no 5-copy tiling of R(a, b) by P in which two of the four corner cells of R(a, b) lie in the same tile (equivalently, in every 5-copy tiling of R(a, b) by P, the four corner cells lie in four distinct tiles).",
+      "lean_theorem": "PolyominoOddOrder.proposition3_corners_in_distinct_tiles",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
+      "lean_statement_sha256": "97fe0fee65c7fcd1a12587d373cdc91bffade82fb8a864c50587e3d5f024a2f0",
+      "comparison": "For a non-rectangular polyomino the forbidden conjunction is a five-copy tiling with a failure of distinct corner ownership. Its implication form forces four distinct owners."
+    },
+    {
+      "claim_id": "W_disc",
+      "informal_statement": "Connectedness cannot be dropped: five congruent copies (discTiles) of the non-rectangular disconnected 6-cell set discProto tile R(5, 6) with the four corner cells in four distinct tiles.",
+      "lean_theorem": "PolyominoOddOrder.disconnected_five_copy_witness",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "lean_statement_sha256": "bd35f47388116513780458b40170bc7a06fa32f4d2e0049d8233a2826ffdf9f2",
+      "comparison": "The closed conjunction checks disconnectedness, failure of rectangularity, the specified five-copy partition of R(5,6), and four distinct corner owners. The literal prototile has six cells."
+    },
+    {
+      "claim_id": "P4",
+      "informal_statement": "Let P be a polyomino, let k >= 0 be a natural number, let a, b be integers, and let T_1, ..., T_k be a k-copy tiling of R(a, b) by P. Then every tile T_i meets each of the four sides of R(a, b) — row 0, row b - 1, column 0, and column a - 1 — in an interval of cells (possibly empty).",
+      "lean_theorem": "PolyominoOddOrder.sides_are_intervals",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PolyominoOddOrder.Sanity.sides_are_intervals_nonvacuous",
+      "lean_statement_sha256": "ac636776aaa44d568b8489a86aa2da5f8983e9cc9ab65de1822d744d5897ddd5",
+      "comparison": "For every polyomino, natural k, integer dimensions, actual tiling and tile index, the four boundary slices satisfy integer betweenness. Empty and singleton slices qualify. Fin 0 supplies no tile index."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.FamilyH1",
+      "line": 439,
+      "justification": "Dimensions a, b, h are integers. The bounds b − 1, a + h − 1 and the placement offsets a − h and b − a all use integer subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.FamilyH2",
+      "line": 480,
+      "justification": "The left operand of a + h − 1 is an integer. The cast of n is to ℤ. The other offsets b − h, b − 2, a − h and b − a − 1 also have type ℤ."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.FamilyI",
+      "line": 404,
+      "justification": "Widths w and h are integers. The box inequality compares w + h − 1 with n coerced to ℤ."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.boxSymm",
+      "line": 303,
+      "justification": "The box dimensions and both coordinates of c are integers. Each reflected coordinate w − 1 − c.1 or h − 1 − c.2 is signed."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.corner",
+      "line": 163,
+      "justification": "Integer dimensions a and b supply both corner offsets a − 1 and b − 1. Fin 4 only indexes the corner."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.lemma2_no_opposite_corners",
+      "line": 230,
+      "justification": "Both diagonals use integer coordinates a − 1 and b − 1. The natural copy count only determines Fin k."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.lemma3_adjacent_corners_full_row",
+      "line": 246,
+      "justification": "The bottom-right corner uses integer a − 1. The row variable x is also an integer."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PolyominoOddOrder.sides_are_intervals",
+      "line": 700,
+      "justification": "Both boundary offsets b − 1 on line 700 and a − 1 on line 701 have type ℤ. The natural k only indexes tiles."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

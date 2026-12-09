@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.Frame5Sides
@@ -19,7 +24,7 @@ through `Frame5.flipY` and `Frame5.transpose`.
 | (T4) symmetry | `Frame5.T4_sets`, `T4_flipX`, `T4_flipY`, `T4_halfTurn`, `T4_quarter` |
 | (T5) strip | `Frame5.T5_bottom`, `T5_top`, `T5_left`, `T5_right` |
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 2.
+Source: `report-A2.md`, section 2.
 -/
 
 @[expose] public section

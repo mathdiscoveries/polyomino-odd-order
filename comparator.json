@@ -20,10 +20,8 @@
     "PolyominoOddOrder.theorem8_c5t_le_460",
     "PolyominoOddOrder.search_families_empty_small",
     "PolyominoOddOrder.proposition3_corners_in_distinct_tiles",
-    "PolyominoOddOrder.proposition4_sides_are_intervals",
-    "PolyominoOddOrder.proposition5_corner_tile_sides",
-    "PolyominoOddOrder.proposition6_free_tile_one_side",
-    "PolyominoOddOrder.disconnected_five_copy_witness"
+    "PolyominoOddOrder.disconnected_five_copy_witness",
+    "PolyominoOddOrder.sides_are_intervals"
   ],
   "definition_names": [],
   "permitted_axioms": [

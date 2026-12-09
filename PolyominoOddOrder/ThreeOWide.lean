@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.ThreeOTall
@@ -19,7 +24,7 @@ is case (e). The file ends with the entry statement of section 5.3, `three_O`.
 Entry statement (binding): `three_O`. A proof unit may reshape the nodes marked
 PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 5.3.
+Source: `report-A2.md`, section 5.3.
 -/
 
 @[expose] public section

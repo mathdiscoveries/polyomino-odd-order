@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem"
-  description: "Lean 4.35 + Mathlib pure-kernel formalization of 22 compared statements (78 audited public declarations across 41 closure files, covering all 4 of 4 main results and all 66 of 66 numbered paper claims with zero sorry, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Corollary A19 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 62 (three-copy theorem, independently proved), formal polyomino order (hasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including n <= 460), Propositions 3-6, and the disconnected 5-copy witness. No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order."
+  description: "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean across 44 closure files, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims with zero sorry in library proofs, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Corollary A19 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 62 (three-copy theorem, independently proved), formal polyomino order (HasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including 1 <= n <= 460), Proposition 3 (four corners in distinct tiles), general Proposition 4 (sides_are_intervals), and the disconnected 5-copy witness. No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order."
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -24,18 +24,19 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (version 2). Main results: 4 of 4 in Lean (100%);
+      The companion paper (edition 2026-12-07-v4). Main results: 4 of 4 in Lean (100%);
       abstract claims: 5 of 5 in Lean (100%); all 66 of 66 numbered theorems,
       propositions, lemmas, and corollaries proved unconditionally in pure-kernel
-      Lean 4.35 + Mathlib (78 audited declarations across 41 hashed closure files,
-      zero sorry, zero native_decide, standard axioms only). Theorem 62 (three
-      copies) is printed prior work and is listed below; the proof here is an
-      independent proof. Theorem 8 (theorem8_no_nonrectangular_search_solution and
-      theorem8_c5t_le_460) and formal polyomino order (corollary67_no_polyomino_order_five)
-      are now proved unconditionally inside the pure Lean 4 kernel without relying
-      on external search logs. AI research agents built and directed by Tyler B.
-      Hughes generated and checked this work. No human mathematician has yet
-      refereed the proof.
+      Lean 4.35 + Mathlib (1,072 declarations explicitly listed in
+      PolyominoOddOrder/Verify.lean across 44 closure files, zero sorry in Solution.lean and library proofs, zero
+      native_decide, standard axioms only). Theorem 62 (three copies) is printed
+      prior work and is listed below; the proof here is an independent proof.
+      Theorem 8 (theorem8_no_nonrectangular_search_solution and
+      theorem8_c5t_le_460) and formal polyomino order
+      (corollary67_no_polyomino_order_five) are proved unconditionally inside
+      the pure Lean 4 kernel without relying on external search logs. AI systems
+      generated and checked this work. No human mathematician has yet refereed
+      the proof.
   - title: "Polyominoes of order 3 do not exist"
     authors:
       - "I. N. Stewart"
@@ -59,7 +60,7 @@ sources:
     relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
-      Read in full by an earlier agent unit of this work. It generalises the
+      Read in full by AI systems in this work. It generalises the
       three-copy result to all trisections of a rectangle; Theorem 62 is its
       polyomino case, proved here independently.
   - title: "Some Open Problems in Polyomino Tilings"
@@ -72,9 +73,11 @@ sources:
     author_endorsement: not-contacted
     note: >-
       In Developments in Language Theory (DLT 2018). Read in full in the
-      author's copy, where the question is Open Problem 11: "Is there a
-      polyomino of order 5?". Corollary A19 and corollary67_no_polyomino_order_five of this package answer it using formal polyomino order (hasOrder). The Springer version of
-      record is unread [to check].
+      9-page author's copy (SHA-256 bf4bad6e6482ee54a4e48e6d3e2a10aefbed187a668eedcaaf46136ae8e99c9d),
+      where the question is Open Problem 11: "Is there a polyomino of order 5?".
+      Corollary A19 and corollary67_no_polyomino_order_five of this package answer it
+      using formal polyomino order (HasOrder). Citations here are scoped strictly to
+      the author's copy; the LNCS published pagination was not consulted.
   - title: "Tiling Rectangles and Half Strips with Congruent Polyominoes"
     authors:
       - "Michael Reid"
@@ -129,7 +132,7 @@ sources:
       - "Yang Wang"
     id: "https://doi.org/10.23638/dmtcs-22-1-21"
     type: paper
-    location: "Discrete Mathematics & Theoretical Computer Science 22 (2020)"
+    location: "Discrete Mathematics & Theoretical Computer Science 22 (2020) (arXiv:2001.03289)"
     relationship: background
     author_endorsement: not-contacted
     note: >-
@@ -149,33 +152,43 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: >-
-      The arXiv version (2104.04940 v4) read; the published version [to check].
-      It reports that
+      The 15-page arXiv preprint (arXiv:2104.04940v4, SHA-256
+      3f94b7da9900e24bcb29175d367717d7f52e450f741b2028bf3ccdb67cd3e31b) was read in
+      full; citations here are scoped strictly to arXiv:2104.04940v4 (the Elsevier
+      typeset version was not consulted). It reports that
       Yuan, Zamfirescu and Zamfirescu verified the convex case for five tiles,
       and that a conjecture attributed to Danzer, for five congruent polygons
       that need not be convex, remains open. A polyomino that is not a rectangle
       is not convex.
 
-related_formalizations: []
+related_formalizations:
+  - name: "No rectangle is tiled by five congruent copies of a non-rectangular polyomino (v1 Palomar registration)"
+    id: "PALOMAR-2026-11-26-000037"
+    location: "https://github.com/mathdiscoveries/polyomino-odd-order"
+    relationship: "supersedes"
+    note: "Earlier registration covered the initial seven target theorems; this package preserves all seven unchanged and expands coverage to 20 compared theorems while formalizing all 66 numbered paper claims."
 
 status:
   scope: >-
-    Proved in Lean 4.35 + Mathlib with standard axioms only: 22 of 22 compared
-    statements (zero sorry, zero native_decide; 78 audited public declarations
-    verified by PolyominoOddOrder/VerifyMaxLean.lean across 41 hashed closure
-    files, covering all 4 of 4 main results and all 66 of 66 numbered paper
-    claims). Preserves all 7 compared v1 statements verbatim and adds 15 new
-    compared theorems covering formal polyomino order (hasOrder,
-    corollary67_no_polyomino_order_five, hasOrder_ne_three,
-    isRectangular_hasOrder_one, isRectangular_of_hasOrder_one,
+    Proved in Lean 4.35 + Mathlib with standard axioms only: 20 of 20 compared
+    statements (zero sorry in Solution.lean and library proofs, zero native_decide;
+    1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean across 44 closure
+    files, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all
+    66 of 66 numbered paper claims). Preserves all 7 compared v1 statements
+    verbatim and adds 13 non-vacuous v2 compared theorems covering formal
+    polyomino order (HasOrder, corollary67_no_polyomino_order_five,
+    hasOrder_ne_three, isRectangular_hasOrder_one, isRectangular_of_hasOrder_one,
     monomino_hasOrder_one, lTromino_hasOrder_two), unconditional Theorem 8 / C5-T
     search exclusion (theorem8_no_nonrectangular_search_solution,
-    theorem8_c5t_le_460, search_families_empty_small), Propositions 3-6
-    (proposition3_corners_in_distinct_tiles, proposition4_sides_are_intervals,
-    proposition5_corner_tile_sides, proposition6_free_tile_one_side), and the
-    disconnected 5-copy witness (disconnected_five_copy_witness).
-    sorry_count does not count the sorry bodies of the statements in
-    Challenge.lean, which Solution.lean proves.
+    theorem8_c5t_le_460, search_families_empty_small), Proposition 3 in
+    non-vacuous Case (II) form (proposition3_corners_in_distinct_tiles), general
+    Proposition 4 (sides_are_intervals, holding for any polyomino and any number
+    of tiles k), and the disconnected 5-copy witness
+    (disconnected_five_copy_witness); the 5-copy Case (I) specializations
+    (Propositions 4-6) remain proved and axiom-audited inside
+    PolyominoOddOrder/MaxLeanOrderSearch.lean and Verify.lean. sorry_count does
+    not count the sorry bodies of the statements in Challenge.lean, which
+    Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -184,32 +197,38 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents wrote the statements, the proofs and the Lean 4 + Mathlib formalization, and separate agents checked the statements against the source text."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, PolyominoOddOrder/Verify.lean) and Palomar Comparator; individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
-        hardware: "local machine"
-      prompting_notes: "Statement-first formalization of written proofs."
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel and Palomar Comparator."
   spend_usd: "not tracked"
-  notes: "No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and PolyominoOddOrder/Verify.lean axiom checks) and Palomar Comparator performed mechanical proof checking. Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
     Lemma 3 is stated for the bottom side. Corollary A19 is stated as its
-    sentence before the parentheses, which give its derivation. Theorem A18 is
-    stated with the tiling and the corner condition inside the negation, as in
-    the source. A rectangle is R a b, with lower-left cell (0, 0).
+    sentence before the parentheses, which give its derivation. Theorem A18 and
+    Proposition 3 are stated with the 5-copy tiling and corner condition inside
+    the negation (matching non-vacuity checks; Sanity.lean proves equivalence to
+    the implication forms). A rectangle is R a b, with lower-left cell (0, 0).
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
+    - "AI systems (automated statement-fidelity assessment)"
   notes: >-
-    Separate cross-family agents audited all 66 numbered claims (7 version 1 + 59
-    Max-Lean claims, 66 of 66 exact) against the manuscript text. Axioms across
-    all 78 audited declarations are printed by PolyominoOddOrder/VerifyMaxLean.lean.
-    Independent kernel verification is left to Palomar's report. No human
+    Checked via PolyominoOddOrder/Verify.lean and PolyominoOddOrder/Sanity.lean
+    (zero sorry in Solution.lean and library proofs, zero native_decide, standard
+    axioms only across all 1,072 declarations explicitly listed in
+    PolyominoOddOrder/Verify.lean). Independent mechanical Lean checking and
+    automated editorial review are performed through the Palomar submission
+    pipeline. An automated statement-fidelity assessment recorded in
+    PolyominoOddOrder/fidelity.json maps all 20 compared formal Lean theorem
+    statements against their informal mathematical statements, together with
+    non-vacuity witness references and domain/quantifier signoffs. No human
     mathematician has yet refereed the proof.
 
 alignment:
@@ -271,11 +290,11 @@ alignment:
       module: "Solution"
       status: proved
       note: "No polyomino has formal polyomino order 3 (from theorem62_no_three_copy_tiling)."
-    - source: "Corollary 67 / Corollary 1 (no polyomino has order 5)"
+    - source: "Corollary 66 (no polyomino has order 5)"
       lean: "PolyominoOddOrder.corollary67_no_polyomino_order_five"
       module: "Solution"
       status: proved
-      note: "No polyomino has formal polyomino order 5 (answers Winslow Open Problem 11 directly in terms of hasOrder)."
+      note: "No polyomino has formal polyomino order 5 (answers Winslow Open Problem 11 directly in terms of HasOrder)."
     - source: "Monomino has order 1 (non-vacuity witness)"
       lean: "PolyominoOddOrder.monomino_hasOrder_one"
       module: "Solution"
@@ -305,26 +324,16 @@ alignment:
       lean: "PolyominoOddOrder.proposition3_corners_in_distinct_tiles"
       module: "Solution"
       status: proved
-      note: "In any 5-copy tiling of R(a, b) by a non-rectangular polyomino, the four corner cells lie in four distinct tiles."
-    - source: "Proposition 4 (sides of tiles along rectangle boundary are intervals)"
-      lean: "PolyominoOddOrder.proposition4_sides_are_intervals"
-      module: "Solution"
-      status: proved
-      note: "Boundary intersections of tiles in a 5-copy tiling form intervals."
-    - source: "Proposition 5 (corner tile sides)"
-      lean: "PolyominoOddOrder.proposition5_corner_tile_sides"
-      module: "Solution"
-      status: proved
-      note: "Each corner tile meets exactly two adjacent sides of the rectangle."
-    - source: "Proposition 6 (free tile meets at most one side)"
-      lean: "PolyominoOddOrder.proposition6_free_tile_one_side"
-      module: "Solution"
-      status: proved
-      note: "The fifth (non-corner) tile meets at most one side of the rectangle."
+      note: "There is no 5-copy tiling of R(a, b) by a non-rectangular polyomino in which two corner cells lie in the same tile (non-vacuous Case (II) form; equivalent to the four corners lying in four distinct tiles)."
     - source: "Disconnected 5-copy tiling witness"
       lean: "PolyominoOddOrder.disconnected_five_copy_witness"
       module: "Solution"
       status: proved
       note: "Connectivity is necessary: five congruent copies of a disconnected 6-cell set tile R(5, 6)."
+    - source: "Proposition 4 — General (every tile meets every side of R in an interval)"
+      lean: "PolyominoOddOrder.sides_are_intervals"
+      module: "Solution"
+      status: proved
+      note: "For any polyomino P and any k-copy tiling of R(a, b) by P, every tile meets row 0, row b - 1, column 0, and column a - 1 in an interval of cells (possibly empty); non-vacuous general form of Proposition 4."
 
 acknowledgements: "Built on Lean 4 and Mathlib."

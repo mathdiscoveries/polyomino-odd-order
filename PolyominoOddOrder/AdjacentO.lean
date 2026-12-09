@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import PolyominoOddOrder.AdjacentN
@@ -23,7 +28,7 @@ the reflection of `R a b` in its vertical midline, `(h, v, h, v)`,
 Entry statement (binding): `adj_O`. A proof unit may reshape the nodes marked
 PROVISIONAL.
 
-Source: `theoretician/report-A2.md` (goals lab, commit `076d663`), section 6.3.
+Source: `report-A2.md`, section 6.3.
 -/
 
 @[expose] public section

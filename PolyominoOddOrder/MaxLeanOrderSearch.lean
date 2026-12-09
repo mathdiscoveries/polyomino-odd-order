@@ -14,7 +14,7 @@ public import PolyominoOddOrder.SearchBridge
 Pure-kernel Lean 4 formalizations (`0 sorry`, `0 native_decide`, standard axioms
 `{propext, Classical.choice, Quot.sound}` only) covering:
 
-1. **Order of a polyomino & Corollary 67 (`cor:order`)**: formal definition of
+1. **Order of a polyomino & Corollary 66 (`cor:order`)**: formal definition of
    `TilesRectangle` and `HasOrder`, equivalence with arbitrary translated grid
    rectangles, `isRectangular_hasOrder_one`, `hasOrder_ne_three`,
    `corollary67_no_polyomino_order_five`, and non-vacuity witnesses
@@ -37,7 +37,7 @@ Pure-kernel Lean 4 formalizations (`0 sorry`, `0 native_decide`, standard axioms
 
 namespace PolyominoOddOrder
 
-/-! ## 1. Order of a polyomino and Corollary 67 (`cor:order`) -/
+/-! ## 1. Order of a polyomino and Corollary 66 (`cor:order`) -/
 
 /-- `P` tiles some grid rectangle `R a b` with `k` congruent copies (`k ≥ 1`). -/
 def TilesRectangle (P : Finset Cell) (k : ℕ) : Prop :=
@@ -147,7 +147,7 @@ theorem hasOrder_ne_three (P : Finset Cell) (hP : IsPolyomino P) : ¬ HasOrder P
   · obtain ⟨⟨-, a, b, t, ht⟩, -⟩ := hord
     exact theorem62_no_three_copy_tiling P hP hr a b t ht
 
-/-- **Corollary 67 (`cor:order`)**: No polyomino has order 5.
+/-- **Corollary 66 (`cor:order`)**: No polyomino has order 5.
 A rectangular polyomino has order 1, and a non-rectangular polyomino does not
 tile any rectangle with exactly five congruent copies by Theorem 1. -/
 theorem corollary67_no_polyomino_order_five (P : Finset Cell) (hP : IsPolyomino P) :
@@ -696,16 +696,14 @@ theorem familyH2_of_typeH2 (num : Placement → ℕ) (hnum : Function.Injective 
 
 /-! ## 3. Propositions 3–6 (`thm:corners`, `thm:intervals`, `thm:corner-sides`, `thm:free-tile`) -/
 
-/-- **Proposition 3 (`thm:corners`)**: In a 5-copy tiling of `R(a, b)` by a
-non-rectangular polyomino, no tile contains two of the four corner cells of
-`R(a, b)`; hence the four corner cells lie in four distinct tiles. -/
+/-- **Proposition 3 (`thm:corners`)**: There is no 5-copy tiling of `R(a, b)` by a
+non-rectangular polyomino in which two of the four corner cells of `R(a, b)` lie in
+the same tile (equivalently, in every such tiling the four corner cells lie in four
+distinct tiles; proved from Case (II) alone via `corners_in_distinct_tiles`). -/
 theorem proposition3_corners_in_distinct_tiles (P : Finset Cell) (hP : IsPolyomino P)
-    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell)
-    (ht : IsTiling P a b t) :
-    CornersInDistinctTiles a b t ∧
-      ∀ (i : Fin 5) (j j' : Fin 4), j ≠ j' → ¬ (corner a b j ∈ t i ∧ corner a b j' ∈ t i) := by
-  have hI := corners_in_distinct_tiles P hP hnr a b t ht
-  exact ⟨hI, fun i j j' hne h => hne (hI i j j' h.1 h.2)⟩
+    (hnr : ¬ IsRectangular P) (a b : ℤ) (t : Fin 5 → Finset Cell) :
+    ¬ (IsTiling P a b t ∧ ¬ CornersInDistinctTiles a b t) :=
+  fun h => h.2 (corners_in_distinct_tiles P hP hnr a b t h.1)
 
 /-- **Proposition 4 (`thm:intervals`)**: In a 5-copy tiling of `R(a, b)` by a
 non-rectangular polyomino with the four corner cells in four distinct tiles,
