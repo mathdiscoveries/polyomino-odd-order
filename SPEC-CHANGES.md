@@ -1,9 +1,18 @@
-# Changes to the target specification
+# Changes to the target specification (historical v1 archive log)
 
-State: seven statements, all proved. A18 and A19 are proved by `case_one_absurd` and
-`no_five_copy` (`CaseIClosure.lean`). The library was assembled on lab main at 6486f8d
-and audited there by a cross-family seat (`PolyominoOddOrder/audit.md`). The receipt
-of the seven statements replaces that of the nine (865209d).
+*Historical note: This file preserves a development checklist from the initial
+7-statement v1 phase (`PALOMAR-2026-11-26-000037`), superseded by the current
+20-statement package in `Challenge.lean`, `Solution.lean`, `comparator.json`,
+and `PolyominoOddOrder/fidelity.json`. Remarks below record historical local
+development steps rather than automated review established by this standalone
+package (internal audit transcripts are omitted from the standalone export; see
+`README.md` and `PolyominoOddOrder/receipt.json` for shipped verification evidence).*
+
+State at v1 assembly: seven statements, all proved. A18 and A19 are proved by
+`case_one_absurd` and `no_five_copy` (`CaseIClosure.lean`). The v1 library was
+assembled on lab main at 6486f8d with an internal automated statement check
+(omitted from the standalone export). The receipt of the seven statements
+replaced that of the nine (865209d).
 
 | increment | commits | statements after it |
 |---|---|---|
@@ -46,7 +55,7 @@ removed in 46ae53f.
 * **46ae53f, (e), (f), (g) retired.** By (j) the 5-copy tiling in their hypotheses does
   not exist. No witness can exist, and the conditional receipts cannot bind: registered,
   the problem is asserted by (j); unregistered, the receipts name no open problem. The
-  gate refused all four and the independent auditor flagged the same four as blocking (d086f7c).
+  gate refused all four and the historical internal automated check flagged the same four as blocking (d086f7c).
   Decided by the maintainer. Not restated without non-rectangularity: a change made only
   to find a witness would be artificial. `FiveCopyConjecture` went too: (j) has its content.
 * **`RowInterval`, `ColInterval`, `side`** stay in the Spec and in `Defs.lean` because the
@@ -84,9 +93,9 @@ on a branch that holds the proofs and this branch.
    stay if `the fidelity-packet CLI -d . -t PolyominoOddOrder` gives the same file (sha256
    a92e8aea3b6eeb6c81149000f54e083f1df02a1bc750dbed4d36bf950fb7f5ae); otherwise a new seat.
    `sources_sha256` last, after the final `.lean` change.
-9. `audit.md`: a new cross-family audit of the assembled library (seven statements); add the
-   seat back to `auditors`. The present file is about the nine statements at 5477693 and says
-   that `FiveCopyConjecture` is never asserted.
+9. Internal statement-check note (omitted from the standalone export): a refresh for the
+   assembled v1 library (seven statements). The earlier draft covered the nine statements
+   at 5477693 and noted that `FiveCopyConjecture` is never asserted.
 10. `the Lean verification CLI -d . -t PolyominoOddOrder -f -r sources/excerpts.md -o
     PolyominoOddOrder/receipt.json` (exit 0); commit the new receipt.
 11. Palomar, `../palomar`: `templates/README.md.in` (line 21, `FiveCopyConjecture` and the

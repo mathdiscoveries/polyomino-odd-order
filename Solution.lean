@@ -21,7 +21,8 @@ statements: formal `HasOrder`, Corollary 66, Theorem 8 for all `n` and
 `1 ≤ n ≤ 460`, Proposition 3 in non-vacuous Case (II) form, order-1/2/3/5
 witnesses, and the disconnected 5-copy witness).
 
-All library declarations (`PolyominoOddOrder.Verify`) depend exclusively on
-Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero
-`sorry` and zero `native_decide`. Generated and checked by AI systems.
+All 1,072 declarations explicitly listed in `PolyominoOddOrder/Verify.lean`
+(including all 20 compared theorems) depend exclusively on subsets of Lean's
+standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`
+in library proofs and zero `native_decide`. Generated and checked by AI systems.
 -/
