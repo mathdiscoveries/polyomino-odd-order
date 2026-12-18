@@ -16,13 +16,13 @@ planned in section 11. Its 16 files are now imported by `Main.lean` through
 `CaseIClosure.lean`, and the counts of sections 1 and 5 include them; the
 sections 2 to 10 are otherwise the plan of the first two increments.
 
-Sources are the parent archive's reports at commit `e5ca51d` of the parent lab:
+Sources are the companion working drafts:
 R1 = `working-drafts/report.md`, R2 = `report-2.md`, R3 = `report-3.md`,
-R4 = `report-4.md`; and A2 = `working-drafts/report-A2.md` of this lab at commit
-`076d663`. The target statements quote them through `sources/excerpts.md`.
+R4 = `report-4.md`; and A2 = `working-drafts/report-A2.md`.
+The target statements quote them through `sources/excerpts.md`.
 
-The Spec is the one of the third increment (commits `7420bcf` and `46ae53f`,
-history in `SPEC-CHANGES.md`): seven statements, (a) to (d), (h), and the new
+The Spec is the one of the third increment (history in `SPEC-CHANGES.md`):
+seven statements, (a) to (d), (h), and the new
 (i) `theoremA18_no_case_one_tiling` and (j) `corollaryA19_no_five_copy_tiling`.
 The statements (e), (f), (g) of the second increment were retired; their proofs
 stay as internal theorems (section 4).
@@ -37,7 +37,7 @@ stay as internal theorems (section 4).
 | open (`sorry`) | 0 | same; the build of every module prints 7 sorry warnings, all from the Spec stubs |
 | target statements restated and derived from internal nodes | 7 of 7 | `Main.lean` has no `sorry` of its own |
 | target statements proved (no `sorryAx` in `Verify.lean`) | 7 of 7 | `Verify.lean`: every line shows `propext`, `Classical.choice`, `Quot.sound` only |
-| kernel comparator, `Main` against `Spec` | 7 theorems, 56 constants, 0 mismatches | `tools/comparator_check.py .` |
+| kernel comparator, `Main` against `Spec` | 7 theorems, 56 constants, 0 mismatches | the Lean verification CLI (section 2); the current comparison is recorded in `PolyominoOddOrder/receipt.json` (`kernel_fidelity`) |
 | block quotations checked against the reports | 33 of 33 found | `tools/quote_check.py . R1 R2 R3 R4 A2 sources/excerpts.md` |
 
 "Derived" means: each target statement has a Lean proof from the internal
@@ -70,7 +70,12 @@ structural equality of kernel terms: binder names and binder kinds count. So:
 * No proof unit touches `Defs.lean`, `Main.lean`, `Challenge.lean`, `Sanity.lean`,
   `Verify.lean` or the fidelity records.
 
-Run the comparator on the skeleton at any time:
+`tools/comparator_check.py` is a quick local helper, not the comparator: it
+checks that every theorem name in `comparator.json` is declared in
+`Challenge.lean` and that `Challenge` and `Solution` build. A successful exit
+does not show that the theorem types or the definitions they reach agree; that
+comparison is the kernel check above, recorded in `PolyominoOddOrder/receipt.json`
+(`kernel_fidelity`, spec module `Challenge`):
 
     python3 tools/comparator_check.py .
 
@@ -179,7 +184,7 @@ Statement level, one line per target statement (`<-` reads "is derived from"):
   `TypeH1.proposition27` (<- `corollary23` <- `theorem10`, `theorem22`; and
   `proposition28` <- `lemma25a` to `lemma25c`), `proposition61`.
 * (e), (f), (g) were retired from the Spec in the third increment
-  (`SPEC-CHANGES.md`, 46ae53f): Corollary A19 says that the 5-copy tiling in
+  (`SPEC-CHANGES.md`): Corollary A19 says that the 5-copy tiling in
   their hypotheses does not exist. Their proofs stay in the library as internal
   theorems, which the paper cites as steps and `Verify.lean` prints; the lines
   below are those internal theorems.
@@ -600,7 +605,9 @@ route is described in section 8 and needs no change to any statement.
 **Target statements.** I found none that cannot be proved as stated. Checked
 for each: the degenerate rectangles (`a <= 0`, `a = 1`, `b = 1`) and the
 coincidence of corner cells when `a = 1` or `b = 1`. In (b) and (c) the
-hypothesis `k >= 2` excludes the strips; in (d) to (g) "not rectangular" gives
+strips (`a = 1` or `b = 1`) are allowed (two monominoes tile `R 1 2` with
+`k = 2`); there `k >= 2` gives a second tile, so no tile contains both end
+cells of the strip, which `not_full_strip` in `Corners.lean` proves; in (d) to (g) "not rectangular" gives
 `a, b >= 2`. Statement (f) holds without two of its hypotheses (section 5,
 `CaseI.lean`); that makes it weaker than it could be, not false. In statement
 (h) every clause of `FamilyI 5` and of `IsProperSolution` was checked against
@@ -643,7 +650,7 @@ About 2,500 lines, independent of sections 5 to 5h of R4. Add it to
   small finite cases is fine. `autoImplicit` is off.
 * Build with `nice -n 15 env LEAN_NUM_THREADS=1 lake build PolyominoOddOrder.<File>`.
   Before reporting, run `python3 tools/stats.py .` and
-  `python3 tools/comparator_check.py .`.
+  `python3 tools/comparator_check.py .` (name and build check only; see section 2).
 * Doc comments keep citing the source by report, section and number; a block
   quotation (`> `) must be verbatim (`tools/quote_check.py`).
 
@@ -678,7 +685,7 @@ About 2,500 lines, independent of sections 5 to 5h of R4. Add it to
 
 The first two increments leave one case of five copies open: the four corner
 cells of the rectangle in four distinct tiles (case (I)). `report-A2.md`
-(`working-drafts/report-A2.md`, goals lab, commit `076d663`; A2 below) closes it by
+(`working-drafts/report-A2.md`; A2 below) closes it by
 hand. This section is the plan for its formalization: 16 new files, a compiled
 skeleton in which every step of A2 is a statement, and a cut into proof units.
 Sections 1 to 10 are unchanged and section 9 applies to every unit.
@@ -723,7 +730,7 @@ Counts of the architect's branch at the commit of this section
 
 The 69 open nodes of the three foundation files are open on the architect's
 branch only: the manager reports that the units A0a, A0b and A0c proved them
-with unchanged statements and that the result is on lab main (`6313213`); that
+with unchanged statements and that the result was merged; that
 build was not repeated here. The 70 open nodes of the case files are the work
 of the units C1 to C8.
 

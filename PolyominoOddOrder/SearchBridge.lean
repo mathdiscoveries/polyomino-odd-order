@@ -27,7 +27,7 @@ as the second choice, should case (II) not close.
 
 Sources: `report-3.md`, section 1 (placements, solutions, family I; lines
 30-63), section 2, Lemma 15 (a) and its proof (lines 80-106), Theorem 21 (lines
-162-173). Commit `e5ca51d`.
+162-173).
 -/
 
 @[expose] public section

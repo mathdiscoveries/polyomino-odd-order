@@ -35,7 +35,7 @@ this file may replace them, as long as the binding statements stay.
 
 Sources: `report.md` section 2, fact (F) (lines 54-66), Lemma 1 (lines 68-113),
 Corollary 1a (lines 115-132); `report-4.md` section 7, Remark after Lemma 56
-(line 503). Commit `e5ca51d`.
+(line 503).
 -/
 
 @[expose] public section

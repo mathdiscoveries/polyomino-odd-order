@@ -19,7 +19,7 @@ the row and column counts `u[x]`, `v[y]` of the reports.
 
 Sources: `report.md` section 1 (conventions) and the places in sections 2 of
 `report.md` and 1 to 8 of `report-4.md` where a connected set "has a cell in
-every row between" or "stays in one component". Commit `e5ca51d`.
+every row between" or "stays in one component".
 -/
 
 @[expose] public section

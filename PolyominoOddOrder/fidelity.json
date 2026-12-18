@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "7fa67744abeb332d903769e65e118de99ef96ecfb204dfacfa53e54a516864c6",
+  "sources_sha256": "09e9c6feab33c1516ee8170db2a6d79b7a3f67ac77a4c4af65036655f463f94f",
   "source_doc": "sources/statements.md",
   "claims": [
     {
@@ -208,25 +208,25 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "PolyominoOddOrder.FamilyH1",
-      "line": 439,
+      "line": 437,
       "justification": "Dimensions a, b, h are integers. The bounds b − 1, a + h − 1 and the placement offsets a − h and b − a all use integer subtraction."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PolyominoOddOrder.FamilyH2",
-      "line": 480,
+      "line": 478,
       "justification": "The left operand of a + h − 1 is an integer. The cast of n is to ℤ. The other offsets b − h, b − 2, a − h and b − a − 1 also have type ℤ."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PolyominoOddOrder.FamilyI",
-      "line": 404,
+      "line": 402,
       "justification": "Widths w and h are integers. The box inequality compares w + h − 1 with n coerced to ℤ."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PolyominoOddOrder.boxSymm",
-      "line": 303,
+      "line": 302,
       "justification": "The box dimensions and both coordinates of c are integers. Each reflected coordinate w − 1 − c.1 or h − 1 − c.2 is signed."
     },
     {
@@ -250,7 +250,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "PolyominoOddOrder.sides_are_intervals",
-      "line": 700,
+      "line": 698,
       "justification": "Both boundary offsets b − 1 on line 700 and a − 1 on line 701 have type ℤ. The natural k only indexes tiles."
     }
   ],

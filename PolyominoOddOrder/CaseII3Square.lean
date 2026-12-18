@@ -20,8 +20,6 @@ Notation: `T = t i₀` on row 0, `T' = t i₁` with spine row `b - 1`;
 `u_0 = colCount (t i₀) 0`, `u_1 = colCount (t i₀) (a - 1)`,
 `t = rowCount (t i₀) (d - 1)`; `G = F` when `(κ i₁).negX = false` and `G = H` when
 it is `true` (`TypeH2.mirror_form`).
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

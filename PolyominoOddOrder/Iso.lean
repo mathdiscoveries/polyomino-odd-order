@@ -20,7 +20,7 @@ translation composed with one of the 8 rotations and reflections of the
 square"); `report-2.md`, Lemma 9 ("The 8 symmetries of the square either keep
 both axis directions or exchange them"); `report-4.md` section 5d (`F` is the
 reflection `y -> b - 1 - y` of `R`) and section 5e (`H` is the half turn of
-`R`). Commit `e5ca51d`.
+`R`).
 -/
 
 @[expose] public section

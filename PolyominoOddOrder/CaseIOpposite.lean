@@ -33,8 +33,6 @@ Where the proofs leave the report's route:
   the cells in row `y_5`.
 
 Names local to this file are in the namespaces `CaseIOpposite` and `PatternD`.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

@@ -23,7 +23,7 @@ The proof of `three_copy` below is complete given its five inputs:
 `proposition61`.
 
 Sources: `report-4.md`, section 8, Proposition 61 (lines 577-585), Theorem 62
-(lines 587-593). Commit `e5ca51d`.
+(lines 587-593).
 -/
 
 @[expose] public section

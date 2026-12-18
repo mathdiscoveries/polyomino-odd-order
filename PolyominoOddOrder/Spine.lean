@@ -35,7 +35,6 @@ So every count of the reports about a tile (`u[x]`, `v[y]`, spine column, box,
 
 Sources: `report.md` section 2, Lemma 4 (lines 170-200), Lemma 5 (lines 202-230),
 Theorem 6 (lines 232-276); `report-2.md` section 1, Lemma 9 (lines 33-49).
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

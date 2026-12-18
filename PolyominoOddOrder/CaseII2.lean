@@ -26,8 +26,6 @@ numbered statements of section 5c.
 Notation: `h = b - a`; `u_0 = colCount (t i₀) 0`, `u_1 = colCount (t i₀) (a - 1)`,
 `t = rowCount (t i₀) (d - 1)`; `s` the number of full bottom rows of `T`; Top the
 set of columns `x` with `(x, d - 1)` in `T`.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

@@ -25,8 +25,6 @@ Notation: `h = b - a`; `u_0 = colCount (t i₀) 0`, `u_1 = colCount (t i₀) (a 
 wall (`boxX = 0`) is *outer* when `negX = false` (spine column 0) and *inner*
 when `negX = true` (spine column `d - 1`); at the right wall (`boxX = a - d`) it
 is outer when `negX = true` and inner when `negX = false`.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

@@ -16,7 +16,7 @@ grid the rectangle is R(a, b) and a tile T contains all of row 0" that opens
 case (II) of Theorem 6 and the proof of Theorem 62.
 
 Standing assumptions (`report.md`, lines 47-48): `P` is a polyomino, `k >= 2`,
-`t` is a `k`-copy tiling of `R a b` by `P`. Commit `e5ca51d`.
+`t` is a `k`-copy tiling of `R a b` by `P`.
 -/
 
 @[expose] public section

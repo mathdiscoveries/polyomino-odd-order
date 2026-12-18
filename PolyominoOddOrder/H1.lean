@@ -20,8 +20,6 @@ Notation of the reports, in the coordinates of `Spine.lean`: `u[x]` is
 spine column `(κ i).shift.1`, box `[boxX, boxX + d) x [boxY, boxY + a)`, is
 right-type when `(κ i).negX = false` and keeps the order when
 `(κ i).negY = false`.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

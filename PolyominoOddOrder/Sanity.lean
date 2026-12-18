@@ -20,7 +20,7 @@ public import Mathlib.Tactic.FinCases
 Named, kernel-checked tests of the definitions in `Challenge.lean`
 (no `sorry`, no `native_decide`; `decide` runs in the kernel):
 
-* non-vacuity witnesses, one per Spec theorem: each has the type
+* hypothesis-satisfiability witnesses, one per Spec theorem: each has the type
   `∃ b₁ … bₙ, True` over every binder of that theorem, as the verification script
   binds them;
 * for every definition of the trusted surface, at least one affirmative test
@@ -39,10 +39,10 @@ end on the tiling `t34`; hits of `I(4)` and `H1(4)` from the 4-copy tilings
 `t34` and `tiling26`; rectangular proper solutions of `I(5)`, `H1(5)`, `H2(5)`
 and `H1(3)`; planted mutants that break one rule of a family each; and the
 search hypothesis of Theorem 21 at `n = 3`, proved, which makes its
-non-vacuity witness.
+hypothesis-satisfiability witness.
 
 For Theorem A18 and Corollary A19 (`report-A2.md`) the tests are the two
-non-vacuity witnesses, the equivalence of A18's frozen form with the form that
+hypothesis-satisfiability witnesses, the equivalence of A18's frozen form with the form that
 takes the two conditions as hypotheses, and planted mutants of the statements:
 each drops or changes one hypothesis and is false, shown by an explicit
 tiling. The frozen statements themselves are not used.
@@ -1004,7 +1004,7 @@ theorem search_hypothesis_three (num : Placement → ℕ) :
     subst ha
     omega
 
-/-! ## Non-vacuity witnesses -/
+/-! ## Hypothesis-satisfiability witnesses -/
 
 theorem corollary1a_crossing_nonvacuous :
     ∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset Cell) (S' : Finset Cell)
@@ -1328,7 +1328,7 @@ theorem mutantA19_not_congruent :
   unfold IsRectangular
   decide
 
-/-! ## v2 order, search, and Case (II) sanity tests & non-vacuity witnesses -/
+/-! ## v2 order, search, and Case (II) sanity tests & hypothesis-satisfiability witnesses -/
 
 /-- Affirmative test of `TilesRectangle`: the 1×1 monomino tiles `R 1 1` with 1 copy. -/
 theorem monomino_tilesRectangle_one : TilesRectangle monomino 1 :=
@@ -1367,53 +1367,53 @@ theorem discTiles_zero_eq : discTiles 0 = discProto := by decide
 /-- Negative test of `discTiles`: tile 0 and tile 1 are distinct. -/
 theorem discTiles_zero_ne_one : discTiles 0 ≠ discTiles 1 := by decide
 
-/-- Non-vacuity witness for `tilesTranslatedRectangle_iff`. -/
+/-- Hypothesis-satisfiability witness for `tilesTranslatedRectangle_iff`. -/
 theorem tilesTranslatedRectangle_iff_nonvacuous :
     ∃ (_P : Finset Cell) (_k : ℕ) (_x₀ _y₀ _a _b : ℤ), True :=
   ⟨monomino, 1, 0, 0, 1, 1, trivial⟩
 
-/-- Non-vacuity witness for `isRectangular_hasOrder_one`. -/
+/-- Hypothesis-satisfiability witness for `isRectangular_hasOrder_one`. -/
 theorem isRectangular_hasOrder_one_nonvacuous :
     ∃ (P : Finset Cell) (_ : IsPolyomino P) (_ : IsRectangular P), True :=
   ⟨domino, domino_isPolyomino, domino_isRectangular, trivial⟩
 
-/-- Non-vacuity witness for `isRectangular_of_hasOrder_one`. -/
+/-- Hypothesis-satisfiability witness for `isRectangular_of_hasOrder_one`. -/
 theorem isRectangular_of_hasOrder_one_nonvacuous :
     ∃ (P : Finset Cell) (_ : HasOrder P 1), True :=
   ⟨monomino, monomino_hasOrder_one_sanity, trivial⟩
 
-/-- Non-vacuity witness for `hasOrder_ne_three`. -/
+/-- Hypothesis-satisfiability witness for `hasOrder_ne_three`. -/
 theorem hasOrder_ne_three_nonvacuous :
     ∃ (P : Finset Cell) (_ : IsPolyomino P), True :=
   ⟨ltromino, ltromino_isPolyomino, trivial⟩
 
-/-- Non-vacuity witness for `corollary67_no_polyomino_order_five`. -/
+/-- Hypothesis-satisfiability witness for `corollary67_no_polyomino_order_five`. -/
 theorem corollary67_no_polyomino_order_five_nonvacuous :
     ∃ (P : Finset Cell) (_ : IsPolyomino P), True :=
   ⟨ltromino, ltromino_isPolyomino, trivial⟩
 
-/-- Non-vacuity witness for `theorem8_no_nonrectangular_search_solution`. -/
+/-- Hypothesis-satisfiability witness for `theorem8_no_nonrectangular_search_solution`. -/
 theorem theorem8_no_nonrectangular_search_solution_nonvacuous :
     ∃ (_num : Placement → ℕ) (_n : ℕ), True :=
   ⟨placementNum, 3, trivial⟩
 
-/-- Non-vacuity witness for `theorem8_c5t_le_460`. -/
+/-- Hypothesis-satisfiability witness for `theorem8_c5t_le_460`. -/
 theorem theorem8_c5t_le_460_nonvacuous :
     ∃ (_num : Placement → ℕ) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 460), True :=
   ⟨placementNum, 3, by decide, by decide, trivial⟩
 
-/-- Non-vacuity witness for `search_families_empty_small`. -/
+/-- Hypothesis-satisfiability witness for `search_families_empty_small`. -/
 theorem search_families_empty_small_nonvacuous :
     ∃ (_num : Placement → ℕ) (n : ℕ) (_ : n ≤ 2) (_a _b _w _h : ℤ), True :=
   ⟨placementNum, 1, by decide, 1, 1, 1, 1, trivial⟩
 
-/-- Non-vacuity witness for `proposition3_corners_in_distinct_tiles` (Case II). -/
+/-- Hypothesis-satisfiability witness for `proposition3_corners_in_distinct_tiles` (Case II). -/
 theorem proposition3_corners_in_distinct_tiles_nonvacuous :
     ∃ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P) (_a : ℤ) (_b : ℤ)
       (_t : Fin 5 → Finset Cell), True :=
   ⟨ltromino, ltromino_isPolyomino, ltromino_not_isRectangular, 0, 0, fun _ => ∅, trivial⟩
 
-/-- Equivalence of the non-vacuous Case (II) form of Proposition 3 with the implication form. -/
+/-- Equivalence of the negated-conjunction Case (II) form of Proposition 3 with the implication form. -/
 theorem proposition3_form_iff :
     (∀ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P) (a b : ℤ)
         (t : Fin 5 → Finset Cell), ¬ (IsTiling P a b t ∧ ¬ CornersInDistinctTiles a b t)) ↔
@@ -1440,7 +1440,7 @@ theorem mutantProp3_rectangular_allowed :
     · exact ⟨⟨false, false, false, (0, 4)⟩, by decide⟩
   exact h domino domino_isPolyomino 2 5 rows5 ⟨hT, rows5_not_cornersInDistinctTiles⟩
 
-/-- Non-vacuity witness for `sides_are_intervals` (general Proposition 4):
+/-- Hypothesis-satisfiability witness for `sides_are_intervals` (general Proposition 4):
 four L-trominoes tiling `R 2 6` at tile `0`. -/
 theorem sides_are_intervals_nonvacuous :
     ∃ (P : Finset Cell) (_ : IsPolyomino P) (k : ℕ) (a b : ℤ)

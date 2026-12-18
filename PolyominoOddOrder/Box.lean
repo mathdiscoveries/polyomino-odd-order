@@ -19,8 +19,6 @@ Blueprint unit F. Spans, the bounding box, its two dimensions
 
 > (Thin rectangles.) A connected subset of a rectangle with a = 1 or b = 1 is
 > rectangular. So if P is not rectangular then a >= 2 and b >= 2.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

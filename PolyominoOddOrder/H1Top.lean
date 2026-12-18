@@ -15,7 +15,7 @@ Corollary 26, Propositions 27 and 28, Corollary 29 (`report-4.md` section 4) and
 Lemma 30 (section 5). Proposition 27 (no 3-copy tiling of type H1) is what the
 three-copy theorem needs from here.
 
-Notation as in `H1.lean`. Commit `e5ca51d`.
+Notation as in `H1.lean`.
 -/
 
 @[expose] public section

@@ -33,8 +33,6 @@ Notation: `T = t i₀` on row 0, `T' = t i₁` with spine row `b - 1`; `h = b - 
 it is `true` (`TypeH2.mirror_form`). A vertical tile is a *bottom tile* when its
 box starts at row `s` and a *top tile* when it starts at row `h - s`, where `s` is
 the number of full bottom rows of `T`.
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

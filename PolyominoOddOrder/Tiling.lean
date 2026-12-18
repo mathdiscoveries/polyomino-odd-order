@@ -18,7 +18,7 @@ transposition (the reports' "after an isometry", "by symmetry", "mirror
 image", "reflect"), and how a tiling splits along a clean line (case (II.1)).
 
 Sources: `report.md` section 1 and the proofs of Lemmas 2 to 5 and Theorem 6;
-`report-4.md` Corollary 63. Commit `e5ca51d`.
+`report-4.md` Corollary 63.
 -/
 
 @[expose] public section

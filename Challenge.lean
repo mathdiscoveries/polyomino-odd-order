@@ -196,7 +196,7 @@ def CornersInDistinctTiles (a b : ℤ) {k : ℕ} (t : Fin k → Finset Cell) : P
 /-! ## Frozen statements (proofs not part of this increment) -/
 
 /-- (a) Corollary 1a (crossing). Source: `report.md`, section 2, Corollary 1a
-(lines 117-119), commit `e5ca51d`:
+(lines 117-119):
 
 > Let a, b >= 2. If S is a connected subset of R meeting both the left and the right
 > column, and S' is a connected subset of R meeting both the bottom and the top row,
@@ -213,7 +213,7 @@ theorem corollary1a_crossing (a b : ℤ) (ha : 2 ≤ a) (hb : 2 ≤ b)
   sorry
 
 /-- (b) Lemma 2 (no tile holds two opposite corners). Source: `report.md`,
-section 2, Lemma 2 (line 136), commit `e5ca51d`:
+section 2, Lemma 2 (line 136):
 
 > No tile contains two opposite corner cells of R.
 
@@ -231,7 +231,7 @@ theorem lemma2_no_opposite_corners (P : Finset Cell) (hP : IsPolyomino P)
   sorry
 
 /-- (c) Lemma 3 (two adjacent corners force the whole side). Source: `report.md`,
-section 2, Lemma 3 (lines 147-148), commit `e5ca51d`:
+section 2, Lemma 3 (lines 147-148):
 
 > Suppose a tile T contains the two corner cells (0, 0) and (a - 1, 0). Then T contains
 > every cell of row 0.
@@ -249,7 +249,7 @@ theorem lemma3_adjacent_corners_full_row (P : Finset Cell) (hP : IsPolyomino P)
   sorry
 
 /-- (d) Theorem 62 (three copies). Source: `report-4.md`, section 8, Theorem 62
-(line 589), commit `e5ca51d`:
+(line 589):
 
 > No rectangle is tiled by exactly three congruent non-rectangular polyominoes (grid isometries, reflections included).
 
@@ -259,8 +259,7 @@ is a translate of one of these, and congruence is invariant under translation.
 congruent to one non-rectangular polyomino `P`.
 
 This is printed prior work, credited to S. J. Maltby, "Trisecting a rectangle",
-J. Combin. Theory Ser. A 66 (1994). `report.md`, section 3 (lines 323-326),
-commit `e5ca51d`:
+J. Combin. Theory Ser. A 66 (1994). `report.md`, section 3 (lines 323-326):
 
 > Maltby's paper has since been read in full: its Theorem (p. 40) is the statement above, for
 > all rectangles, reflections allowed, and polyomino tiles meet its conditions on pieces
@@ -283,7 +282,7 @@ with `a`, `b`, `w`, `h` integers as everywhere in this file. A tuple
 
 /-- `boxSymm w h t` is the map `s_t` (`t = 0, ..., 7`) for the box `R w h`: the
 `t`-th entry of the vector is the formula printed for `s_t`. Source:
-`report-3.md`, section 1 (lines 30-41), commit `e5ca51d`:
+`report-3.md`, section 1 (lines 30-41):
 
 > Conventions as in `report.md` section 1. Fix k >= 2, n >= 1, a rectangle
 > R = R(a, b) with a b = k n, and a *box* B = R(w, h).
@@ -304,7 +303,7 @@ def boxSymm (w h : ℤ) (t : Fin 8) (c : Cell) : Cell :=
     (c.2, c.1), (h - 1 - c.2, c.1), (c.2, w - 1 - c.1), (h - 1 - c.2, w - 1 - c.1)] t
 
 /-- A triple `(t, x, y)`: the symmetry `s_t` followed by the translation by
-`(x, y)`. Source: `report-3.md`, section 1 (lines 41-45), commit `e5ca51d`:
+`(x, y)`. Source: `report-3.md`, section 1 (lines 41-45):
 
 > A *placement* is a triple
 > (t, x, y) with s_t(B) + (x, y) inside R; it stands for the injective map
@@ -337,7 +336,7 @@ def Placement.IsVertical (p : Placement) : Prop :=
   4 ≤ (p.t : ℕ)
 
 /-- `X` is a solution of the tuple `g` (box `R w h`, rectangle `R a b`). Source:
-`report-3.md`, section 1 (lines 44-45), commit `e5ca51d`:
+`report-3.md`, section 1 (lines 44-45):
 
 > A *solution* of a tuple is a set X of cells of
 > B such that g_1(X), ..., g_k(X) partition R. Then |X| = n.
@@ -367,7 +366,7 @@ def preimageAt (w h : ℤ) {k : ℕ} (g : Fin k → Placement) (j : ℕ) (c : Ce
   Finset.univ.biUnion fun i : Fin k => if (i : ℕ) = j then (g i).preimage w h c else ∅
 
 /-- `X` is a proper solution of the tuple `g` with known cells `K`. Source:
-`report-3.md`, section 1 (lines 55-56), commit `e5ca51d`:
+`report-3.md`, section 1 (lines 55-56):
 
 > Each family below comes with a set K of *known cells* of B. A solution is *proper* if
 > it is connected and contains K. In every family K contains (0, 0).
@@ -378,8 +377,7 @@ def IsProperSolution (a b w h : ℤ) {k : ℕ} (g : Fin k → Placement) (K X : 
   IsSolution a b w h g X ∧ EdgeConnected X ∧ K ⊆ X
 
 /-- The tuples of family `I(k)` at `n` for the rectangle `R a b` and the box
-`R w h`. Source: `report-3.md`, section 1 (lines 30-31 and lines 58-63), commit
-`e5ca51d`:
+`R w h`. Source: `report-3.md`, section 1 (lines 30-31 and lines 58-63):
 
 > Fix k >= 2, n >= 1, a rectangle
 > R = R(a, b) with a b = k n, and a *box* B = R(w, h).
@@ -410,7 +408,7 @@ def FamilyI (k : ℕ) (num : Placement → ℕ) (n : ℕ) (a b w h : ℤ)
   (∀ i j : Fin k, 4 ≤ (i : ℕ) → i < j → num (g i) < num (g j))
 
 /-- The known cells of a tuple of `I(k)`. Source: `report-3.md`, section 1
-(line 63), commit `e5ca51d`:
+(line 63):
 
 > K = {(0, 0), g_2^{-1}(a - 1, 0), g_3^{-1}(a - 1, b - 1), g_4^{-1}(0, b - 1)}. -/
 def knownI (a b w h : ℤ) {k : ℕ} (g : Fin k → Placement) : Finset Cell :=
@@ -419,7 +417,7 @@ def knownI (a b w h : ℤ) {k : ℕ} (g : Fin k → Placement) : Finset Cell :=
 
 /-- The tuples of family `H1(k)` at `n` for the rectangle `R a b` and the box
 `R w h`, where `d` is `h`. Source: `report-3.md`, section 1 (lines 30-31 and
-lines 65-69), commit `e5ca51d`:
+lines 65-69):
 
 > Fix k >= 2, n >= 1, a rectangle
 > R = R(a, b) with a b = k n, and a *box* B = R(w, h).
@@ -447,7 +445,7 @@ def FamilyH1 (k : ℕ) (num : Placement → ℕ) (n : ℕ) (a b w h : ℤ)
   (∀ i j : Fin k, (if h < a then 3 else 2) ≤ (i : ℕ) → i < j → num (g i) < num (g j))
 
 /-- The known cells of a tuple of `H1(k)`, where `d` is `h`. Source:
-`report-3.md`, section 1 (lines 69-70), commit `e5ca51d`:
+`report-3.md`, section 1 (lines 69-70):
 
 > K = the bottom row of B, the cell g_2^{-1}(0, b - 1), and, if
 > d < a, the cell g_3^{-1}(a - 1, b - 1).
@@ -460,7 +458,7 @@ def knownH1 (a b w h : ℤ) {k : ℕ} (g : Fin k → Placement) : Finset Cell :=
 
 /-- The tuples of family `H2(k)` at `n` for the rectangle `R a b` and the box
 `R w h`, where `d` is `h`. Source: `report-3.md`, section 1 (lines 30-31 and
-lines 72-76), commit `e5ca51d`:
+lines 72-76):
 
 > Fix k >= 2, n >= 1, a rectangle
 > R = R(a, b) with a b = k n, and a *box* B = R(w, h).
@@ -488,7 +486,7 @@ def FamilyH2 (k : ℕ) (num : Placement → ℕ) (n : ℕ) (a b w h : ℤ)
     (∀ i j : Fin k, 2 ≤ (i : ℕ) → i < j → num (g i) < num (g j)))
 
 /-- The known cells of a tuple of `H2(k)`. Source: `report-3.md`, section 1
-(line 76), commit `e5ca51d`:
+(line 76):
 
 > K = the bottom row of B.
 
@@ -499,7 +497,7 @@ def knownH2 (w h : ℤ) : Finset Cell :=
 /-- `X` is a proper solution of some tuple of `I(5)`, `H1(5)`, `H2(5)`,
 `H1(3)` or `H2(3)` at `n`, for the rectangle `R a b` and the box `R w h`, with
 that family's known cells. Source: `report-3.md`, section 2, Theorem 21
-(lines 164-165), commit `e5ca51d`:
+(lines 164-165):
 
 > Suppose that, over all rectangles and boxes allowed in section 1, no tuple of
 > I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle. -/
@@ -517,7 +515,7 @@ def IsSearchSolution (num : Placement → ℕ) (n : ℕ) (a b w h : ℤ) (X : Fi
 
 /-- (h) Theorem 21 (what a search without hits proves): the bridge from the
 search families to 3- and 5-copy tilings. Source: `report-3.md`, section 2,
-Theorem 21 (lines 164-167), commit `e5ca51d`:
+Theorem 21 (lines 164-167):
 
 > Fix n. Suppose that, over all rectangles and boxes allowed in section 1, no tuple of
 > I(5), H1(5), H2(5), H1(3), H2(3) has a proper solution that is not a rectangle. Then
@@ -548,7 +546,7 @@ theorem theorem21_search_bridge (num : Placement → ℕ) (hnum : Function.Injec
   sorry
 
 /-- (i) Theorem A18 (case (I) does not occur). Source: `report-A2.md`, section 0,
-Theorem A18 (lines 11-13), commit `076d663`:
+Theorem A18 (lines 11-13):
 
 > Let P be a polyomino that is not a rectangle. There is no 5-copy tiling
 > T_1, ..., T_5 of a rectangle R(a, b) by P in which the four corner cells of R lie in four
@@ -566,7 +564,7 @@ theorem theoremA18_no_case_one_tiling (P : Finset Cell) (hP : IsPolyomino P)
   sorry
 
 /-- (j) Corollary A19 (five copies). Source: `report-A2.md`, section 0,
-Corollary A19 (lines 15-17), commit `076d663`:
+Corollary A19 (lines 15-17):
 
 > No rectangle is tiled by exactly five congruent copies of a non-rectangular
 > polyomino (Theorem A18 with Corollary 63 of the parent's report-4: in such a tiling no tile holds

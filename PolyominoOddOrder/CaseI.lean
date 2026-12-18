@@ -30,8 +30,6 @@ report gives twice.
 
 Not on the path and not stated: Proposition 57 (c) (the fifth tile does not meet
 all four sides; Corollary 59 covers it).
-
-Commit `e5ca51d`.
 -/
 
 @[expose] public section

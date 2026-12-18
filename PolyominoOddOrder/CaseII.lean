@@ -16,7 +16,7 @@ statements of the units before it. It is Corollary 63 of `report-4.md`
 section 8 in its internal form, used by the frozen statement
 `corollary63_corners_in_distinct_tiles` and by `SearchBridge.lean`.
 
-Source: `report-4.md`, section 8, Corollary 63 (lines 595-600). Commit `e5ca51d`.
+Source: `report-4.md`, section 8, Corollary 63 (lines 595-600).
 -/
 
 @[expose] public section
