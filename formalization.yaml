@@ -160,6 +160,160 @@ sources:
       and that a conjecture attributed to Danzer, for five congruent polygons
       that need not be convex, remains open. A polyomino that is not a rectangle
       is not convex.
+  - title: "Similar dissection of sets"
+    authors:
+      - "Shigeki Akiyama"
+      - "Jun Luo"
+      - "Ryotaro Okazaki"
+      - "Wolfgang Steiner"
+      - "Jörg Thuswaldner"
+    id: "https://arxiv.org/abs/1001.4203"
+    type: paper
+    location: "arXiv:1001.4203"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Introduction, p. 1. Credits Maltby with the only dissection of a square into three congruent pieces; nothing on five copies."
+  - title: "Rectangular tileability and complementary tileability are undecidable"
+    authors:
+      - "Jed Yang"
+    id: "arXiv:1212.3380"
+    type: paper
+    location: "https://arxiv.org/abs/1212.3380"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch. Published/alternate record: doi:10.1016/j.ejc.2014.03.008."
+  - title: "On Dividing a Rectangle"
+    authors:
+      - "Robert Dumitru"
+      - "Quinn Perian"
+      - "Alexander Nealey"
+      - "Mohammed Mannan"
+      - "Eddie Beck"
+      - "Nick Castro"
+      - "David Gay"
+      - "Dipen Mehta"
+      - "Anish Pandya"
+      - "Ejay Cho"
+    id: "https://arxiv.org/abs/1808.06481"
+    type: paper
+    location: "arXiv:1808.06481"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Proves that no square is trisected into non-rectangular congruent pieces; three copies only."
+  - title: "On monohedral tilings of a regular polygon"
+    authors:
+      - "Bushra Basit"
+      - "Zsolt Lángi"
+    id: "https://arxiv.org/abs/2109.14264"
+    type: paper
+    location: "arXiv:2109.14264"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Introduction, p. 1. Reports the three-copy theorem of Maltby for a square."
+  - title: "Monohedral Tilings of a Convex Disc with a Smooth Boundary"
+    authors:
+      - "Kinga Nagy"
+      - "Viktor Vigh"
+    id: "https://arxiv.org/abs/2110.11800"
+    type: paper
+    location: "arXiv:2110.11800"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Introduction, p. 2. Reports the three-copy theorem of Maltby for a rectangle."
+  - title: "Four-arm polyominoes in Golomb's hierarchy: A complete classification with Lean verification"
+    authors:
+      - "Angel Ivanov Raychev"
+    id: "https://arxiv.org/abs/2609.13641"
+    type: paper
+    location: "arXiv:2609.13641"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract, and a text search of the PDF. Classifies which four-arm polyominoes tile rectangles; no statement on odd order."
+  - title: "Tiling a square with eight congruent polyominoes"
+    authors:
+      - "Michael Reid"
+    id: "https://doi.org/10.1006/jcta.1997.2860"
+    type: paper
+    location: "J. Combin. Theory Ser. A (1998)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review. An infinite family of polyominoes of order eight; nothing on order five."
+  - title: "Mathematical entertainments: Tiling rectangles with polyominoes"
+    authors:
+      - "David Gale"
+      - "Solomon W. Golomb"
+      - "Robert Haas"
+    id: "https://doi.org/10.1007/bf03027292"
+    type: paper
+    location: "Math. Intelligencer (1996)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review; the article itself was not opened. A survey of which polyominoes tile rectangles, from which the paper takes nothing."
+  - title: "Many L-shaped polyominoes have odd rectangular packings"
+    authors:
+      - "Michael Reid"
+    id: "https://doi.org/10.1007/s00026-014-0226-9"
+    type: paper
+    location: "Ann. Comb. (2014)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract, as quoted in a scholar search; the article itself was not opened. Odd numbers of copies for particular L-shaped polyominoes, not five."
+  - title: "Polyominoes which tile rectangles"
+    authors:
+      - "Solomon W. Golomb"
+    id: "https://doi.org/10.1016/0097-3165(89)90082-4"
+    type: paper
+    location: "J. Combin. Theory Ser. A (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review. Examples for every order that is a multiple of four; nothing on order five."
+  - title: "A heptomino of order 76"
+    authors:
+      - "Karl A. Dahlke"
+    id: "https://doi.org/10.1016/0097-3165(89)90084-8"
+    type: paper
+    location: "J. Combin. Theory Ser. A (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review. The even orders 92 and 76 of two particular polyominoes."
+  - title: "Dissecting the square into five congruent parts"
+    authors:
+      - "Liping Yuan"
+      - "Carol T. Zamfirescu"
+      - "Tudor I. Zamfirescu"
+    id: "https://doi.org/10.1016/j.disc.2015.08.009"
+    type: paper
+    location: "Discrete Math. 339 (2016), 288-298"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "As reported in two papers read in full, by Rao, Ren and Wang and by Maldonado and Roldán-Pensado. Five congruent convex tiles of a square; a non-rectangular polyomino is not convex."
+  - title: "Packing a rectangle with congruent N-ominoes"
+    authors:
+      - "David A. Klarner"
+    id: "doi:10.1016/s0021-9800(69)80044-x"
+    type: paper
+    location: "https://doi.org/10.1016/s0021-9800(69)80044-x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Inépuisables polyominos"
+    authors:
+      - "Jean-Paul Delahaye"
+    id: "https://doi.org/10.3917/pls.582.0070"
+    type: paper
+    location: "Pour la Science 582 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Text extracted from the public PDF, searched for the orders three and five. A popular article that states the theorem on three copies and says nothing on five."
+  - title: "Tiling a Rectangle with Polyominoes"
+    authors:
+      - "Olivier Bodini"
+    id: "https://doi.org/10.46298/dmtcs.2313"
+    type: paper
+    location: "Discrete Math. Theor. Comput. Sci. Proc. (2003)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract. Bricks tiled by a family of polycubes are those tiled by a finite set of bricks; no result on order five."
 
 related_formalizations:
   - name: "No rectangle is tiled by five congruent copies of a non-rectangular polyomino (v1 Palomar registration)"
