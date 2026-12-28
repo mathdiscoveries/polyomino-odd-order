@@ -64,6 +64,6 @@ ax.text(70, 2, 'Amber: independent search for 1 \u2264 n \u2264 %s cells (Theore
 out = os.path.join(HERE, 'discovery_architecture.png')
 fig.savefig(out, dpi=300, facecolor='white', bbox_inches='tight', pad_inches=0.03)
 write_receipt(fig, 'discovery_architecture', 'make_architecture.py', inputs={'numbers.json n_frontier': N},
-              scale='saved with a tight bounding box; each edition scales it down',
+              scale='saved with a tight bounding box; supplementary drawing omitted from both current editions',
               note='a diagram of the logical structure, no data')
 print('WROTE', os.path.basename(out))

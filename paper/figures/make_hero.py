@@ -76,5 +76,5 @@ ax.text(50, 7.5, 'cells n per tile', ha='center', va='center', fontsize=8, color
 out = os.path.join(HERE, 'hero_graphic.png')
 fig.savefig(out, dpi=300, facecolor='white')
 write_receipt(fig, 'hero_graphic', 'make_hero.py', inputs={'numbers.json n_frontier': N},
-              scale='drawn 6.51 in wide; the graphical abstract of page 1, set at 0.95 of the line width', note='schematic panels, no data')
+              scale='drawn 6.51 in wide; the graphical abstract of page 1, set at 0.76 of the line width in the illustrated edition', note='schematic panels, no data')
 print('WROTE', os.path.basename(out), fig.get_size_inches())

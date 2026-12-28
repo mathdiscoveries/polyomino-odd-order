@@ -337,7 +337,7 @@ def save(fig, outdir, name, rec):
     pw, ph = int.from_bytes(head[16:20], 'big'), int.from_bytes(head[20:24], 'big')
     rec.update(figure=name + '.png', generator='make_case_one.py', pixels=[pw, ph], dpi=int(fig.dpi),
                printed_size_in=[round(pw / fig.dpi, 3), round(ph / fig.dpi, 3)],
-               scale='drawn 6.51 in wide; each edition scales it down')
+               scale='drawn 6.51 in wide; supplementary drawing omitted from both current editions')
     with open(os.path.join(outdir, name + '.out'), 'w') as fh:
         json.dump(rec, fh, indent=1, sort_keys=True)
         fh.write('\n')

@@ -45,7 +45,7 @@ axes[1].text(50, 6, 'pattern O: bottom side only', ha='center', va='center', fon
 fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01, wspace=0.05)
 out = os.path.join(HERE, 'case_one_sides.png')
 fig.savefig(out, dpi=300, facecolor='white')
-write_receipt(fig, 'case_one_sides', 'make_sides.py', scale='drawn 3.35 in wide; each edition scales it down',
+write_receipt(fig, 'case_one_sides', 'make_sides.py', scale='drawn 3.35 in wide; supplementary drawing omitted from both current editions',
               schematic='not a tiling; positions in panel units', rectangle=RECT, tile5=T5,
               sides_met={k: sides_met(v) for k, v in T5.items()})
 print('WROTE', os.path.basename(out))
