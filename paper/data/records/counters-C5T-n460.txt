@@ -1,0 +1,6 @@
+H1-k3 searches 460 {'lookforced': 0, 'lookdead': 0, 'lookon': 0, 'tuples': 16111, 'quick': 24056, 'rectsol': 476, 'solutions': 0, 'maxnodes_max': 1}
+H1-k5 searches 460 {'lookforced': 0, 'lookdead': 0, 'lookon': 0, 'tuples': 6840, 'quick': 1297034336, 'rectsol': 6224, 'solutions': 0, 'maxnodes_max': 1}
+H2-k3 searches 460 {'lookforced': 0, 'lookdead': 0, 'lookon': 0, 'tuples': 0, 'quick': 243624, 'rectsol': 0, 'solutions': 0, 'maxnodes_max': 0}
+H2-k5 searches 460 {'lookforced': 0, 'lookdead': 0, 'lookon': 0, 'tuples': 2464, 'quick': 12949582979, 'rectsol': 2464, 'solutions': 0, 'maxnodes_max': 1}
+I-k5 searches 460 {'lookforced': 22934, 'lookdead': 21654, 'lookon': 0, 'tuples': 2953684, 'quick': 18324651160, 'rectsol': 13972, 'solutions': 0, 'maxnodes_max': 1}
+total searches 2300 {'lookforced': 22934, 'lookdead': 21654, 'lookon': 0, 'tuples': 2979099, 'quick': 32571536155, 'rectsol': 23136, 'solutions': 0, 'maxnodes_max': 0}

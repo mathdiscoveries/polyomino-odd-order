@@ -1,0 +1,18 @@
+{
+ "dpi": 300,
+ "figure": "hero_graphic.png",
+ "generator": "make_hero.py",
+ "inputs": {
+  "numbers.json n_frontier": "460"
+ },
+ "note": "schematic panels, no data",
+ "pixels": [
+  1953,
+  465
+ ],
+ "printed_size_in": [
+  6.51,
+  1.55
+ ],
+ "scale": "drawn 6.51 in wide; the graphical abstract of page 1, set at 0.95 of the line width"
+}

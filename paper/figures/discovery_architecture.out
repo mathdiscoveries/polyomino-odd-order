@@ -1,0 +1,18 @@
+{
+ "dpi": 300,
+ "figure": "discovery_architecture.png",
+ "generator": "make_architecture.py",
+ "inputs": {
+  "numbers.json n_frontier": "460"
+ },
+ "note": "a diagram of the logical structure, no data",
+ "pixels": [
+  1694,
+  1080
+ ],
+ "printed_size_in": [
+  5.647,
+  3.6
+ ],
+ "scale": "saved with a tight bounding box; each edition scales it down"
+}

@@ -1,0 +1,2 @@
+VERDICT CLEAN: for every n = 1..319, the logs come from binary ffc29301..., cover all 545105546728 tuples of families I, H1, H2 with 5 copies and H1, H2 with 3 copies (formula checksums and rectangular-leaf counts match) and report no tiling by a non-rectangular polyomino with n cells
+exit=0

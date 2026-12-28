@@ -1,0 +1,19 @@
+{
+ "note": "Counts recorded when each run was accepted, copied from the verification summaries of the runs, which are not posted. log_list_sha256 is the digest of logs-n460.sha256; the summary of that run gives its first 16 digits, 07768ac86eb4c251. counters_sha256 comes from the digest list kept with the summaries. compute.py compares the files of this folder with these values.",
+ "run_n460": {
+  "nmax": 460,
+  "logs": 2300,
+  "log_list_sha256": "07768ac86eb4c251b96f83cb1a9181621c31a45f437e016279fb04862d934feb",
+  "counters_sha256": "8554b6911831d2597820f8a171da22ab940278656665560ccef7f90f7a6b322a"
+ },
+ "run_n319": {
+  "nmax": 319,
+  "logs": 1595,
+  "tuples": 545105546728,
+  "rectangular_leaves": 16136
+ },
+ "enumeration_n21": {
+  "nmax": 21,
+  "free_polyominoes": 14996820360
+ }
+}

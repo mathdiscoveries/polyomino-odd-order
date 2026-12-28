@@ -1,0 +1,41 @@
+{
+ "dpi": 300,
+ "figure": "case_one_sides.png",
+ "generator": "make_sides.py",
+ "pixels": [
+  1005,
+  525
+ ],
+ "printed_size_in": [
+  3.35,
+  1.75
+ ],
+ "rectangle": [
+  8,
+  14,
+  84,
+  56
+ ],
+ "scale": "drawn 3.35 in wide; each edition scales it down",
+ "schematic": "not a tiling; positions in panel units",
+ "sides_met": {
+  "N": [],
+  "O": [
+   "bottom"
+  ]
+ },
+ "tile5": {
+  "N": [
+   40,
+   33,
+   20,
+   20
+  ],
+  "O": [
+   38,
+   14,
+   24,
+   22
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+VERDICT CLEAN: for every n = 1..460, the logs come from tmplsearch_v2 binary 35c191ad..., cover all 2599555992856 tuples of families I, H1, H2 with 5 copies and H1, H2 with 3 copies (formula checksums and rectangular-leaf counts match) and report no tiling by a non-rectangular polyomino with n cells; probing set 22934 values, ended 21654 nodes, and 0 nodes went on after it set a value
+exit=0
