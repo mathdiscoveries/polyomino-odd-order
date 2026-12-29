@@ -26,7 +26,7 @@ A folder that the paper names is here inside `paper/`: `data/` is `paper/data/`.
 
 The paper also names files that are not here. Not complete, or not here at all: `data/`.
 
-These files belong to the edition 2026-12-29-v11 of the paper.
+These files belong to the edition 2026-12-29-v12 of the paper.
 
 ## Checksums
 
