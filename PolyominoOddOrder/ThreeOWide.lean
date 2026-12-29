@@ -21,8 +21,7 @@ is case (e). The file ends with the entry statement of section 5.3, `three_O`.
 | `Sigma = [0, x_5 + p) x [0, q)` and the Claim of (d) | `SigmaD` |
 | (9) of (d), (10) of (e) | inside `o53_d_large`; `o53_e_q_setup` |
 
-Entry statement (binding): `three_O`. A proof unit may reshape the nodes marked
-PROVISIONAL.
+Entry statement (binding): `three_O`.
 
 Source: `report-A2.md`, section 5.3.
 -/
@@ -347,8 +346,7 @@ private theorem wd_sigma_out (F : Frame5 P p q a b t o x5 y5) {i : Fin 5} (hi0 :
 `T_5` (`(x*, 0)`: `(o 4).negY = false`; `(x*, q - 1)`: `(o 4).negY = true`). In
 both, row `q - 1` of `Sigma` is in `T_1` and `T_5` (`wd_sigma_low`,
 `wd_sigma_high`), the right column `x*` of `Sigma` is in `T_5`, and `T_2`,
-`T_3`, `T_4` cannot enter `Sigma` (`wd_sigma_out`). Reshaped from the skeleton:
-the hypotheses on `T_2` and `T_3`, not used, are dropped. -/
+`T_3`, `T_4` cannot enter `Sigma` (`wd_sigma_out`). -/
 theorem o53_d_sigma (F : FrameO P p q a b t o x5 y5) (S : ThreeFull P p q) (hq : q < p)
     (h4 : (o 4).swap = false) (h0 : (o 0).swap = false) (h3 : (o 3).swap = true)
     (D : SetupD P p q a o x5) : SigmaD P p q t o x5 := by

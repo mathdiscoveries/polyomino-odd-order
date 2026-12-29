@@ -26,8 +26,7 @@ two upper corners of `box(P)` are not; `F` is the bottom row of `box(P)`,
 | "name m_3 = C" | the mirror image of `P`: `Adjacent.flipPX`, `FrameO.flipPX` |
 
 Entry statements (binding): `Adjacent.full`, `lemma61_bottom`, `lemma61_top`,
-`lemma61_left`, `lemma61_right` (used by `AdjacentO.lean`) and `adj_N`. A proof
-unit may reshape the nodes marked PROVISIONAL.
+`lemma61_left`, `lemma61_right` (used by `AdjacentO.lean`) and `adj_N`.
 
 Source: `report-A2.md`, section 6.
 -/
@@ -313,7 +312,7 @@ private theorem an_cols (F : FrameN P p q a b t o x5 y5) (S : Adjacent P p q) (y
 horizontal and the lowest row of `box(T_5)`: `2 ≤ r < L`, `r + 1 ≤ y5 ≤ L - 2`
 and `M ≤ L - 2`. The cells `(L - 1, y')` with `y' < r` (in `T_1`), `(r, y')` with
 `y' ≥ L` (in `T_3`), `(r - 1, r)` (in `T_4`) and `(L, L - 1)` (in `T_2`) lie in
-the columns of `F` of `T_5`. PROVISIONAL (a leaf of `n62_low`). -/
+the columns of `F` of `T_5`. Used in `n62_low`. -/
 theorem n62_low_dims (F : FrameN P p q a b t o x5 y5) (S : AdjFull P p q)
     (h0 : (o 0).swap = false) (h1 : (o 1).swap = true) (h2 : (o 2).swap = false)
     (h3 : (o 3).swap = true) (h4 : (o 4).swap = false) (h4y : (o 4).negY = false) :

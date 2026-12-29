@@ -28,8 +28,9 @@ Named, kernel-checked tests of the definitions in `Challenge.lean`
 
 The definitions `RowInterval` and `ColInterval` are on the trusted surface via
 `sides_are_intervals`; `side` remains outside the compared surface since the third
-increment, and its tests are kept. This file imports the proved library `Main` and not the Spec: the two
-declare the same names, so only one of them can be imported. The gate checks
+increment, and its tests are kept. This file imports the library root
+`PolyominoOddOrder`. Its declarations share names with those of
+`Challenge.lean`, so the two modules cannot be imported together. The gate checks
 that every definition reached here is the one in the Spec.
 
 For Theorem 21 of `report-3.md` (the search families), the tests cover every
@@ -1460,5 +1461,142 @@ theorem mutant_sides_are_intervals_not_connected :
   have h10 : (1, 0) ∈ scat5 0 :=
     hrow 0 1 3 (by decide) (by decide) (by decide) (by decide)
   exact absurd h10 (by decide)
+
+/-! ## Hypothesis-satisfiability witnesses for nine lemmas of the paper
+
+These lemmas are proved in the library and are not among the compared
+statements. Each witness binds every variable and hypothesis of its lemma. Six
+of them use `tiling26`, whose tiles 1, 2 and 3 are images of tile 0 under
+isometries that exchange the axes: the L-tromino is symmetric in its diagonal. -/
+
+/-- The isometries that carry `ltromino` onto the tiles of `tiling26`: the
+identity for tile 0, and one that exchanges the axes for every other tile. -/
+def kappa26 : Fin 4 → GridIso :=
+  ![GridIso.one, ⟨true, true, true, (1, 2)⟩, ⟨true, false, false, (0, 3)⟩,
+    ⟨true, true, true, (1, 5)⟩]
+
+/-- `tiling26` is a tiling with tile 0 on row 0 and every other tile vertical. Its
+box is square: `a = d = 2`. -/
+theorem tiling26_typeH1 :
+    IsTiling ltromino 2 6 tiling26 ∧ TypeH1 2 6 2 tiling26 0 kappa26 := by
+  refine ⟨tiling26_isTiling, ?_, by decide⟩
+  exact
+    { disjoint := by decide
+      cover := by decide
+      poly := ltromino_isPolyomino
+      nonrect := ltromino_not_isRectangular
+      row0 := by
+        intro x h0 h2
+        have hx : x = 0 ∨ x = 1 := by omega
+        rcases hx with rfl | rfl <;> decide
+      rows := by decide
+      image := by decide
+      base := rfl }
+
+/-- Mutant: with the identity for tile 2 as well, tile 2 is not vertical and not
+the image of tile 0. -/
+theorem not_typeH1_tiling26_one :
+    ¬ TypeH1 2 6 2 tiling26 0
+      ![GridIso.one, ⟨true, true, true, (1, 2)⟩, GridIso.one, ⟨true, true, true, (1, 5)⟩] := by
+  intro h
+  exact absurd (h.vert 2 (by decide)) (by decide)
+
+theorem lemma10_interlacing_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset Cell) (S' : Finset Cell)
+      (_ : S ⊆ R a b) (_ : EdgeConnected S) (_ : S' ⊆ R a b) (_ : EdgeConnected S')
+      (p : Cell) (q : Cell) (p' : Cell) (q' : Cell)
+      (_ : OnBoundary a b p) (_ : OnBoundary a b q)
+      (_ : OnBoundary a b p') (_ : OnBoundary a b q')
+      (_ : p ∈ S) (_ : p' ∈ S) (_ : q ∈ S') (_ : q' ∈ S')
+      (_ : CyclicOrder4 (bpos a b p) (bpos a b q) (bpos a b p') (bpos a b q')), True :=
+  ⟨2, 2, le_refl _, le_refl _, R 2 2, R 2 2, Finset.Subset.refl _, R_edgeConnected 2 2,
+    Finset.Subset.refl _, R_edgeConnected 2 2, (0, 0), (1, 0), (1, 1), (0, 1),
+    by unfold OnBoundary; decide, by unfold OnBoundary; decide,
+    by unfold OnBoundary; decide, by unfold OnBoundary; decide,
+    by decide, by decide, by decide, by decide, by unfold CyclicOrder4; decide, trivial⟩
+
+theorem lemma14_spines_nonvacuous :
+    ∃ (P : Finset Cell) (_ : IsPolyomino P) (_ : ¬ IsRectangular P)
+      (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (g : Fin k → GridIso) (_ : IsTiling P a b t) (_ : ∀ i, P.image (g i).apply = t i)
+      (_ : ∀ x : ℤ, 0 ≤ x → x < a → (x, 0) ∈ t i₀)
+      (_ : ySpan (t i₀) = Finset.Ico 0 d), True :=
+  ⟨ltromino, ltromino_isPolyomino, ltromino_not_isRectangular, 2, 6, 2, 4, tiling26, 0,
+    kappa26, tiling26_isTiling, fun i => (tiling26_typeH1.2.frame.image i).symm,
+    tiling26_typeH1.2.frame.row0, tiling26_typeH1.2.frame.rows, trivial⟩
+
+theorem lemma15_blocks_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (κ : Fin k → GridIso) (_ : Frame a b d t i₀ κ), True :=
+  ⟨2, 6, 2, 4, tiling26, 0, kappa26, tiling26_typeH1.2.frame, trivial⟩
+
+theorem lemma18_travel_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (κ : Fin k → GridIso) (_ : Frame a b d t i₀ κ) (i : Fin k)
+      (_ : (κ i).swap = true), True :=
+  ⟨2, 6, 2, 4, tiling26, 0, kappa26, tiling26_typeH1.2.frame, 1, rfl, trivial⟩
+
+theorem proposition19_square_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (κ : Fin k → GridIso) (_ : TypeH1 a b d t i₀ κ) (_ : 2 ≤ k) (_ : d = a), True :=
+  ⟨2, 6, 2, 4, tiling26, 0, kappa26, tiling26_typeH1.2, by decide, rfl, trivial⟩
+
+theorem lemma20_top_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (κ : Fin k → GridIso) (_ : TypeH1 a b d t i₀ κ) (_ : 2 ≤ k), True :=
+  ⟨2, 6, 2, 4, tiling26, 0, kappa26, tiling26_typeH1.2, by decide, trivial⟩
+
+theorem lemma24_bottom_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset Cell) (i₀ : Fin k)
+      (κ : Fin k → GridIso) (_ : TypeH1 a b d t i₀ κ) (_ : 2 ≤ k), True :=
+  ⟨2, 6, 2, 4, tiling26, 0, kappa26, tiling26_typeH1.2, by decide, trivial⟩
+
+/-- In `R 2 2` the path `(1, 0), (1, 1), (0, 1)` cuts off the cell `(0, 0)`. -/
+theorem lemma48_enclosure_nonvacuous :
+    ∃ (a : ℤ) (b : ℤ) (T : Finset Cell) (T' : Finset Cell) (Ω : Finset Cell) (γ : List Cell)
+      (_ : ∀ c ∈ γ, c ∈ T) (_ : T' ⊆ R a b) (_ : EdgeConnected T') (_ : Disjoint T T')
+      (_ : IsUnionOfComponents (R a b \ γ.toFinset) Ω) (dirX : Bool) (dirY : Bool)
+      (_ : ∀ c ∈ Ω,
+        (∃ x : ℤ, (if dirX then x < c.1 else c.1 < x) ∧ (x, c.2) ∈ γ) ∧
+        (∃ y : ℤ, (if dirY then y < c.2 else c.2 < y) ∧ (c.1, y) ∈ γ))
+      (_ : (∃ c ∈ Ω, c.1 = if dirX then a - 1 else 0) →
+        ∃ y : ℤ, (if dirX then a - 1 else 0, y) ∈ T)
+      (_ : (∃ c ∈ Ω, c.2 = if dirY then b - 1 else 0) →
+        ∃ x : ℤ, (x, if dirY then b - 1 else 0) ∈ T)
+      (_ : Meets T' Ω), True :=
+  ⟨2, 2, {(1, 0), (1, 1), (0, 1)}, {(0, 0)}, {(0, 0)}, [(1, 0), (1, 1), (0, 1)],
+    by decide, by decide,
+    edgeConnected_of_hub (0, 0) (by
+      intro c hc
+      rw [Finset.mem_singleton] at hc
+      subst hc
+      exact Relation.ReflTransGen.refl),
+    by decide,
+    ⟨by decide, by
+      intro c _ d hd _
+      have h : R 2 2 \ [((1, 0) : Cell), (1, 1), (0, 1)].toFinset = {(0, 0)} := by decide
+      exact h ▸ hd⟩,
+    false, false,
+    by
+      intro c hc
+      rw [Finset.mem_singleton] at hc
+      subst hc
+      exact ⟨⟨1, by decide, by decide⟩, ⟨1, by decide, by decide⟩⟩,
+    fun _ => ⟨1, by decide⟩, fun _ => ⟨1, by decide⟩, ⟨(0, 0), by decide, by decide⟩, trivial⟩
+
+/-- Two neighbouring cells of row 0, with `H = 1`. -/
+theorem lemma52_roworder_nonvacuous :
+    ∃ (H : ℤ) (T : Finset Cell) (T' : Finset Cell) (_ : EdgeConnected T)
+      (_ : EdgeConnected T') (_ : Disjoint T T') (_ : ∀ c ∈ T, 0 ≤ c.2 ∧ c.2 < H)
+      (_ : ∀ c ∈ T', 0 ≤ c.2) (x₁ : ℤ) (x₂ : ℤ) (x₁' : ℤ) (_ : (x₁, 0) ∈ T)
+      (_ : (x₂, H - 1) ∈ T) (_ : (x₁', 0) ∈ T') (_ : ∃ c ∈ T', H - 1 ≤ c.2)
+      (_ : x₁ < x₁'), True :=
+  have single (x : Cell) : EdgeConnected {x} := edgeConnected_of_hub x (by
+    intro c hc
+    rw [Finset.mem_singleton] at hc
+    subst hc
+    exact Relation.ReflTransGen.refl)
+  ⟨1, {(0, 0)}, {(1, 0)}, single _, single _, by decide, by decide, by decide, 0, 0, 1,
+    by decide, by decide, by decide, ⟨(1, 0), by decide, by decide⟩, by decide, trivial⟩
 
 end PolyominoOddOrder.Sanity

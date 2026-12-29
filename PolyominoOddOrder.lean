@@ -5,7 +5,8 @@ Authors: Tyler B. Hughes
 -/
 module
 
--- The library root exports the definitions (`Basic`), the original compared
+-- The library root re-exports the empty `Basic` module, the definitions from
+-- `Defs` and `MaxLeanOrderSearch`, the original compared
 -- theorems (`Main`), the closed rectangle witnesses (`Witness`), and the four
 -- pure-kernel Max-Lean modules covering all 66 of 66 numbered paper claims
 -- (`MaxLeanOrderSearch`, `MaxLeanSetup`, `MaxLeanCaseII`, `MaxLeanCaseI`).

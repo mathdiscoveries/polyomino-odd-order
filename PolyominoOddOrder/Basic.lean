@@ -8,9 +8,9 @@ module
 /-!
 # Five congruent polyominoes in a rectangle (`PolyominoOddOrder`)
 
-Core definitions and pure-kernel theorems for `polyomino-odd-order`. Empty in the
-statement-first increment: the definitions and frozen statements live in
-`Challenge.lean`.
+This module opens and closes the `PolyominoOddOrder` namespace without adding
+declarations. The library definitions used in the compared statements are in
+`Defs.lean` and `MaxLeanOrderSearch.lean`.
 Attribution: Generated and checked by AI systems.
 -/
 

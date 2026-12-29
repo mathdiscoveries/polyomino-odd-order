@@ -80,9 +80,9 @@ private theorem card_occupiedCorners_eq (hp : 2 ≤ p) (hq : 2 ≤ q) :
       · exact ⟨(true, true), by simpa [cornerP] using hc, by simp [cornerP]⟩
   rw [← himg, Finset.card_image_of_injective _ hinj]
 
-/-! ## Lemma 50 (`lem:runs`): Runs at a used corner -/
+/-! ## Lemma 49 (`lem:runs`): Runs at a used corner -/
 
-/-- **Lemma 50 (`lem:runs`)**: In case (I), for every used corner (mark of a
+/-- **Lemma 49 (`lem:runs`)**: In case (I), for every used corner (mark of a
 corner tile `i ≠ 4`), the cells of `P` on each of the two sides of `box(P)` at
 that corner form an interval starting at the corner, and the run is the whole
 side if and only if the other end of that side is occupied. -/
@@ -93,9 +93,9 @@ theorem lemma50_runs (F : Frame5 P p q a b t o x5 y5) {i : Fin 5} (hi : i ≠ 4)
     ((o i).colLine p q P 0 = (o i).H p q ↔ (o i).back p q (0, (o i).H p q - 1) ∈ P) :=
   ⟨F.hside hi, F.vside hi, F.hrun_eq_iff hi, F.vrun_eq_iff hi⟩
 
-/-! ## Lemma 51 (`lem:mirror`): Mirror partners at a free side -/
+/-! ## Lemma 50 (`lem:mirror`): Mirror partners at a free side -/
 
-/-- **Lemma 51 (`lem:mirror`)**: At any free side of `R(a, b)`, if the two corner
+/-- **Lemma 50 (`lem:mirror`)**: At any free side of `R(a, b)`, if the two corner
 tiles have the same mark and the same direction of `box(P)` along the side
 (`o i = o j`), then the second tile is the mirror image of the first in the
 perpendicular bisector of the side, and both runs along the side equal the extent
@@ -132,9 +132,9 @@ theorem lemma51_mirror (F : Frame5 P p q a b t o x5 y5) :
   · obtain ⟨h1, h2⟩ := F.T1_right hf h
     exact ⟨fun c => by rw [F.mem2, F.mem1, h], h1, h ▸ h1, h2⟩
 
-/-! ## Lemma 52 (`lem:roworder`): Row order for general disjoint connected sets -/
+/-! ## Lemma 51 (`lem:roworder`): Row order for general disjoint connected sets -/
 
-/-- **Lemma 52 (`lem:roworder`)**: Exact statement of the paper without any
+/-- **Lemma 51 (`lem:roworder`)**: Exact statement of the paper without any
 ambient rectangle assumption. Let `T, T'` be disjoint connected finite sets of
 cells with no cell below row 0, `T` in the rows `[0, H)` containing `(x₁, 0)`
 and `(x₂, H - 1)`, and `T'` containing `(x₁', 0)` with `x₁ < x₁'` and a cell in
@@ -207,9 +207,9 @@ theorem lemma52_roworder {H : ℤ} {T T' : Finset Cell}
       h1s h2s h1's h2's (by omega)
     omega
 
-/-! ## Lemma 53 (`lem:barrier`): Barrier in pattern O -/
+/-! ## Lemma 52 (`lem:barrier`): Barrier in pattern O -/
 
-/-- **Lemma 53 (`lem:barrier`)**: In pattern O, if `T₅` contains column `x` for
+/-- **Lemma 52 (`lem:barrier`)**: In pattern O, if `T₅` contains column `x` for
 rows `0 ≤ y < h`, then `H₁ ≤ h → W₁ ≤ x` and `H₂ ≤ h → W₂ ≤ a - 1 - x`. -/
 theorem lemma53_barrier (F : FrameO P p q a b t o x5 y5) {x h : ℤ}
     (hcol : ∀ y : ℤ, 0 ≤ y → y < h → ((x, y) : Cell) ∈ t 4) :
@@ -217,7 +217,7 @@ theorem lemma53_barrier (F : FrameO P p q a b t o x5 y5) {x h : ℤ}
     ((o 1).H p q ≤ h → (o 1).W p q ≤ a - 1 - x) :=
   ⟨F.T3_left hcol, F.T3_right hcol⟩
 
-/-! ## Lemma 54 (`lem:symmetry`): Conjugate symmetry and parity of `|S|` -/
+/-! ## Lemma 53 (`lem:symmetry`): Conjugate symmetry and parity of `|S|` -/
 
 private theorem card_even_of_fixed_point_free_involution {α : Type*} [DecidableEq α]
     (S : Finset α) (f : α → α) (hinv : ∀ x, f (f x) = x)
@@ -258,7 +258,7 @@ def GridIso.isHalfTurn (g : GridIso) : Prop := g.swap = false ∧ g.negX = true 
 /-- `g` is a quarter turn (`swap = true`, `negX ≠ negY`). -/
 def GridIso.isQuarterTurn (g : GridIso) : Prop := g.swap = true ∧ g.negX ≠ g.negY
 
-/-- **Lemma 54 (`lem:symmetry`)**:
+/-- **Lemma 53 (`lem:symmetry`)**:
 (a) General symmetry: if a grid isometry `φ` preserving `R a b` permutes the
 four corner tiles `t 0, ..., t 3`, then `φ` fixes `t 4`, and for `g₅` with
 `P.image g₅.apply = t 4`, the conjugate `ψ = g₅⁻¹ ∘ φ ∘ g₅` maps `P`,
@@ -570,9 +570,9 @@ theorem lemma54_symmetry (F : Frame5 P p q a b t o x5 y5) :
       Finset.filter_eq_self.2 fun xy _ => hfour.corner_mem xy.1 xy.2
     rw [hall]; decide
 
-/-! ## Lemma 55 (`lem:strip`): Strip lemma on all four free sides -/
+/-! ## Lemma 54 (`lem:strip`): Strip lemma on all four free sides -/
 
-/-- **Lemma 55 (`lem:strip`)**: At any free side of `R(a, b)`, the two corner
+/-- **Lemma 54 (`lem:strip`)**: At any free side of `R(a, b)`, the two corner
 tiles are not half turns of each other in the strip of their common height
 perpendicular to that side. -/
 theorem lemma55_strip (F : Frame5 P p q a b t o x5 y5) :
@@ -582,9 +582,9 @@ theorem lemma55_strip (F : Frame5 P p q a b t o x5 y5) :
     (x5 + (o 4).W p q ≤ a - 1 → o 2 ≠ (o 1).reflX) :=
   ⟨F.T5_bottom, F.T5_top, F.T5_left, F.T5_right⟩
 
-/-! ## Proposition 56 (`prop:c1-equal`): All marks equal -/
+/-! ## Proposition 55 (`prop:c1-equal`): All marks equal -/
 
-/-- **Proposition 56 (`prop:c1-equal`)**: If all four corner tiles have the same
+/-- **Proposition 55 (`prop:c1-equal`)**: If all four corner tiles have the same
 mark, then in pattern N all four corners of `box(P)` are occupied (`|S| = 4`),
 and in pattern O `P` has an axis-parallel reflection symmetry (so `|S| = 2` with
 adjacent corners, or `|S| = 4`). -/
@@ -643,9 +643,9 @@ theorem proposition56_c1_equal :
     obtain ⟨m, hm⟩ := hev
     omega
 
-/-! ## Corollary 57 (`cor:c1-two-used`): `|S| = 1` excluded; two corners used -/
+/-! ## Corollary 56 (`cor:c1-two-used`): `|S| = 1` excluded; two corners used -/
 
-/-- **Corollary 57 (`cor:c1-two-used`)**:
+/-- **Corollary 56 (`cor:c1-two-used`)**:
 - `|S| = 1` does not occur (in pattern N or pattern O).
 - With three occupied corners (N or O), two opposite occupied corners (N or O),
   or two adjacent occupied corners in pattern N, two different corners are used
@@ -682,15 +682,15 @@ theorem corollary57_c1_two_used :
     · exact S.h10 (by simpa using (hX (0, 0)).1 S.hA)
     · exact S.h01 (by simpa using (hY (0, 0)).1 S.hA)
 
-/-! ## Propositions 58–66 and Lemmas 59, 62: Full Case (I) elimination -/
+/-! ## Propositions 57, 59–60, 62–65 and Lemmas 58, 61: Full Case (I) elimination -/
 
-/-- **Proposition 58 (`prop:c1-four`)**: Four occupied corners do not occur (in
+/-- **Proposition 57 (`prop:c1-four`)**: Four occupied corners do not occur (in
 pattern N or pattern O, for any box dimensions `p, q`). -/
 theorem proposition58_c1_four (h : FrameN P p q a b t o x5 y5 ∨ FrameO P p q a b t o x5 y5)
     (S : Four P p q) : False :=
   frame_four h S
 
-/-- **Lemma 59 (`lem:same-orientation`)**: With three occupied corners and
+/-- **Lemma 58 (`lem:same-orientation`)**: With three occupied corners and
 `p > q`, if the two corner tiles at a free side have the same orientation, both
 their runs along that side are whole sides of their boxes. -/
 theorem lemma59_same_orientation (F : Frame5 P p q a b t o x5 y5) (S : ThreeFull P p q)
@@ -705,17 +705,17 @@ theorem lemma59_same_orientation (F : Frame5 P p q a b t o x5 y5) (S : ThreeFull
       (o 1).colLine p q P 0 = (o 1).H p q ∧ (o 2).colLine p q P 0 = (o 2).H p q) :=
   ⟨lemma51_bottom F S hq, lemma51_top F S hq, lemma51_left F S hq, lemma51_right F S hq⟩
 
-/-- **Proposition 60 (`prop:c1-three-n`)**: In pattern N, three occupied corners
+/-- **Proposition 59 (`prop:c1-three-n`)**: In pattern N, three occupied corners
 do not occur (for any box dimensions `p, q`). -/
 theorem proposition60_c1_three_n (F : FrameN P p q a b t o x5 y5) (S : Three P p q) : False :=
   frame_three (Or.inl F) S
 
-/-- **Proposition 61 (`prop:c1-three-o`)**: In pattern O, three occupied corners
+/-- **Proposition 60 (`prop:c1-three-o`)**: In pattern O, three occupied corners
 do not occur (for any box dimensions `p, q`). -/
 theorem proposition61_c1_three_o (F : FrameO P p q a b t o x5 y5) (S : Three P p q) : False :=
   frame_three (Or.inr F) S
 
-/-- **Lemma 62 (`lem:adj-free`)**: With two adjacent occupied corners, at every
+/-- **Lemma 61 (`lem:adj-free`)**: With two adjacent occupied corners, at every
 free side of `R(a, b)`, at least one of the two corner tiles has its full side
 `F` along that side. -/
 theorem lemma62_adj_free (F : Frame5 P p q a b t o x5 y5) (S : AdjFull P p q) :
@@ -725,22 +725,22 @@ theorem lemma62_adj_free (F : Frame5 P p q a b t o x5 y5) (S : AdjFull P p q) :
     (x5 + (o 4).W p q ≤ a - 1 → (o 1).swap = true ∨ (o 2).swap = true) :=
   ⟨lemma61_bottom F S, lemma61_top F S, lemma61_left F S, lemma61_right F S⟩
 
-/-- **Proposition 63 (`prop:c1-adj-n`)**: In pattern N, two adjacent occupied
+/-- **Proposition 62 (`prop:c1-adj-n`)**: In pattern N, two adjacent occupied
 corners do not occur. -/
 theorem proposition63_c1_adj_n (F : FrameN P p q a b t o x5 y5) (S : Adjacent P p q) : False :=
   adj_N F S
 
-/-- **Proposition 64 (`prop:c1-adj-o`)**: In pattern O, two adjacent occupied
+/-- **Proposition 63 (`prop:c1-adj-o`)**: In pattern O, two adjacent occupied
 corners do not occur. -/
 theorem proposition64_c1_adj_o (F : FrameO P p q a b t o x5 y5) (S : Adjacent P p q) : False :=
   adj_O F S
 
-/-- **Proposition 65 (`prop:c1-opp-n`)**: In pattern N, two opposite occupied
+/-- **Proposition 64 (`prop:c1-opp-n`)**: In pattern N, two opposite occupied
 corners do not occur (for any box dimensions `p, q`). -/
 theorem proposition65_c1_opp_n (F : FrameN P p q a b t o x5 y5) (S : Opposite P p q) : False :=
   frame_opposite (Or.inl F) S
 
-/-- **Proposition 66 (`prop:c1-opp-o`)**: In pattern O, two opposite occupied
+/-- **Proposition 65 (`prop:c1-opp-o`)**: In pattern O, two opposite occupied
 corners do not occur (for any box dimensions `p, q`). -/
 theorem proposition66_c1_opp_o (F : FrameO P p q a b t o x5 y5) (S : Opposite P p q) : False :=
   frame_opposite (Or.inr F) S

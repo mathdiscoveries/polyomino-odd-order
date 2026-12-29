@@ -6,7 +6,26 @@ Authors: Tyler B. Hughes
 module
 
 public import PolyominoOddOrder.Defs
-public import Mathlib.Tactic
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Pigeonhole
+public import Mathlib.Data.Int.Interval
+public import Mathlib.Order.Int.LeastGreatest
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Tactic.Convert
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.IntervalCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Tauto
 
 /-!
 # Foundation 1: cells, adjacency, reach, components, counts (`Grid.lean`)

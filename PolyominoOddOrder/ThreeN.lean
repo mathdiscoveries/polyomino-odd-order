@@ -22,8 +22,7 @@ section 5.2: `|S| = 3` does not occur in pattern N.
   equations (`n52_alt_marks`), whose solutions have period two (half turn, (T4))
   or are `(B, E, E, A)` up to a quarter turn (`n52_BEEA`).
 
-Entry statement (binding): `three_N`. A proof unit may reshape the nodes marked
-PROVISIONAL.
+Entry statement (binding): `three_N`.
 
 Source: `report-A2.md`, section 5.2.
 -/
@@ -401,7 +400,7 @@ alternate. Lemma 5.1 applies to all four sides. All equal: all runs are whole
 sides, so all marks are `E`, against (3). Exactly one different: `b = 2H`,
 `a = 2W` and `2W ≤ H + W`, `2H ≤ W + H`. Two equal at one side and the other two
 equal, of the other orientation: two opposite sides of `R a b` have the lengths
-`2p` and `2q`. PROVISIONAL: one node here, three in the report. -/
+`2p` and `2q`. -/
 theorem n52_types (F : FrameN P p q a b t o x5 y5) (S : ThreeFull P p q) (hq : q < p) :
     ((o 0).swap = false ∧ (o 1).swap = true ∧ (o 2).swap = false ∧ (o 3).swap = true) ∨
       ((o 0).swap = true ∧ (o 1).swap = false ∧ (o 2).swap = true ∧ (o 3).swap = false) := by
@@ -548,7 +547,7 @@ in the rows `≥ q` or in the rows `< p`. `T_5` has a full vertical side in a
 column `x`; if the rows of `box(T_5)` contained `q - 1` and `p`, then `x ≥ p` by
 `T_1` (its row `q - 1` is full) and `x < q` by `T_3` (which holds
 `[q, a) x {p}`); a tall `T_5` would need `p` rows among `p - 1`.
-PROVISIONAL (a leaf of `n52_BEEA`). -/
+Used in `n52_BEEA`. -/
 theorem n52_BEEA_wide (F : FrameN P p q a b t o x5 y5) (S : ThreeFull P p q) (hq : q < p)
     (e0 : o 0 = Orient.wB) (e1 : o 1 = Orient.tE) (e2 : o 2 = Orient.wE) (e3 : o 3 = Orient.tA)
     (hd : p - rowCount P (q - 1) = q - colCount P (p - 1)) :
@@ -597,7 +596,7 @@ theorem n52_BEEA_wide (F : FrameN P p q a b t o x5 y5) (S : ThreeFull P p q) (hq
 `T_5` is in the rows `≥ q`, the rows `[0, q)` lie in `T_1` and `T_2` alone, so
 `[0, beta) x [0, q)` is in `T_1`; if `T_5` is in the rows `< p`, the rows
 `[p, b)` lie in `T_3` and `T_4` alone, so `[q, a) x [p, b)` is in `T_3`.
-PROVISIONAL (a leaf of `n52_BEEA`). -/
+Used in `n52_BEEA`. -/
 theorem n52_BEEA_cols (F : FrameN P p q a b t o x5 y5) (S : ThreeFull P p q) (hq : q < p)
     (e0 : o 0 = Orient.wB) (e1 : o 1 = Orient.tE) (e2 : o 2 = Orient.wE) (e3 : o 3 = Orient.tA)
     (hd : p - rowCount P (q - 1) = q - colCount P (p - 1)) :

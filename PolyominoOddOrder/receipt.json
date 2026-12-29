@@ -113,102 +113,101 @@
   "target": "PolyominoOddOrder",
   "spec_file": "Challenge.lean",
   "sanity_file": "PolyominoOddOrder/Sanity.lean",
-  "source_doc": "lean/sources/statements.md",
   "source_files": 46,
-  "sources_sha256": "09e9c6feab33c1516ee8170db2a6d79b7a3f67ac77a4c4af65036655f463f94f",
+  "sources_sha256": "2e0c7f11381ebd1ea77ef4dd1fd6df9a33dadc376be0410e3cc92e5f654538ae",
   "per_file_sha256": {
-    "PolyominoOddOrder.lean": "ec39d83b88cc8f82453145c9b9437370da7c2cdfecee8d052a1764dde211a1e5",
-    "PolyominoOddOrder/AdjacentN.lean": "b922c1e4cd09bfb5936c93db76315dd2f73f33673e80d91d44a827fd6bc680cb",
-    "PolyominoOddOrder/AdjacentO.lean": "6fdd55a417a5d589d20ae0ac8777853eff5ca9241c832d0ee0c50f8958f78349",
-    "PolyominoOddOrder/AllEqual.lean": "ac32e4707bc3e4f6f5b6191b64a5dd6cf27dec32ba5a1144259dbd6390218db8",
-    "PolyominoOddOrder/Basic.lean": "0e8e4144be53d1998c5f3805706ec3d7070863ff35f48f632dc8320c4756a65b",
+    "PolyominoOddOrder.lean": "7f073cddaf175042c90dd7158a3c41395878fd7d9a8235e73750970f90cb23f3",
+    "PolyominoOddOrder/AdjacentN.lean": "f0b41b8419701244e031d3a9440119bfa188f4b897e2d477edb4eff5f7f38c46",
+    "PolyominoOddOrder/AdjacentO.lean": "051cdc01f63d75ed723504e22eaf0799138974975ba7ef193fd5e78f428437e4",
+    "PolyominoOddOrder/AllEqual.lean": "36ed765127e21c4fa7496e98aac91551032a95caa9b8efcd4557492dd76644b8",
+    "PolyominoOddOrder/Basic.lean": "1178e85f46e7d5e303de47476a08687f9e6561dbfc41a941f41d4fa9744dbb27",
     "PolyominoOddOrder/Box.lean": "06db19c8f510d9b3cf45897765a91c3435dae4627f6c602a014ca3fce1cfe317",
-    "PolyominoOddOrder/CaseI.lean": "1e022abb8d12096ca338531b80447e51035da797bd809fe354d1d2308556dc90",
+    "PolyominoOddOrder/CaseI.lean": "c0a69a7fd982ec1e8632dc431dcd827410405c38a0801fea79e347e1848a451e",
     "PolyominoOddOrder/CaseIClosure.lean": "2bb6ab6cb58268baa204ea7237d27d8d1d8d3f73e96d5b3e033cf11bcd6f946a",
-    "PolyominoOddOrder/CaseII.lean": "6db3e4a10644ef6d6f5fd9df02670bdb09e3dc45a2881d39133402f6b3fc2b8e",
+    "PolyominoOddOrder/CaseII.lean": "c8186da71eaf2e4cf49e09cddc21774137c6730da0bc2027932026f708505a7c",
     "PolyominoOddOrder/CaseII2.lean": "17bc001828edbf8a0079a823e16fc3702a3127eb39d34ed66c82b749dbb87860",
-    "PolyominoOddOrder/CaseII2Long.lean": "97672fc7692392d3d4478987ad1de88187b4ba4912bff145f91efebfd8f26cab",
-    "PolyominoOddOrder/CaseII3.lean": "8760e3760532be92eed75d23369a4c59ecd5809e4c149198ab3dea3f9539fb3e",
-    "PolyominoOddOrder/CaseII3Square.lean": "12d9d61ec03409c38c7860883545f93407701d092e3d4687fd7c1b0362d2b8a7",
-    "PolyominoOddOrder/CaseIOpposite.lean": "2da0aaa865024568720f463c22a3148457c0fcc841fe09b9a97d86570760b324",
+    "PolyominoOddOrder/CaseII2Long.lean": "7c9f1c6d688671e8a48329978eb49d0118752213579b0b0164eb8e4e4b8f0a32",
+    "PolyominoOddOrder/CaseII3.lean": "39020568d52670cce2271dac2ea59c2e061ac72dcf221dd6cec1599ebc90e1aa",
+    "PolyominoOddOrder/CaseII3Square.lean": "0fb5757c322d96d6427e8fa7f9f1b09b3bb84de43cd049d9660152583b8663c4",
+    "PolyominoOddOrder/CaseIOpposite.lean": "eeb9b2536243c3de9a89e1fccbd38c36cb4dad096e1b3dd761071aa746c59e45",
     "PolyominoOddOrder/Corners.lean": "3dc9df5426aca5ce92b6443ab500bb97d87a53e380bb638e439c596682ed258d",
-    "PolyominoOddOrder/Crossing.lean": "858752d8cf84c278b1344037ed97cf0ad799d0ade0577e39146cb9aa1e5600f4",
+    "PolyominoOddOrder/Crossing.lean": "052dd5d5959eeef6b46b9449836e77403f759f59644ab109c85cbf21956d71fe",
     "PolyominoOddOrder/Defs.lean": "00c42c2bf240e9b07f8520e3940de235cad51b84c454e08a96aa630419d5bf70",
-    "PolyominoOddOrder/FourCorners.lean": "9db089c325cf562406882bcf5c489c824e5105b512472a531bb19ad046762c98",
+    "PolyominoOddOrder/FourCorners.lean": "082172e65816a86240ecef748109c1f955131948a53403b8e46f4ac561277f2b",
     "PolyominoOddOrder/Frame5.lean": "4fed0c706d53ea6461ffe97b981c161206fe8c37cd30770ef3aa31bc88572f1c",
-    "PolyominoOddOrder/Frame5Lemmas.lean": "911c0695ce66f95a5f20a437aa8830ef2018a8c73ed0009db90063614f45ec8f",
+    "PolyominoOddOrder/Frame5Lemmas.lean": "2a721c024869dc7786a715c971387a54e8721e47361fcf810a55485c6effc99c",
     "PolyominoOddOrder/Frame5Sides.lean": "ddbc32eac686bc920f64260322a99d4f2b49d9497bf5615734b8f29c33769030",
     "PolyominoOddOrder/Frame5Tools.lean": "dcdc6681256a40cc201cd3aa60120ad505134b1a7b802f503347dc5e0943d2f9",
-    "PolyominoOddOrder/Grid.lean": "a79f9ab333b1f9ce77a2960c075a2e528465840c31c607175292e2eee022bebc",
+    "PolyominoOddOrder/Grid.lean": "bea27b4afb8114c8d10609d6eb9c4d77667577ebc1f4a29e3bdc4c81c834aa63",
     "PolyominoOddOrder/H1.lean": "0a599cfe22700e724972c8886b960f9a5614022014c98a0950f4aa37db3d50dd",
     "PolyominoOddOrder/H1Top.lean": "939c029b7bbaa9806d98128d727933f6d39012841111408b743d8273e6c0e6a9",
     "PolyominoOddOrder/Iso.lean": "3a9e7b9a10197d4bfe189635b698e32c8fe66acf8fe3ae821e3ad9633731b551",
-    "PolyominoOddOrder/Main.lean": "299c422faf72dbcf3d5e3a8d20ac9d13630f9a34121ca79ccaf7f83e337be887",
-    "PolyominoOddOrder/MaxLeanCaseI.lean": "0c53a4b88a5e0e0991629b85894a82170135deb4ff61788f4f3b86690b9673ec",
+    "PolyominoOddOrder/Main.lean": "3cf7de3332ea3ccb15db3665b54dd3fe54671fe4fef38bb90abf2114aa98e9f0",
+    "PolyominoOddOrder/MaxLeanCaseI.lean": "933b2244e10bb28f75ee2450be6c9738226246cc759fbeaccee05a349bb588b1",
     "PolyominoOddOrder/MaxLeanCaseII.lean": "00705d0a4a97ba68f1b711a8b234973d97dc02688e37a006e8e9dcf9d3e4ccf8",
-    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "24e881471a3fed25499f536dc139bf524ace800f31d5c16a49607ea0ab33175a",
-    "PolyominoOddOrder/MaxLeanSetup.lean": "9ad94a981755e371569e15f8d457a0c029b2a525ca4afc67880ba35c82e76d9c",
+    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
+    "PolyominoOddOrder/MaxLeanSetup.lean": "ec2b3c4c84c8e99a1197b51af1aacfb12f2c01cab2dd761c5b61b1204ca56ef7",
     "PolyominoOddOrder/OppositeN.lean": "a7304dc8a591778982b689783a027aff2723f3a42a22cdb200d265f1dcf94e59",
-    "PolyominoOddOrder/OppositeO.lean": "74edbad390395a1688a3dcc87310d75f628afa7589814cafa402234497b66bdf",
+    "PolyominoOddOrder/OppositeO.lean": "af0c3b8b84ffdd112cad1c410c9b3cec37446da655a785d21349a04ffe4807da",
     "PolyominoOddOrder/PolyDivisibility.lean": "99c472a54e40ce6e218a60af3ff040e7ddbf7aadf0c934fcda698acbf9bc8824",
-    "PolyominoOddOrder/Sanity.lean": "beef3f0b33e2e50f9c9954a986333cd9d4d3a2babd0e85db2dbcfbd61bfb0856",
+    "PolyominoOddOrder/Sanity.lean": "0f861df11351be1792c1dda65231dd3fb975f26a0d35b78da41db95b1e956da2",
     "PolyominoOddOrder/SearchBridge.lean": "cbcb2ab24b838cd7e42e6280991a7c84aada432c3d4a6d5f96cf87a2fb8cb5fd",
     "PolyominoOddOrder/Spine.lean": "c9f24c1e0e8d490a36c432e8ac4cd976f77b861d2bc4461c8bb88228fa151d06",
-    "PolyominoOddOrder/ThreeCopy.lean": "b7d9d0f7e09b1451ff54713067d68248dc6298eecf8d5656c63556868e74d472",
+    "PolyominoOddOrder/ThreeCopy.lean": "9b75992b2fd98fc9b0f5ef0d85b80d6c50f284889c29b2735d09aefc924fda68",
     "PolyominoOddOrder/ThreeCorners.lean": "e8f75830ee7a6c3ba12984f85716f5c1d115c0915b927b9272214bb1c313dfb0",
-    "PolyominoOddOrder/ThreeN.lean": "9fc908fdfc7b0ae417eaf897c9a77b7063d65867e93cb863d0e11ac0c7a96960",
-    "PolyominoOddOrder/ThreeOTall.lean": "e26e6be7c4949ac8bff30ac2e81e369f0d026dce380888f932d652b832ddd2b8",
-    "PolyominoOddOrder/ThreeOWide.lean": "bf8d37e5d3952aa8baf11ef89108f5698cb4d000541cd642e43263877546f37a",
+    "PolyominoOddOrder/ThreeN.lean": "bad95ffdf06af9536981664ff7ca33d67d2bb8467818ec4596a68c6ae446ca1a",
+    "PolyominoOddOrder/ThreeOTall.lean": "5c1442cbfc4d0da2a56128a52c392f146c7906c54239d1f1887f5f86713076a2",
+    "PolyominoOddOrder/ThreeOWide.lean": "0aeb90b594e7b2a4de8fe2442c6aa0975805dbcad8f7d609756e1e3b19200a94",
     "PolyominoOddOrder/Tiling.lean": "9e2ff1fce902b856edd377b78e402ec5ee19bf5e9ab34393979fc82d17c39320",
-    "PolyominoOddOrder/Verify.lean": "6b0498397f78fdacb6febcb977c6b19e64a5fdebde8ec79f7545416aa0128e97",
+    "PolyominoOddOrder/Verify.lean": "9f2c40b270be79a0cd6395a4cb6bcad0e209b3968bc0746569230c8d01a25fd7",
     "PolyominoOddOrder/VerifyMaxLean.lean": "7d2f145473ec98257b139416a79b9bf5ada01eba39396c240deccf7e7d983c19",
-    "PolyominoOddOrder/Witness.lean": "f5516e5b4d0f8d9130cf299f59c71d6042bd9e219bfb34d0231c7ea55c669802"
+    "PolyominoOddOrder/Witness.lean": "0d0bcea8c98163266af55b1e16bb9ee3c6ee298dc19ac8363f3452a07a2fa8a7"
   },
   "inputs_sha256": {
-    "PolyominoOddOrder/Verify.lean": "6b0498397f78fdacb6febcb977c6b19e64a5fdebde8ec79f7545416aa0128e97",
-    "PolyominoOddOrder.lean": "ec39d83b88cc8f82453145c9b9437370da7c2cdfecee8d052a1764dde211a1e5",
-    "PolyominoOddOrder/AdjacentN.lean": "b922c1e4cd09bfb5936c93db76315dd2f73f33673e80d91d44a827fd6bc680cb",
-    "PolyominoOddOrder/AdjacentO.lean": "6fdd55a417a5d589d20ae0ac8777853eff5ca9241c832d0ee0c50f8958f78349",
-    "PolyominoOddOrder/AllEqual.lean": "ac32e4707bc3e4f6f5b6191b64a5dd6cf27dec32ba5a1144259dbd6390218db8",
-    "PolyominoOddOrder/Basic.lean": "0e8e4144be53d1998c5f3805706ec3d7070863ff35f48f632dc8320c4756a65b",
+    "PolyominoOddOrder/Verify.lean": "9f2c40b270be79a0cd6395a4cb6bcad0e209b3968bc0746569230c8d01a25fd7",
+    "PolyominoOddOrder.lean": "7f073cddaf175042c90dd7158a3c41395878fd7d9a8235e73750970f90cb23f3",
+    "PolyominoOddOrder/AdjacentN.lean": "f0b41b8419701244e031d3a9440119bfa188f4b897e2d477edb4eff5f7f38c46",
+    "PolyominoOddOrder/AdjacentO.lean": "051cdc01f63d75ed723504e22eaf0799138974975ba7ef193fd5e78f428437e4",
+    "PolyominoOddOrder/AllEqual.lean": "36ed765127e21c4fa7496e98aac91551032a95caa9b8efcd4557492dd76644b8",
+    "PolyominoOddOrder/Basic.lean": "1178e85f46e7d5e303de47476a08687f9e6561dbfc41a941f41d4fa9744dbb27",
     "PolyominoOddOrder/Box.lean": "06db19c8f510d9b3cf45897765a91c3435dae4627f6c602a014ca3fce1cfe317",
-    "PolyominoOddOrder/CaseI.lean": "1e022abb8d12096ca338531b80447e51035da797bd809fe354d1d2308556dc90",
+    "PolyominoOddOrder/CaseI.lean": "c0a69a7fd982ec1e8632dc431dcd827410405c38a0801fea79e347e1848a451e",
     "PolyominoOddOrder/CaseIClosure.lean": "2bb6ab6cb58268baa204ea7237d27d8d1d8d3f73e96d5b3e033cf11bcd6f946a",
-    "PolyominoOddOrder/CaseII.lean": "6db3e4a10644ef6d6f5fd9df02670bdb09e3dc45a2881d39133402f6b3fc2b8e",
+    "PolyominoOddOrder/CaseII.lean": "c8186da71eaf2e4cf49e09cddc21774137c6730da0bc2027932026f708505a7c",
     "PolyominoOddOrder/CaseII2.lean": "17bc001828edbf8a0079a823e16fc3702a3127eb39d34ed66c82b749dbb87860",
-    "PolyominoOddOrder/CaseII2Long.lean": "97672fc7692392d3d4478987ad1de88187b4ba4912bff145f91efebfd8f26cab",
-    "PolyominoOddOrder/CaseII3.lean": "8760e3760532be92eed75d23369a4c59ecd5809e4c149198ab3dea3f9539fb3e",
-    "PolyominoOddOrder/CaseII3Square.lean": "12d9d61ec03409c38c7860883545f93407701d092e3d4687fd7c1b0362d2b8a7",
-    "PolyominoOddOrder/CaseIOpposite.lean": "2da0aaa865024568720f463c22a3148457c0fcc841fe09b9a97d86570760b324",
+    "PolyominoOddOrder/CaseII2Long.lean": "7c9f1c6d688671e8a48329978eb49d0118752213579b0b0164eb8e4e4b8f0a32",
+    "PolyominoOddOrder/CaseII3.lean": "39020568d52670cce2271dac2ea59c2e061ac72dcf221dd6cec1599ebc90e1aa",
+    "PolyominoOddOrder/CaseII3Square.lean": "0fb5757c322d96d6427e8fa7f9f1b09b3bb84de43cd049d9660152583b8663c4",
+    "PolyominoOddOrder/CaseIOpposite.lean": "eeb9b2536243c3de9a89e1fccbd38c36cb4dad096e1b3dd761071aa746c59e45",
     "PolyominoOddOrder/Corners.lean": "3dc9df5426aca5ce92b6443ab500bb97d87a53e380bb638e439c596682ed258d",
-    "PolyominoOddOrder/Crossing.lean": "858752d8cf84c278b1344037ed97cf0ad799d0ade0577e39146cb9aa1e5600f4",
+    "PolyominoOddOrder/Crossing.lean": "052dd5d5959eeef6b46b9449836e77403f759f59644ab109c85cbf21956d71fe",
     "PolyominoOddOrder/Defs.lean": "00c42c2bf240e9b07f8520e3940de235cad51b84c454e08a96aa630419d5bf70",
-    "PolyominoOddOrder/FourCorners.lean": "9db089c325cf562406882bcf5c489c824e5105b512472a531bb19ad046762c98",
+    "PolyominoOddOrder/FourCorners.lean": "082172e65816a86240ecef748109c1f955131948a53403b8e46f4ac561277f2b",
     "PolyominoOddOrder/Frame5.lean": "4fed0c706d53ea6461ffe97b981c161206fe8c37cd30770ef3aa31bc88572f1c",
-    "PolyominoOddOrder/Frame5Lemmas.lean": "911c0695ce66f95a5f20a437aa8830ef2018a8c73ed0009db90063614f45ec8f",
+    "PolyominoOddOrder/Frame5Lemmas.lean": "2a721c024869dc7786a715c971387a54e8721e47361fcf810a55485c6effc99c",
     "PolyominoOddOrder/Frame5Sides.lean": "ddbc32eac686bc920f64260322a99d4f2b49d9497bf5615734b8f29c33769030",
     "PolyominoOddOrder/Frame5Tools.lean": "dcdc6681256a40cc201cd3aa60120ad505134b1a7b802f503347dc5e0943d2f9",
-    "PolyominoOddOrder/Grid.lean": "a79f9ab333b1f9ce77a2960c075a2e528465840c31c607175292e2eee022bebc",
+    "PolyominoOddOrder/Grid.lean": "bea27b4afb8114c8d10609d6eb9c4d77667577ebc1f4a29e3bdc4c81c834aa63",
     "PolyominoOddOrder/H1.lean": "0a599cfe22700e724972c8886b960f9a5614022014c98a0950f4aa37db3d50dd",
     "PolyominoOddOrder/H1Top.lean": "939c029b7bbaa9806d98128d727933f6d39012841111408b743d8273e6c0e6a9",
     "PolyominoOddOrder/Iso.lean": "3a9e7b9a10197d4bfe189635b698e32c8fe66acf8fe3ae821e3ad9633731b551",
-    "PolyominoOddOrder/Main.lean": "299c422faf72dbcf3d5e3a8d20ac9d13630f9a34121ca79ccaf7f83e337be887",
-    "PolyominoOddOrder/MaxLeanCaseI.lean": "0c53a4b88a5e0e0991629b85894a82170135deb4ff61788f4f3b86690b9673ec",
+    "PolyominoOddOrder/Main.lean": "3cf7de3332ea3ccb15db3665b54dd3fe54671fe4fef38bb90abf2114aa98e9f0",
+    "PolyominoOddOrder/MaxLeanCaseI.lean": "933b2244e10bb28f75ee2450be6c9738226246cc759fbeaccee05a349bb588b1",
     "PolyominoOddOrder/MaxLeanCaseII.lean": "00705d0a4a97ba68f1b711a8b234973d97dc02688e37a006e8e9dcf9d3e4ccf8",
-    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "24e881471a3fed25499f536dc139bf524ace800f31d5c16a49607ea0ab33175a",
-    "PolyominoOddOrder/MaxLeanSetup.lean": "9ad94a981755e371569e15f8d457a0c029b2a525ca4afc67880ba35c82e76d9c",
+    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
+    "PolyominoOddOrder/MaxLeanSetup.lean": "ec2b3c4c84c8e99a1197b51af1aacfb12f2c01cab2dd761c5b61b1204ca56ef7",
     "PolyominoOddOrder/OppositeN.lean": "a7304dc8a591778982b689783a027aff2723f3a42a22cdb200d265f1dcf94e59",
-    "PolyominoOddOrder/OppositeO.lean": "74edbad390395a1688a3dcc87310d75f628afa7589814cafa402234497b66bdf",
+    "PolyominoOddOrder/OppositeO.lean": "af0c3b8b84ffdd112cad1c410c9b3cec37446da655a785d21349a04ffe4807da",
     "PolyominoOddOrder/PolyDivisibility.lean": "99c472a54e40ce6e218a60af3ff040e7ddbf7aadf0c934fcda698acbf9bc8824",
     "PolyominoOddOrder/SearchBridge.lean": "cbcb2ab24b838cd7e42e6280991a7c84aada432c3d4a6d5f96cf87a2fb8cb5fd",
     "PolyominoOddOrder/Spine.lean": "c9f24c1e0e8d490a36c432e8ac4cd976f77b861d2bc4461c8bb88228fa151d06",
-    "PolyominoOddOrder/ThreeCopy.lean": "b7d9d0f7e09b1451ff54713067d68248dc6298eecf8d5656c63556868e74d472",
+    "PolyominoOddOrder/ThreeCopy.lean": "9b75992b2fd98fc9b0f5ef0d85b80d6c50f284889c29b2735d09aefc924fda68",
     "PolyominoOddOrder/ThreeCorners.lean": "e8f75830ee7a6c3ba12984f85716f5c1d115c0915b927b9272214bb1c313dfb0",
-    "PolyominoOddOrder/ThreeN.lean": "9fc908fdfc7b0ae417eaf897c9a77b7063d65867e93cb863d0e11ac0c7a96960",
-    "PolyominoOddOrder/ThreeOTall.lean": "e26e6be7c4949ac8bff30ac2e81e369f0d026dce380888f932d652b832ddd2b8",
-    "PolyominoOddOrder/ThreeOWide.lean": "bf8d37e5d3952aa8baf11ef89108f5698cb4d000541cd642e43263877546f37a",
+    "PolyominoOddOrder/ThreeN.lean": "bad95ffdf06af9536981664ff7ca33d67d2bb8467818ec4596a68c6ae446ca1a",
+    "PolyominoOddOrder/ThreeOTall.lean": "5c1442cbfc4d0da2a56128a52c392f146c7906c54239d1f1887f5f86713076a2",
+    "PolyominoOddOrder/ThreeOWide.lean": "0aeb90b594e7b2a4de8fe2442c6aa0975805dbcad8f7d609756e1e3b19200a94",
     "PolyominoOddOrder/Tiling.lean": "9e2ff1fce902b856edd377b78e402ec5ee19bf5e9ab34393979fc82d17c39320",
-    "PolyominoOddOrder/Witness.lean": "f5516e5b4d0f8d9130cf299f59c71d6042bd9e219bfb34d0231c7ea55c669802",
+    "PolyominoOddOrder/Witness.lean": "0d0bcea8c98163266af55b1e16bb9ee3c6ee298dc19ac8363f3452a07a2fa8a7",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "4ce33a55db755bfc5cd704c3e0eadd6ca44df7a3e87fdac40d242206ce29c3aa"
   },
@@ -5526,156 +5525,141 @@
       "unclosed_string": false
     },
     "PolyominoOddOrder/Grid.lean": {
-      "code_sha256": "2f77d69f15200ba6f91e64b9093ca3bd0f748e22cd65d796df145084e409b6a8",
-      "code_lines": 251,
+      "code_sha256": "e3e28ede608e8a09d25a80cf325ba40d502d002119d76b8e07711ab6eb2cdf74",
+      "code_lines": 270,
       "doc_slots": [
         [
-          3,
+          22,
           false,
           "mod_doc"
         ],
         [
-          5,
+          24,
           false,
           "mod_doc"
         ],
         [
-          5,
+          24,
           false,
           "decl_doc"
         ],
         [
-          8,
+          27,
           false,
           "decl_doc"
         ],
         [
-          26,
+          45,
           false,
           "decl_doc"
         ],
         [
-          29,
+          48,
           false,
           "decl_doc"
         ],
         [
-          32,
+          51,
           false,
           "mod_doc"
         ],
         [
-          32,
+          51,
           false,
           "decl_doc"
         ],
         [
-          35,
+          54,
           false,
           "decl_doc"
         ],
         [
-          39,
+          58,
           false,
           "decl_doc"
         ],
         [
-          43,
+          62,
           false,
           "mod_doc"
         ],
         [
-          43,
+          62,
           false,
           "decl_doc"
         ],
         [
-          53,
+          72,
           false,
           "decl_doc"
         ],
         [
-          56,
+          75,
           false,
           "decl_doc"
         ],
         [
-          60,
+          79,
           false,
           "decl_doc"
         ],
         [
-          65,
+          84,
           false,
           "decl_doc"
         ],
         [
-          70,
+          89,
           false,
           "decl_doc"
         ],
         [
-          74,
+          93,
           false,
           "decl_doc"
         ],
         [
-          82,
+          101,
           false,
           "decl_doc"
         ],
         [
-          92,
+          111,
           false,
           "decl_doc"
         ],
         [
-          107,
+          126,
           false,
           "decl_doc"
         ],
         [
-          120,
+          139,
           false,
           "decl_doc"
         ],
         [
-          133,
+          152,
           false,
           "decl_doc"
         ],
         [
-          137,
+          156,
           false,
           "decl_doc"
         ],
         [
-          141,
+          160,
           false,
           "decl_doc"
         ],
         [
-          149,
+          168,
           false,
           "decl_doc"
         ],
         [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "mod_doc"
-        ],
-        [
-          179,
+          176,
           false,
           "decl_doc"
         ],
@@ -5685,42 +5669,57 @@
           "decl_doc"
         ],
         [
-          189,
-          false,
-          "decl_doc"
-        ],
-        [
-          200,
-          false,
-          "decl_doc"
-        ],
-        [
-          207,
+          197,
           false,
           "mod_doc"
         ],
         [
-          207,
+          198,
           false,
           "decl_doc"
         ],
         [
-          209,
+          204,
           false,
           "decl_doc"
         ],
         [
-          215,
+          208,
           false,
           "decl_doc"
         ],
         [
-          222,
+          219,
           false,
           "decl_doc"
         ],
         [
-          236,
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
           false,
           "decl_doc"
         ]
@@ -7774,8 +7773,8 @@
       "unclosed_string": false
     },
     "PolyominoOddOrder/Sanity.lean": {
-      "code_sha256": "dc86fa0deb46de67505dd4a70df3368f211c5c0349b86780d9764ba716bfe8cb",
-      "code_lines": 971,
+      "code_sha256": "ec1fe28ca8eee4529877976452e3518b6ebd4c75d81652805f93efeee67c9aa8",
+      "code_lines": 1081,
       "doc_slots": [
         [
           9,
@@ -8569,6 +8568,36 @@
         ],
         [
           960,
+          false,
+          "decl_doc"
+        ],
+        [
+          970,
+          false,
+          "mod_doc"
+        ],
+        [
+          970,
+          false,
+          "decl_doc"
+        ],
+        [
+          973,
+          false,
+          "decl_doc"
+        ],
+        [
+          988,
+          false,
+          "decl_doc"
+        ],
+        [
+          1036,
+          false,
+          "decl_doc"
+        ],
+        [
+          1067,
           false,
           "decl_doc"
         ]
@@ -10252,6 +10281,7 @@
       "PolyominoOddOrder.Sanity.corner_ne",
       "PolyominoOddOrder.Sanity.monomino_hasOrder_one_sanity",
       "PolyominoOddOrder.Sanity.not_familyI_box",
+      "PolyominoOddOrder.Sanity.lemma14_spines_nonvacuous",
       "PolyominoOddOrder.Sanity.not_isVertical_three",
       "PolyominoOddOrder.Sanity.searchSolution_H2_5",
       "PolyominoOddOrder.Sanity.side_sample",
@@ -10269,12 +10299,14 @@
       "PolyominoOddOrder.Sanity.leftCol_sample",
       "PolyominoOddOrder.Sanity.rightCol_sample",
       "PolyominoOddOrder.Sanity.not_adj_diagonal",
+      "PolyominoOddOrder.Sanity.proposition19_square_nonvacuous",
       "PolyominoOddOrder.Sanity.empty_not_isPolyomino",
       "PolyominoOddOrder.Sanity.edgeConnected_of_hub",
       "PolyominoOddOrder.Sanity.boxSymm_five_ne_six",
       "PolyominoOddOrder.Sanity.not_mem_preimageAt_t34",
       "PolyominoOddOrder.Sanity.mutantProp3_rectangular_allowed",
       "PolyominoOddOrder.Sanity.t36_isTiling",
+      "PolyominoOddOrder.Sanity.lemma20_top_nonvacuous",
       "PolyominoOddOrder.Sanity.boxSymm_origin_images",
       "PolyominoOddOrder.Sanity.mutant_sides_are_intervals_not_connected",
       "PolyominoOddOrder.Sanity.not_familyH1_g2",
@@ -10290,7 +10322,9 @@
       "PolyominoOddOrder.Sanity.mixed5_isPolyomino",
       "PolyominoOddOrder.Sanity.p7_isPolyomino",
       "PolyominoOddOrder.Sanity.not_familyH2_y",
+      "PolyominoOddOrder.Sanity.lemma10_interlacing_nonvacuous",
       "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous",
+      "PolyominoOddOrder.Sanity.not_typeH1_tiling26_one",
       "PolyominoOddOrder.Sanity.remark11a_t34",
       "PolyominoOddOrder.Sanity.tiling26_not_cornersInDistinctTiles",
       "PolyominoOddOrder.Sanity.t34_isTiling",
@@ -10306,6 +10340,7 @@
       "PolyominoOddOrder.Sanity.lTromino_not_mem_diag",
       "PolyominoOddOrder.Sanity.gapRow_not_rowInterval",
       "PolyominoOddOrder.Sanity.congruent_mirror",
+      "PolyominoOddOrder.Sanity.lemma48_enclosure_nonvacuous",
       "PolyominoOddOrder.Sanity.theorem8_no_nonrectangular_search_solution_nonvacuous",
       "PolyominoOddOrder.Sanity.mem_R_sample",
       "PolyominoOddOrder.Sanity.not_familyI_transposed",
@@ -10338,6 +10373,7 @@
       "PolyominoOddOrder.Sanity.gapRow_not_edgeConnected",
       "PolyominoOddOrder.Sanity.discTiles_zero_ne_one",
       "PolyominoOddOrder.Sanity.scat5_isTiling",
+      "PolyominoOddOrder.Sanity.lemma15_blocks_nonvacuous",
       "PolyominoOddOrder.Sanity.adj_right",
       "PolyominoOddOrder.Sanity.ltromino_rowInterval",
       "PolyominoOddOrder.Sanity.meets_bottom",
@@ -10375,9 +10411,11 @@
       "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous",
       "PolyominoOddOrder.Sanity.corner_thin",
       "PolyominoOddOrder.Sanity.mutantA18_rectangular_allowed",
+      "PolyominoOddOrder.Sanity.lemma24_bottom_nonvacuous",
       "PolyominoOddOrder.Sanity.not_isSolution_shifted",
       "PolyominoOddOrder.Sanity.gridIso_apply_sample",
       "PolyominoOddOrder.Sanity.mutantA19_six_copies",
+      "PolyominoOddOrder.Sanity.lemma52_roworder_nonvacuous",
       "PolyominoOddOrder.Sanity.boxSymm_one_ne_id",
       "PolyominoOddOrder.Sanity.preimageAt_t34",
       "PolyominoOddOrder.Sanity.reach_symm",
@@ -10390,6 +10428,7 @@
       "PolyominoOddOrder.Sanity.mutantA19_four_copies",
       "PolyominoOddOrder.Sanity.familyI_gI5",
       "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous",
+      "PolyominoOddOrder.Sanity.lemma18_travel_nonvacuous",
       "PolyominoOddOrder.Sanity.congruent_ltromino_tileB",
       "PolyominoOddOrder.Sanity.no_solution_I5_R35",
       "PolyominoOddOrder.Sanity.not_familyH1_order",
@@ -10417,64 +10456,28 @@
       "PolyominoOddOrder.Sanity.boxSymm_isGridIso",
       "PolyominoOddOrder.Sanity.lTromino_mem_origin",
       "PolyominoOddOrder.Sanity.search_families_empty_small_nonvacuous",
+      "PolyominoOddOrder.Sanity.tiling26_typeH1",
       "PolyominoOddOrder.Sanity.meets_iff",
       "PolyominoOddOrder.Sanity.preimage_sample",
       "PolyominoOddOrder.Sanity.not_meets_top",
       "PolyominoOddOrder.Sanity.domino_isRectangular"
     ],
     "nonvacuous_witnesses": 17,
-    "positive_tests": 82,
+    "positive_tests": 87,
     "negative_tests": 73,
     "errors": []
   },
   "declarations_verified": 1072,
-  "axioms_stdout_sha256": "8a3d63adf9215b24d8103bd334eccc0a9797011b194d55d29716a0e52b65858e",
+  "axioms_stdout_sha256": "11cbe03c235baf01c2cda0137a3392e82be33f4b3cb5fbb6b5b15fc9b2738a27",
   "kernel_audit": {
+    "custom_definition_count": 181,
     "ok": true,
+    "spec_comparator_checked": 77,
+    "spec_comparator_definitions_checked": 57,
+    "spec_comparator_theorems_checked": 20,
+    "spec_helpers_compared": [],
+    "spec_mismatches": [],
     "theorem_types": {
-      "PolyominoOddOrder.Orient.H_pT": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pT.H q p) (o.H p q)",
-      "PolyominoOddOrder.Orient.H_pX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pX.H p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.H_pY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pY.H p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.H_reflX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflX.H p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.H_reflY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflY.H p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.H_tr": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.tr.H p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.H_turn": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.turn.H p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.W_pT": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pT.W q p) (o.W p q)",
-      "PolyominoOddOrder.Orient.W_pX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pX.W p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.W_pY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pY.W p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.W_reflX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflX.W p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.W_reflY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflY.W p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.W_tr": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.tr.W p q) (o.H p q)",
-      "PolyominoOddOrder.Orient.W_turn": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.turn.W p q) (o.W p q)",
-      "PolyominoOddOrder.Orient.pT_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.negX o.negY",
-      "PolyominoOddOrder.Orient.pT_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.negY o.negX",
-      "PolyominoOddOrder.Orient.pT_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.swap o.swap.not",
-      "PolyominoOddOrder.Orient.pX_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.negX o.negX.not",
-      "PolyominoOddOrder.Orient.pX_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.negY o.negY",
-      "PolyominoOddOrder.Orient.pX_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.swap o.swap",
-      "PolyominoOddOrder.Orient.pY_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.negX o.negX",
-      "PolyominoOddOrder.Orient.pY_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.negY o.negY.not",
-      "PolyominoOddOrder.Orient.pY_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.swap o.swap",
-      "PolyominoOddOrder.Orient.reflX_reflX": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.reflX o",
-      "PolyominoOddOrder.Orient.reflX_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.swap o.swap",
-      "PolyominoOddOrder.Orient.reflY_reflX": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.reflY o.turn",
-      "PolyominoOddOrder.Orient.reflY_reflY": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflY.reflY o",
-      "PolyominoOddOrder.Orient.reflY_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflY.swap o.swap",
-      "PolyominoOddOrder.Orient.revH_reflX": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflX.revH c.revH.not",
-      "PolyominoOddOrder.Orient.revH_reflY": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflY.revH c.revH",
-      "PolyominoOddOrder.Orient.revH_tr": "∀ (c : PolyominoOddOrder.Orient), Eq c.tr.revH c.revV",
-      "PolyominoOddOrder.Orient.revV_reflX": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflX.revV c.revV",
-      "PolyominoOddOrder.Orient.revV_reflY": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflY.revV c.revV.not",
-      "PolyominoOddOrder.Orient.revV_tr": "∀ (c : PolyominoOddOrder.Orient), Eq c.tr.revV c.revH",
-      "PolyominoOddOrder.Orient.tr_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.negX o.negX",
-      "PolyominoOddOrder.Orient.tr_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.negY o.negY",
-      "PolyominoOddOrder.Orient.tr_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.swap o.swap.not",
-      "PolyominoOddOrder.Orient.tr_tr": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.tr o",
-      "PolyominoOddOrder.Orient.turn_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.negX o.negX.not",
-      "PolyominoOddOrder.Orient.turn_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.negY o.negY.not",
-      "PolyominoOddOrder.Orient.turn_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.swap o.swap",
-      "PolyominoOddOrder.Orient.turn_turn": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.turn o",
-      "PolyominoOddOrder.adj_iff": "∀ {x y x' y' : Int},   Iff (PolyominoOddOrder.Adj { fst := x, snd := y } { fst := x', snd := y' })     (Or (And (Eq x x') (Or (Eq (instHAdd.hAdd y 1) y') (Eq (instHAdd.hAdd y' 1) y)))       (And (Eq y y') (Or (Eq (instHAdd.hAdd x 1) x') (Eq (instHAdd.hAdd x' 1) x))))",
       "PolyominoOddOrder.Adj.ne": "∀ {c d : PolyominoOddOrder.Cell}, PolyominoOddOrder.Adj c d → Ne c d",
       "PolyominoOddOrder.Adj.symm": "∀ {c d : PolyominoOddOrder.Cell}, PolyominoOddOrder.Adj c d → PolyominoOddOrder.Adj d c",
       "PolyominoOddOrder.Adjacent.flipPX": "∀ {P : Finset PolyominoOddOrder.Cell} {p q : Int},   PolyominoOddOrder.Adjacent P p q →     PolyominoOddOrder.Adjacent (Finset.image (PolyominoOddOrder.GridIso.flipX p).apply P) p q",
@@ -10919,8 +10922,22 @@
       "PolyominoOddOrder.Opposite.transposeP": "∀ {P : Finset PolyominoOddOrder.Cell} {p q : Int},   PolyominoOddOrder.Opposite P p q →     PolyominoOddOrder.Opposite (Finset.image PolyominoOddOrder.GridIso.transpose.apply P) q p",
       "PolyominoOddOrder.Opposite.turnP": "∀ {P : Finset PolyominoOddOrder.Cell} {p q : Int},   PolyominoOddOrder.Opposite P p q →     PolyominoOddOrder.Opposite       (Finset.image (PolyominoOddOrder.GridIso.flipY q).apply         (Finset.image (PolyominoOddOrder.GridIso.flipX p).apply P))       p q",
       "PolyominoOddOrder.Opposite.vrun": "∀ {P : Finset PolyominoOddOrder.Cell} {p q a b : Int} {t : Fin 5 → Finset PolyominoOddOrder.Cell}   {o : Fin 5 → PolyominoOddOrder.Orient} {x5 y5 : Int},   PolyominoOddOrder.Opposite P p q →     PolyominoOddOrder.Frame5 P p q a b t o x5 y5 →       ∀ {i : Fin 5},         Ne i 4 →           Eq ((o i).colLine p q P 0)             (ite (Eq (o i).swap Bool.true) (PolyominoOddOrder.oppH P q (o i).negX)               (PolyominoOddOrder.oppV P p (o i).negX))",
+      "PolyominoOddOrder.Orient.H_pT": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pT.H q p) (o.H p q)",
+      "PolyominoOddOrder.Orient.H_pX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pX.H p q) (o.H p q)",
+      "PolyominoOddOrder.Orient.H_pY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pY.H p q) (o.H p q)",
+      "PolyominoOddOrder.Orient.H_reflX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflX.H p q) (o.H p q)",
+      "PolyominoOddOrder.Orient.H_reflY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflY.H p q) (o.H p q)",
+      "PolyominoOddOrder.Orient.H_tr": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.tr.H p q) (o.W p q)",
+      "PolyominoOddOrder.Orient.H_turn": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.turn.H p q) (o.H p q)",
       "PolyominoOddOrder.Orient.W_add_H": "∀ (c : PolyominoOddOrder.Orient) (p q : Int), Eq (instHAdd.hAdd (c.W p q) (c.H p q)) (instHAdd.hAdd p q)",
       "PolyominoOddOrder.Orient.W_eq_iff": "∀ {p q : Int}, Ne q p → ∀ (c d : PolyominoOddOrder.Orient), Iff (Eq (c.W p q) (d.W p q)) (Eq c.swap d.swap)",
+      "PolyominoOddOrder.Orient.W_pT": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pT.W q p) (o.W p q)",
+      "PolyominoOddOrder.Orient.W_pX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pX.W p q) (o.W p q)",
+      "PolyominoOddOrder.Orient.W_pY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.pY.W p q) (o.W p q)",
+      "PolyominoOddOrder.Orient.W_reflX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflX.W p q) (o.W p q)",
+      "PolyominoOddOrder.Orient.W_reflY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.reflY.W p q) (o.W p q)",
+      "PolyominoOddOrder.Orient.W_tr": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.tr.W p q) (o.H p q)",
+      "PolyominoOddOrder.Orient.W_turn": "∀ (o : PolyominoOddOrder.Orient) (p q : Int), Eq (o.turn.W p q) (o.W p q)",
       "PolyominoOddOrder.Orient.back_H": "∀ (o : PolyominoOddOrder.Orient) (p q : Int),   Eq (o.back p q { fst := 0, snd := instHSub.hSub (o.H p q) 1 })     (PolyominoOddOrder.Orient.cornerP p q (ite (Eq o.swap Bool.true) o.negX.not o.negX)       (ite (Eq o.swap Bool.true) o.negY o.negY.not))",
       "PolyominoOddOrder.Orient.back_W": "∀ (o : PolyominoOddOrder.Orient) (p q : Int),   Eq (o.back p q { fst := instHSub.hSub (o.W p q) 1, snd := 0 })     (PolyominoOddOrder.Orient.cornerP p q (ite (Eq o.swap Bool.true) o.negX o.negX.not)       (ite (Eq o.swap Bool.true) o.negY.not o.negY))",
       "PolyominoOddOrder.Orient.back_WH": "∀ (o : PolyominoOddOrder.Orient) (p q : Int),   Eq (o.back p q { fst := instHSub.hSub (o.W p q) 1, snd := instHSub.hSub (o.H p q) 1 })     (PolyominoOddOrder.Orient.cornerP p q o.negX.not o.negY.not)",
@@ -10946,6 +10963,26 @@
       "PolyominoOddOrder.Orient.colLine_zero_of_marks": "∀ {c d : PolyominoOddOrder.Orient},   Eq c.negX d.negX →     Eq c.negY d.negY →       ∀ (p q : Int) (P : Finset PolyominoOddOrder.Cell),         Eq (c.colLine p q P 0) (ite (Eq c.swap d.swap) (d.colLine p q P 0) (d.rowLine p q P 0))",
       "PolyominoOddOrder.Orient.fwd_back": "∀ (o : PolyominoOddOrder.Orient) (p q : Int) (c : PolyominoOddOrder.Cell), Eq (o.fwd p q (o.back p q c)) c",
       "PolyominoOddOrder.Orient.hrun_eq": "∀ (c : PolyominoOddOrder.Orient) (p q : Int) (P : Finset PolyominoOddOrder.Cell),   Eq (c.rowLine p q P 0)     (ite (Eq c.swap Bool.true) (PolyominoOddOrder.colCount P (ite (Eq c.negX Bool.true) (instHSub.hSub p 1) 0))       (PolyominoOddOrder.rowCount P (ite (Eq c.negY Bool.true) (instHSub.hSub q 1) 0)))",
+      "PolyominoOddOrder.Orient.pT_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.negX o.negY",
+      "PolyominoOddOrder.Orient.pT_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.negY o.negX",
+      "PolyominoOddOrder.Orient.pT_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pT.swap o.swap.not",
+      "PolyominoOddOrder.Orient.pX_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.negX o.negX.not",
+      "PolyominoOddOrder.Orient.pX_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.negY o.negY",
+      "PolyominoOddOrder.Orient.pX_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pX.swap o.swap",
+      "PolyominoOddOrder.Orient.pY_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.negX o.negX",
+      "PolyominoOddOrder.Orient.pY_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.negY o.negY.not",
+      "PolyominoOddOrder.Orient.pY_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.pY.swap o.swap",
+      "PolyominoOddOrder.Orient.reflX_reflX": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.reflX o",
+      "PolyominoOddOrder.Orient.reflX_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.swap o.swap",
+      "PolyominoOddOrder.Orient.reflY_reflX": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflX.reflY o.turn",
+      "PolyominoOddOrder.Orient.reflY_reflY": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflY.reflY o",
+      "PolyominoOddOrder.Orient.reflY_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.reflY.swap o.swap",
+      "PolyominoOddOrder.Orient.revH_reflX": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflX.revH c.revH.not",
+      "PolyominoOddOrder.Orient.revH_reflY": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflY.revH c.revH",
+      "PolyominoOddOrder.Orient.revH_tr": "∀ (c : PolyominoOddOrder.Orient), Eq c.tr.revH c.revV",
+      "PolyominoOddOrder.Orient.revV_reflX": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflX.revV c.revV",
+      "PolyominoOddOrder.Orient.revV_reflY": "∀ (c : PolyominoOddOrder.Orient), Eq c.reflY.revV c.revV.not",
+      "PolyominoOddOrder.Orient.revV_tr": "∀ (c : PolyominoOddOrder.Orient), Eq c.tr.revV c.revH",
       "PolyominoOddOrder.Orient.rowLine_reflX": "∀ (o : PolyominoOddOrder.Orient) (p q : Int) (P : Finset PolyominoOddOrder.Cell) (y : Int),   Eq (o.reflX.rowLine p q P y) (o.rowLine p q P y)",
       "PolyominoOddOrder.Orient.rowLine_reflY": "∀ (o : PolyominoOddOrder.Orient) (p q : Int) (P : Finset PolyominoOddOrder.Cell) (y : Int),   Eq (o.reflY.rowLine p q P y) (o.rowLine p q P (instHSub.hSub (instHSub.hSub (o.H p q) 1) y))",
       "PolyominoOddOrder.Orient.rowLine_tall": "∀ (ny : Bool) (p q : Int) (P : Finset PolyominoOddOrder.Cell) (y : Int),   Eq ({ swap := Bool.true, negX := Bool.false, negY := ny }.rowLine p q P y) (PolyominoOddOrder.colCount P y)",
@@ -10955,6 +10992,14 @@
       "PolyominoOddOrder.Orient.rowLine_wide": "∀ (nx : Bool) (p q : Int) (P : Finset PolyominoOddOrder.Cell) (y : Int),   Eq ({ swap := Bool.false, negX := nx, negY := Bool.false }.rowLine p q P y) (PolyominoOddOrder.rowCount P y)",
       "PolyominoOddOrder.Orient.rowLine_wide_neg": "∀ (nx : Bool) (p q : Int) (P : Finset PolyominoOddOrder.Cell) (y : Int),   Eq ({ swap := Bool.false, negX := nx, negY := Bool.true }.rowLine p q P y)     (PolyominoOddOrder.rowCount P (instHSub.hSub (instHSub.hSub q 1) y))",
       "PolyominoOddOrder.Orient.rowLine_zero_of_marks": "∀ {c d : PolyominoOddOrder.Orient},   Eq c.negX d.negX →     Eq c.negY d.negY →       ∀ (p q : Int) (P : Finset PolyominoOddOrder.Cell),         Eq (c.rowLine p q P 0) (ite (Eq c.swap d.swap) (d.rowLine p q P 0) (d.colLine p q P 0))",
+      "PolyominoOddOrder.Orient.tr_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.negX o.negX",
+      "PolyominoOddOrder.Orient.tr_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.negY o.negY",
+      "PolyominoOddOrder.Orient.tr_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.swap o.swap.not",
+      "PolyominoOddOrder.Orient.tr_tr": "∀ (o : PolyominoOddOrder.Orient), Eq o.tr.tr o",
+      "PolyominoOddOrder.Orient.turn_negX": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.negX o.negX.not",
+      "PolyominoOddOrder.Orient.turn_negY": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.negY o.negY.not",
+      "PolyominoOddOrder.Orient.turn_swap": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.swap o.swap",
+      "PolyominoOddOrder.Orient.turn_turn": "∀ (o : PolyominoOddOrder.Orient), Eq o.turn.turn o",
       "PolyominoOddOrder.Orient.vrun_eq": "∀ (c : PolyominoOddOrder.Orient) (p q : Int) (P : Finset PolyominoOddOrder.Cell),   Eq (c.colLine p q P 0)     (ite (Eq c.swap Bool.true) (PolyominoOddOrder.rowCount P (ite (Eq c.negY Bool.true) (instHSub.hSub q 1) 0))       (PolyominoOddOrder.colCount P (ite (Eq c.negX Bool.true) (instHSub.hSub p 1) 0)))",
       "PolyominoOddOrder.PatternD.above": "∀ {P : Finset PolyominoOddOrder.Cell} {a b : Int} {t : Fin 5 → Finset PolyominoOddOrder.Cell} {i₅ : Fin 5},   PolyominoOddOrder.PatternD P a b t i₅ →     ∀ {y₅ : Int},       Eq (PolyominoOddOrder.ySpan (t i₅)) (Finset.Ico y₅ (instHAdd.hAdd y₅ (PolyominoOddOrder.height (t i₅)))) →         ∀ {i : Fin 5} {c : PolyominoOddOrder.Cell},           SetLike.instMembership.mem (t i) c →             Int.instLEInt.le (instHAdd.hAdd y₅ (PolyominoOddOrder.height (t i₅))) c.snd →               Or (SetLike.instMembership.mem (t i) { fst := instHSub.hSub a 1, snd := instHSub.hSub b 1 })                 (SetLike.instMembership.mem (t i) { fst := 0, snd := instHSub.hSub b 1 })",
       "PolyominoOddOrder.PatternD.absurd": "∀ {P : Finset PolyominoOddOrder.Cell} {a b : Int} {t : Fin 5 → Finset PolyominoOddOrder.Cell} {i₅ : Fin 5},   PolyominoOddOrder.PatternD P a b t i₅ → False",
@@ -11060,6 +11105,7 @@
       "PolyominoOddOrder.Witness.corner_sample": "Eq (PolyominoOddOrder.corner 2 6 2) { fst := 1, snd := 5 }",
       "PolyominoOddOrder.adj_N": "∀ {P : Finset PolyominoOddOrder.Cell} {p q a b : Int} {t : Fin 5 → Finset PolyominoOddOrder.Cell}   {o : Fin 5 → PolyominoOddOrder.Orient} {x5 y5 : Int},   PolyominoOddOrder.FrameN P p q a b t o x5 y5 → PolyominoOddOrder.Adjacent P p q → False",
       "PolyominoOddOrder.adj_O": "∀ {P : Finset PolyominoOddOrder.Cell} {p q a b : Int} {t : Fin 5 → Finset PolyominoOddOrder.Cell}   {o : Fin 5 → PolyominoOddOrder.Orient} {x5 y5 : Int},   PolyominoOddOrder.FrameO P p q a b t o x5 y5 → PolyominoOddOrder.Adjacent P p q → False",
+      "PolyominoOddOrder.adj_iff": "∀ {x y x' y' : Int},   Iff (PolyominoOddOrder.Adj { fst := x, snd := y } { fst := x', snd := y' })     (Or (And (Eq x x') (Or (Eq (instHAdd.hAdd y 1) y') (Eq (instHAdd.hAdd y' 1) y)))       (And (Eq y y') (Or (Eq (instHAdd.hAdd x 1) x') (Eq (instHAdd.hAdd x' 1) x))))",
       "PolyominoOddOrder.adjacent_corners_full_left": "∀ (P : Finset PolyominoOddOrder.Cell),   PolyominoOddOrder.IsPolyomino P →     ∀ (k : Nat),       instLENat.le 2 k →         ∀ (a b : Int) (t : Fin k → Finset PolyominoOddOrder.Cell),           PolyominoOddOrder.IsTiling P a b t →             ∀ (i : Fin k),               SetLike.instMembership.mem (t i) { fst := 0, snd := 0 } →                 SetLike.instMembership.mem (t i) { fst := 0, snd := instHSub.hSub b 1 } →                   ∀ (y : Int),                     Int.instLEInt.le 0 y →                       Int.instLTInt.lt y b → SetLike.instMembership.mem (t i) { fst := 0, snd := y }",
       "PolyominoOddOrder.adjacent_corners_full_right": "∀ (P : Finset PolyominoOddOrder.Cell),   PolyominoOddOrder.IsPolyomino P →     ∀ (k : Nat),       instLENat.le 2 k →         ∀ (a b : Int) (t : Fin k → Finset PolyominoOddOrder.Cell),           PolyominoOddOrder.IsTiling P a b t →             ∀ (i : Fin k),               SetLike.instMembership.mem (t i) { fst := instHSub.hSub a 1, snd := 0 } →                 SetLike.instMembership.mem (t i) { fst := instHSub.hSub a 1, snd := instHSub.hSub b 1 } →                   ∀ (y : Int),                     Int.instLEInt.le 0 y →                       Int.instLTInt.lt y b → SetLike.instMembership.mem (t i) { fst := instHSub.hSub a 1, snd := y }",
       "PolyominoOddOrder.adjacent_corners_full_row": "∀ (P : Finset PolyominoOddOrder.Cell),   PolyominoOddOrder.IsPolyomino P →     ∀ (k : Nat),       instLENat.le 2 k →         ∀ (a b : Int) (t : Fin k → Finset PolyominoOddOrder.Cell),           PolyominoOddOrder.IsTiling P a b t →             ∀ (i : Fin k),               SetLike.instMembership.mem (t i) { fst := 0, snd := 0 } →                 SetLike.instMembership.mem (t i) { fst := instHSub.hSub a 1, snd := 0 } →                   ∀ (x : Int),                     Int.instLEInt.le 0 x →                       Int.instLTInt.lt x a → SetLike.instMembership.mem (t i) { fst := x, snd := 0 }",
@@ -11505,7 +11551,6 @@
       "PolyominoOddOrder.ySpan_mono": "∀ {S T : Finset PolyominoOddOrder.Cell},   Finset.instPartialOrder.le S T → Finset.instPartialOrder.le (PolyominoOddOrder.ySpan S) (PolyominoOddOrder.ySpan T)",
       "PolyominoOddOrder.ySpan_subset_of_subset_R": "∀ {S : Finset PolyominoOddOrder.Cell} {a b : Int},   Finset.instPartialOrder.le S (PolyominoOddOrder.R a b) →     Finset.instPartialOrder.le (PolyominoOddOrder.ySpan S) (Finset.Ico 0 b)"
     },
-    "verify_axiom_queries_count": 1072,
     "trusted_definition_surface": [
       "PolyominoOddOrder.Adj (PolyominoOddOrder.Defs)",
       "PolyominoOddOrder.AdjFull (PolyominoOddOrder.AdjacentN)",
@@ -11689,240 +11734,197 @@
       "PolyominoOddOrder.xStar (PolyominoOddOrder.ThreeOTall)",
       "PolyominoOddOrder.ySpan (PolyominoOddOrder.Defs)"
     ],
-    "custom_definition_count": 181,
-    "spec_comparator_checked": 75,
-    "spec_comparator_theorems_checked": 20,
-    "spec_comparator_definitions_checked": 55,
-    "spec_mismatches": []
+    "verify_axiom_queries_count": 1072
   },
   "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "PolyominoOddOrder.corollary1a_crossing": "∀ (a b : ℤ), 2 ≤ a → 2 ≤ b → ∀ (S S' : Finset PolyominoOddOrder.Cell), S ⊆ PolyominoOddOrder.R a b → PolyominoOddOrder.EdgeConnected S → PolyominoOddOrder.Meets S (PolyominoOddOrder.leftCol a b) → PolyominoOddOrder.Meets S (PolyominoOddOrder.rightCol a b) → S' ⊆ PolyominoOddOrder.R a b → PolyominoOddOrder.EdgeConnected S' → PolyominoOddOrder.Meets S' (PolyominoOddOrder.bottomRow a b) → PolyominoOddOrder.Meets S' (PolyominoOddOrder.topRow a b) → PolyominoOddOrder.Meets S S'",
-      "PolyominoOddOrder.lemma2_no_opposite_corners": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ), 2 ≤ k → ∀ (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), ¬((0, 0) ∈ t i ∧ (a - 1, b - 1) ∈ t i) ∧ ¬((a - 1, 0) ∈ t i ∧ (0, b - 1) ∈ t i)",
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ), 2 ≤ k → ∀ (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), (0, 0) ∈ t i → (a - 1, 0) ∈ t i → ∀ (x : ℤ), 0 ≤ x → x < a → (x, 0) ∈ t i",
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
-      "PolyominoOddOrder.theorem21_search_bridge": "∀ (num : PolyominoOddOrder.Placement → ℕ), Function.Injective num → ∀ (n : ℕ), (¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X) → ∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → P.card = n → (∀ (a b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t) ∧ ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬(PolyominoOddOrder.IsTiling P a b t ∧ PolyominoOddOrder.CornersInDistinctTiles a b t)",
-      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "∀ (P : Finset PolyominoOddOrder.Cell) {k : ℕ} (x₀ y₀ a b : ℤ), (∃ (t : Fin k → Finset PolyominoOddOrder.Cell), (∀ (i : Fin k), PolyominoOddOrder.Congruent P (t i)) ∧ (∀ (i j : Fin k), i ≠ j → Disjoint (t i) (t j)) ∧ Finset.univ.biUnion t = Finset.Ico x₀ (x₀ + a) ×ˢ Finset.Ico y₀ (y₀ + b)) ↔ ∃ (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t",
-      "PolyominoOddOrder.isRectangular_hasOrder_one": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → PolyominoOddOrder.IsRectangular P → PolyominoOddOrder.HasOrder P 1",
-      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "∀ {P : Finset PolyominoOddOrder.Cell}, PolyominoOddOrder.HasOrder P 1 → PolyominoOddOrder.IsRectangular P",
-      "PolyominoOddOrder.hasOrder_ne_three": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.HasOrder P 3",
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.HasOrder P 5",
-      "PolyominoOddOrder.monomino_hasOrder_one": "PolyominoOddOrder.HasOrder PolyominoOddOrder.monomino 1",
-      "PolyominoOddOrder.lTromino_hasOrder_two": "PolyominoOddOrder.HasOrder PolyominoOddOrder.lTromino 2",
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "∀ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X",
-      "PolyominoOddOrder.theorem8_c5t_le_460": "∀ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), 1 ≤ n → n ≤ 460 → ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X",
-      "PolyominoOddOrder.search_families_empty_small": "∀ (num : PolyominoOddOrder.Placement → ℕ), ∀ n ≤ 2, ∀ (a b w h : ℤ), (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyI 5 num n a b w h g) ∧ (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH1 5 num n a b w h g) ∧ (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH2 5 num n a b w h g) ∧ (∀ (g : Fin 3 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH1 3 num n a b w h g) ∧ ∀ (g : Fin 3 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH2 3 num n a b w h g",
-      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬(PolyominoOddOrder.IsTiling P a b t ∧ ¬PolyominoOddOrder.CornersInDistinctTiles a b t)",
-      "PolyominoOddOrder.disconnected_five_copy_witness": "¬PolyominoOddOrder.EdgeConnected PolyominoOddOrder.discProto ∧ ¬PolyominoOddOrder.IsRectangular PolyominoOddOrder.discProto ∧ PolyominoOddOrder.IsTiling PolyominoOddOrder.discProto 5 6 PolyominoOddOrder.discTiles ∧ PolyominoOddOrder.CornersInDistinctTiles 5 6 PolyominoOddOrder.discTiles",
-      "PolyominoOddOrder.sides_are_intervals": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ) (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), PolyominoOddOrder.RowInterval (t i) 0 ∧ PolyominoOddOrder.RowInterval (t i) (b - 1) ∧ PolyominoOddOrder.ColInterval (t i) 0 ∧ PolyominoOddOrder.ColInterval (t i) (a - 1)"
-    },
-    "statement_sha256": {
-      "PolyominoOddOrder.corollary1a_crossing": "717a1134391e97fbefc18a7588a96e58ba723f5c841033fe62128ccd7b78ca03",
-      "PolyominoOddOrder.lemma2_no_opposite_corners": "083039e43e13b8ae099f2d7e3a3429ab36f770bbb020c47f90453cf688b1e266",
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "71f7a293bbf1b5529f7fa9879aa7c45bc42562802cc9e3862c66ee6ded0053d0",
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "654b31f700922d3cb6d34f3d6b4e268690711585a0ee68eda960fe988b105f2e",
-      "PolyominoOddOrder.theorem21_search_bridge": "28c94b7e8a10dd45b5ac17e03323e2da645472137b96ff8d23f012769dbbcae2",
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "ed5bcaebab7f17a7cf9f824a4e58f6b31a51cfdb861be6e5e36f0e4ee3d43681",
-      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "8cb89544b1cb957e8d78a0fe94148efdb5cbbbaaf8857dab66982ff02c30dd8b",
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "7beca7ac673d664b962677572310d8f1e5a1179afd641078f06c6f2a59f3a423",
-      "PolyominoOddOrder.isRectangular_hasOrder_one": "d76a92f0cc1a1d9302a7471cf7b5892d6afee927b17053f7ec7ab6c6a1939e42",
-      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "9c9901ff214c20232e8895ee3d0cd6c91d0386787122357550ddadb1951615a7",
-      "PolyominoOddOrder.hasOrder_ne_three": "1c92256815aed9f6bdb5e0c6930970cde244650db5365364a742e84b4c918310",
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "2ebd4b8b41154435d09bbb9107fca0ecb321f43991cebfd19f68309d571684c8",
-      "PolyominoOddOrder.monomino_hasOrder_one": "1aa15060896712f5993ed6e18eea33f38f415d7cf3718230df559d0da045343e",
-      "PolyominoOddOrder.lTromino_hasOrder_two": "8e61c926489f06f51c2a7afe14e481eadfcd74db648b35f3493eafbe119f2f8f",
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "6def413aedbf96a9e6d6deb42629be6ddb69cc71c6edcffcbf45a97fa4fef988",
-      "PolyominoOddOrder.theorem8_c5t_le_460": "fdaddc7f35b68598b7b3dfd4faf3a98647f9287872b555900b688985e0f3b66c",
-      "PolyominoOddOrder.search_families_empty_small": "1e641654e40089691b60588eb3a408fd82e422024be0f2a648e940acf4affdc2",
-      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "97fe0fee65c7fcd1a12587d373cdc91bffade82fb8a864c50587e3d5f024a2f0",
-      "PolyominoOddOrder.disconnected_five_copy_witness": "bd35f47388116513780458b40170bc7a06fa32f4d2e0049d8233a2826ffdf9f2",
-      "PolyominoOddOrder.sides_are_intervals": "ac636776aaa44d568b8489a86aa2da5f8983e9cc9ab65de1822d744d5897ddd5"
-    },
     "binders": {
       "PolyominoOddOrder.corollary1a_crossing": 14,
-      "PolyominoOddOrder.lemma2_no_opposite_corners": 9,
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": 14,
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": 6,
-      "PolyominoOddOrder.theorem21_search_bridge": 8,
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": 6,
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": 2,
       "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": 6,
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": 6,
+      "PolyominoOddOrder.disconnected_five_copy_witness": 0,
+      "PolyominoOddOrder.hasOrder_ne_three": 2,
       "PolyominoOddOrder.isRectangular_hasOrder_one": 3,
       "PolyominoOddOrder.isRectangular_of_hasOrder_one": 2,
-      "PolyominoOddOrder.hasOrder_ne_three": 2,
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": 2,
-      "PolyominoOddOrder.monomino_hasOrder_one": 0,
       "PolyominoOddOrder.lTromino_hasOrder_two": 0,
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": 2,
-      "PolyominoOddOrder.theorem8_c5t_le_460": 4,
-      "PolyominoOddOrder.search_families_empty_small": 7,
+      "PolyominoOddOrder.lemma2_no_opposite_corners": 9,
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": 14,
+      "PolyominoOddOrder.monomino_hasOrder_one": 0,
       "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": 6,
-      "PolyominoOddOrder.disconnected_five_copy_witness": 0,
-      "PolyominoOddOrder.sides_are_intervals": 8
+      "PolyominoOddOrder.search_families_empty_small": 7,
+      "PolyominoOddOrder.sides_are_intervals": 8,
+      "PolyominoOddOrder.theorem21_search_bridge": 8,
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": 6,
+      "PolyominoOddOrder.theorem8_c5t_le_460": 4,
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": 2,
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": 6,
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": 6
     },
-    "witness_coverage": {
-      "PolyominoOddOrder.corollary1a_crossing": "required",
-      "PolyominoOddOrder.lemma2_no_opposite_corners": "required",
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "required",
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "required",
-      "PolyominoOddOrder.theorem21_search_bridge": "required",
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "required",
-      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "required",
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "required",
-      "PolyominoOddOrder.isRectangular_hasOrder_one": "required",
-      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "required",
-      "PolyominoOddOrder.hasOrder_ne_three": "required",
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "required",
-      "PolyominoOddOrder.monomino_hasOrder_one": "inapplicable",
-      "PolyominoOddOrder.lTromino_hasOrder_two": "inapplicable",
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "required",
-      "PolyominoOddOrder.theorem8_c5t_le_460": "required",
-      "PolyominoOddOrder.search_families_empty_small": "required",
-      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "required",
-      "PolyominoOddOrder.disconnected_five_copy_witness": "inapplicable",
-      "PolyominoOddOrder.sides_are_intervals": "required"
-    },
-    "nonvacuity": {
-      "PolyominoOddOrder.corollary1a_crossing": "∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset PolyominoOddOrder.Cell) (S' : Finset PolyominoOddOrder.Cell) (_ : S ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.leftCol a b)) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.rightCol a b)) (_ : S' ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S') (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.bottomRow a b)) (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.topRow a b)), True",
-      "PolyominoOddOrder.lemma2_no_opposite_corners": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (_ : 2 ≤ k) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k), True",
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (_ : 2 ≤ k) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k) (_ : (0, 0) ∈ t i) (_ : (a - 1, 0) ∈ t i) (x : ℤ) (_ : 0 ≤ x) (_ : x < a), True",
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), True",
-      "PolyominoOddOrder.theorem21_search_bridge": "∃ (num : PolyominoOddOrder.Placement → ℕ) (_ : Function.Injective num) (n : ℕ) (_ : ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X) (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (_ : P.card = n), True",
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
-      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "∃ (P : Finset PolyominoOddOrder.Cell) (k : ℕ) (x₀ : ℤ) (y₀ : ℤ) (a : ℤ) (b : ℤ), True",
-      "PolyominoOddOrder.isRectangular_hasOrder_one": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : PolyominoOddOrder.IsRectangular P), True",
-      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.HasOrder P 1), True",
-      "PolyominoOddOrder.hasOrder_ne_three": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P), True",
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P), True",
-      "PolyominoOddOrder.monomino_hasOrder_one": "True",
-      "PolyominoOddOrder.lTromino_hasOrder_two": "True",
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), True",
-      "PolyominoOddOrder.theorem8_c5t_le_460": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 460), True",
-      "PolyominoOddOrder.search_families_empty_small": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ) (_ : n ≤ 2) (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ), True",
-      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
-      "PolyominoOddOrder.disconnected_five_copy_witness": "True",
-      "PolyominoOddOrder.sides_are_intervals": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k), True"
-    },
-    "witnesses": {
-      "PolyominoOddOrder.corollary1a_crossing": [
-        "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous"
+    "definition_tests": {
+      "affirmative": [
+        "PolyominoOddOrder.Sanity.R_card",
+        "PolyominoOddOrder.Sanity.R_edgeConnected",
+        "PolyominoOddOrder.Sanity.R_isRectangular",
+        "PolyominoOddOrder.Sanity.adj_right",
+        "PolyominoOddOrder.Sanity.adj_symm",
+        "PolyominoOddOrder.Sanity.apply22_bounds",
+        "PolyominoOddOrder.Sanity.bottomRow_sample",
+        "PolyominoOddOrder.Sanity.boundingBox_ltromino",
+        "PolyominoOddOrder.Sanity.boxSymm_R22",
+        "PolyominoOddOrder.Sanity.boxSymm_image_box",
+        "PolyominoOddOrder.Sanity.boxSymm_isGridIso",
+        "PolyominoOddOrder.Sanity.boxSymm_origin_images",
+        "PolyominoOddOrder.Sanity.colInterval_of_image",
+        "PolyominoOddOrder.Sanity.congruent_ltromino_tileB",
+        "PolyominoOddOrder.Sanity.congruent_mirror",
+        "PolyominoOddOrder.Sanity.corner_sample",
+        "PolyominoOddOrder.Sanity.corner_thin",
+        "PolyominoOddOrder.Sanity.cover_cell",
+        "PolyominoOddOrder.Sanity.discProto_card_six",
+        "PolyominoOddOrder.Sanity.discTiles_zero_eq",
+        "PolyominoOddOrder.Sanity.dom5_cornersInDistinctTiles",
+        "PolyominoOddOrder.Sanity.dom5_isTiling",
+        "PolyominoOddOrder.Sanity.domino_isPolyomino",
+        "PolyominoOddOrder.Sanity.domino_isRectangular",
+        "PolyominoOddOrder.Sanity.edgeConnected_of_hub",
+        "PolyominoOddOrder.Sanity.edge_step",
+        "PolyominoOddOrder.Sanity.familyH1_g26",
+        "PolyominoOddOrder.Sanity.familyH1_gH13",
+        "PolyominoOddOrder.Sanity.familyH2_gH23",
+        "PolyominoOddOrder.Sanity.familyI_gI5",
+        "PolyominoOddOrder.Sanity.familyI_t34",
+        "PolyominoOddOrder.Sanity.gridIso_apply_sample",
+        "PolyominoOddOrder.Sanity.gridIso_eight_distinct",
+        "PolyominoOddOrder.Sanity.gridIso_eight_symmetries",
+        "PolyominoOddOrder.Sanity.isPlacement_sample",
+        "PolyominoOddOrder.Sanity.isPlacement_vertical_sample",
+        "PolyominoOddOrder.Sanity.isVertical_sample",
+        "PolyominoOddOrder.Sanity.knownH1_g26",
+        "PolyominoOddOrder.Sanity.knownH2_sample",
+        "PolyominoOddOrder.Sanity.knownI_t34",
+        "PolyominoOddOrder.Sanity.lTromino_mem_origin",
+        "PolyominoOddOrder.Sanity.leftCol_sample",
+        "PolyominoOddOrder.Sanity.lemma10_interlacing_nonvacuous",
+        "PolyominoOddOrder.Sanity.lemma14_spines_nonvacuous",
+        "PolyominoOddOrder.Sanity.lemma48_enclosure_nonvacuous",
+        "PolyominoOddOrder.Sanity.lemma52_roworder_nonvacuous",
+        "PolyominoOddOrder.Sanity.ltromino_colInterval",
+        "PolyominoOddOrder.Sanity.ltromino_edgeConnected",
+        "PolyominoOddOrder.Sanity.ltromino_isPolyomino",
+        "PolyominoOddOrder.Sanity.ltromino_rowInterval",
+        "PolyominoOddOrder.Sanity.meets_bottom",
+        "PolyominoOddOrder.Sanity.meets_iff",
+        "PolyominoOddOrder.Sanity.mem_R_sample",
+        "PolyominoOddOrder.Sanity.mixed5_isPolyomino",
+        "PolyominoOddOrder.Sanity.monomino_hasOrder_one_sanity",
+        "PolyominoOddOrder.Sanity.monomino_tilesRectangle_one",
+        "PolyominoOddOrder.Sanity.p7_isPolyomino",
+        "PolyominoOddOrder.Sanity.placement_apply_sample",
+        "PolyominoOddOrder.Sanity.preimageAt_t34",
+        "PolyominoOddOrder.Sanity.preimage_sample",
+        "PolyominoOddOrder.Sanity.properH1_g26",
+        "PolyominoOddOrder.Sanity.properI_t34",
+        "PolyominoOddOrder.Sanity.proposition3_form_iff",
+        "PolyominoOddOrder.Sanity.reach_col_R",
+        "PolyominoOddOrder.Sanity.reach_row_R",
+        "PolyominoOddOrder.Sanity.reach_symm",
+        "PolyominoOddOrder.Sanity.remark11a_t34",
+        "PolyominoOddOrder.Sanity.rightCol_sample",
+        "PolyominoOddOrder.Sanity.rowInterval_of_image",
+        "PolyominoOddOrder.Sanity.scat5_cornersInDistinctTiles",
+        "PolyominoOddOrder.Sanity.scat5_isTiling",
+        "PolyominoOddOrder.Sanity.searchSolution_H1_3",
+        "PolyominoOddOrder.Sanity.searchSolution_H1_5",
+        "PolyominoOddOrder.Sanity.searchSolution_H2_5",
+        "PolyominoOddOrder.Sanity.searchSolution_I5",
+        "PolyominoOddOrder.Sanity.t34_cornersInDistinctTiles",
+        "PolyominoOddOrder.Sanity.t34_isTiling",
+        "PolyominoOddOrder.Sanity.t36_cornersInDistinctTiles",
+        "PolyominoOddOrder.Sanity.t36_isTiling",
+        "PolyominoOddOrder.Sanity.theoremA18_form_iff",
+        "PolyominoOddOrder.Sanity.tile34_edgeConnected",
+        "PolyominoOddOrder.Sanity.tiling23_isTiling",
+        "PolyominoOddOrder.Sanity.tiling26_isTiling",
+        "PolyominoOddOrder.Sanity.tiling26_typeH1",
+        "PolyominoOddOrder.Sanity.topRow_sample",
+        "PolyominoOddOrder.Sanity.xSpan_ltromino",
+        "PolyominoOddOrder.Sanity.ySpan_ltromino"
       ],
-      "PolyominoOddOrder.corollary67_no_polyomino_order_five": [
-        "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
-        "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous"
-      ],
-      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": [
-        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
-        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
-        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
-      ],
-      "PolyominoOddOrder.disconnected_five_copy_witness": [],
-      "PolyominoOddOrder.hasOrder_ne_three": [
-        "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
-        "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous"
-      ],
-      "PolyominoOddOrder.isRectangular_hasOrder_one": [
-        "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous"
-      ],
-      "PolyominoOddOrder.isRectangular_of_hasOrder_one": [
-        "PolyominoOddOrder.Sanity.isRectangular_of_hasOrder_one_nonvacuous"
-      ],
-      "PolyominoOddOrder.lTromino_hasOrder_two": [],
-      "PolyominoOddOrder.lemma2_no_opposite_corners": [
-        "PolyominoOddOrder.Sanity.lemma2_no_opposite_corners_nonvacuous"
-      ],
-      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": [
-        "PolyominoOddOrder.Sanity.lemma3_adjacent_corners_full_row_nonvacuous"
-      ],
-      "PolyominoOddOrder.monomino_hasOrder_one": [],
-      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": [
-        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
-        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
-        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
-      ],
-      "PolyominoOddOrder.search_families_empty_small": [
-        "PolyominoOddOrder.Sanity.search_families_empty_small_nonvacuous"
-      ],
-      "PolyominoOddOrder.sides_are_intervals": [
-        "PolyominoOddOrder.Sanity.sides_are_intervals_nonvacuous"
-      ],
-      "PolyominoOddOrder.theorem21_search_bridge": [
-        "PolyominoOddOrder.Sanity.theorem21_search_bridge_nonvacuous"
-      ],
-      "PolyominoOddOrder.theorem62_no_three_copy_tiling": [
-        "PolyominoOddOrder.Sanity.theorem62_no_three_copy_tiling_nonvacuous"
-      ],
-      "PolyominoOddOrder.theorem8_c5t_le_460": [
-        "PolyominoOddOrder.Sanity.theorem8_c5t_le_460_nonvacuous"
-      ],
-      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": [
-        "PolyominoOddOrder.Sanity.theorem8_no_nonrectangular_search_solution_nonvacuous"
-      ],
-      "PolyominoOddOrder.theoremA18_no_case_one_tiling": [
-        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
-        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
-        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
-      ],
-      "PolyominoOddOrder.tilesTranslatedRectangle_iff": [
-        "PolyominoOddOrder.Sanity.tilesTranslatedRectangle_iff_nonvacuous"
+      "negative": [
+        "PolyominoOddOrder.Sanity.boundingBox_ltromino_ne",
+        "PolyominoOddOrder.Sanity.boxSymm_five_ne_six",
+        "PolyominoOddOrder.Sanity.boxSymm_one_ne_id",
+        "PolyominoOddOrder.Sanity.corner_ne",
+        "PolyominoOddOrder.Sanity.discProto_not_mem_gap",
+        "PolyominoOddOrder.Sanity.discTiles_zero_ne_one",
+        "PolyominoOddOrder.Sanity.empty_not_isPolyomino",
+        "PolyominoOddOrder.Sanity.gapCol_not_colInterval",
+        "PolyominoOddOrder.Sanity.gapRow_not_edgeConnected",
+        "PolyominoOddOrder.Sanity.gapRow_not_isPolyomino",
+        "PolyominoOddOrder.Sanity.gapRow_not_rowInterval",
+        "PolyominoOddOrder.Sanity.gridIso_identity_not_swap",
+        "PolyominoOddOrder.Sanity.lTromino_not_mem_diag",
+        "PolyominoOddOrder.Sanity.ltromino_not_isRectangular",
+        "PolyominoOddOrder.Sanity.monomino_not_hasOrder_two",
+        "PolyominoOddOrder.Sanity.monomino_not_tilesRectangle_zero",
+        "PolyominoOddOrder.Sanity.mutantA18_four_copies",
+        "PolyominoOddOrder.Sanity.mutantA18_not_congruent",
+        "PolyominoOddOrder.Sanity.mutantA18_not_connected",
+        "PolyominoOddOrder.Sanity.mutantA18_overlap_allowed",
+        "PolyominoOddOrder.Sanity.mutantA18_packing",
+        "PolyominoOddOrder.Sanity.mutantA18_rectangular_allowed",
+        "PolyominoOddOrder.Sanity.mutantA18_six_copies",
+        "PolyominoOddOrder.Sanity.mutantA19_four_copies",
+        "PolyominoOddOrder.Sanity.mutantA19_not_congruent",
+        "PolyominoOddOrder.Sanity.mutantA19_not_connected",
+        "PolyominoOddOrder.Sanity.mutantA19_rectangular_allowed",
+        "PolyominoOddOrder.Sanity.mutantA19_six_copies",
+        "PolyominoOddOrder.Sanity.mutantA19_two_copies",
+        "PolyominoOddOrder.Sanity.mutantProp3_rectangular_allowed",
+        "PolyominoOddOrder.Sanity.mutant_sides_are_intervals_not_connected",
+        "PolyominoOddOrder.Sanity.no_solution_I5_R35",
+        "PolyominoOddOrder.Sanity.not_adj_diagonal",
+        "PolyominoOddOrder.Sanity.not_adj_self",
+        "PolyominoOddOrder.Sanity.not_congruent_monomino_domino",
+        "PolyominoOddOrder.Sanity.not_familyH1_g2",
+        "PolyominoOddOrder.Sanity.not_familyH1_g3",
+        "PolyominoOddOrder.Sanity.not_familyH1_order",
+        "PolyominoOddOrder.Sanity.not_familyH1_vertical",
+        "PolyominoOddOrder.Sanity.not_familyH2_t",
+        "PolyominoOddOrder.Sanity.not_familyH2_y",
+        "PolyominoOddOrder.Sanity.not_familyI_box",
+        "PolyominoOddOrder.Sanity.not_familyI_corner",
+        "PolyominoOddOrder.Sanity.not_familyI_g1",
+        "PolyominoOddOrder.Sanity.not_familyI_outside",
+        "PolyominoOddOrder.Sanity.not_familyI_three",
+        "PolyominoOddOrder.Sanity.not_familyI_transposed",
+        "PolyominoOddOrder.Sanity.not_isPlacement_right",
+        "PolyominoOddOrder.Sanity.not_isPlacement_vertical",
+        "PolyominoOddOrder.Sanity.not_isSolution_shifted",
+        "PolyominoOddOrder.Sanity.not_isVertical_three",
+        "PolyominoOddOrder.Sanity.not_meets_top",
+        "PolyominoOddOrder.Sanity.not_mem_R_sample",
+        "PolyominoOddOrder.Sanity.not_mem_bottomRow",
+        "PolyominoOddOrder.Sanity.not_mem_knownH1_g26",
+        "PolyominoOddOrder.Sanity.not_mem_knownH2",
+        "PolyominoOddOrder.Sanity.not_mem_knownI_t34",
+        "PolyominoOddOrder.Sanity.not_mem_leftCol",
+        "PolyominoOddOrder.Sanity.not_mem_preimage",
+        "PolyominoOddOrder.Sanity.not_mem_preimageAt_t34",
+        "PolyominoOddOrder.Sanity.not_mem_rightCol",
+        "PolyominoOddOrder.Sanity.not_mem_topRow",
+        "PolyominoOddOrder.Sanity.not_mem_xSpan",
+        "PolyominoOddOrder.Sanity.not_mem_ySpan",
+        "PolyominoOddOrder.Sanity.not_properI_missing_known",
+        "PolyominoOddOrder.Sanity.overlap_not_isTiling",
+        "PolyominoOddOrder.Sanity.p7_not_isRectangular",
+        "PolyominoOddOrder.Sanity.placement_apply_ne",
+        "PolyominoOddOrder.Sanity.rows5_not_cornersInDistinctTiles",
+        "PolyominoOddOrder.Sanity.scattered_not_isRectangular",
+        "PolyominoOddOrder.Sanity.search_hypothesis_three",
+        "PolyominoOddOrder.Sanity.short_cover_not_isTiling",
+        "PolyominoOddOrder.Sanity.tiling26_not_cornersInDistinctTiles"
       ]
     },
-    "surface": [
-      "PolyominoOddOrder.topRow",
-      "PolyominoOddOrder.R",
-      "PolyominoOddOrder.Cell",
-      "PolyominoOddOrder.bottomRow",
-      "PolyominoOddOrder.rightCol",
-      "PolyominoOddOrder.leftCol",
-      "PolyominoOddOrder.Meets",
-      "PolyominoOddOrder.EdgeConnected",
-      "PolyominoOddOrder.Adj",
-      "PolyominoOddOrder.IsTiling",
-      "PolyominoOddOrder.IsTiling.mk",
-      "PolyominoOddOrder.Congruent",
-      "PolyominoOddOrder.GridIso.apply",
-      "PolyominoOddOrder.GridIso",
-      "PolyominoOddOrder.GridIso.mk",
-      "PolyominoOddOrder.IsPolyomino",
-      "PolyominoOddOrder.IsRectangular",
-      "PolyominoOddOrder.boundingBox",
-      "PolyominoOddOrder.ySpan",
-      "PolyominoOddOrder.xSpan",
-      "PolyominoOddOrder.IsSearchSolution",
-      "PolyominoOddOrder.knownH2",
-      "PolyominoOddOrder.FamilyH2",
-      "PolyominoOddOrder.Placement.IsVertical",
-      "PolyominoOddOrder.Placement",
-      "PolyominoOddOrder.Placement.mk",
-      "PolyominoOddOrder.IsPlacement",
-      "PolyominoOddOrder.Placement.apply",
-      "PolyominoOddOrder.boxSymm",
-      "PolyominoOddOrder.knownH1",
-      "PolyominoOddOrder.corner",
-      "PolyominoOddOrder.preimageAt",
-      "PolyominoOddOrder.Placement.preimage",
-      "PolyominoOddOrder.FamilyH1",
-      "PolyominoOddOrder.knownI",
-      "PolyominoOddOrder.IsProperSolution",
-      "PolyominoOddOrder.IsSolution",
-      "PolyominoOddOrder.IsSolution.mk",
-      "PolyominoOddOrder.FamilyI",
-      "PolyominoOddOrder.CornersInDistinctTiles",
-      "PolyominoOddOrder.HasOrder",
-      "PolyominoOddOrder.TilesRectangle",
-      "PolyominoOddOrder.monomino",
-      "PolyominoOddOrder.lTromino",
-      "PolyominoOddOrder.discTiles",
-      "PolyominoOddOrder.discProto",
-      "PolyominoOddOrder.ColInterval",
-      "PolyominoOddOrder.RowInterval"
-    ],
     "domain_model_surface": [
       "PolyominoOddOrder.topRow",
       "PolyominoOddOrder.R",
@@ -11969,7 +11971,31 @@
       "PolyominoOddOrder.ColInterval",
       "PolyominoOddOrder.RowInterval"
     ],
+    "errors": [],
     "footguns": [],
+    "nonvacuity": {
+      "PolyominoOddOrder.corollary1a_crossing": "∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset PolyominoOddOrder.Cell) (S' : Finset PolyominoOddOrder.Cell) (_ : S ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.leftCol a b)) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.rightCol a b)) (_ : S' ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S') (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.bottomRow a b)) (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.topRow a b)), True",
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P), True",
+      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
+      "PolyominoOddOrder.disconnected_five_copy_witness": "True",
+      "PolyominoOddOrder.hasOrder_ne_three": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P), True",
+      "PolyominoOddOrder.isRectangular_hasOrder_one": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : PolyominoOddOrder.IsRectangular P), True",
+      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.HasOrder P 1), True",
+      "PolyominoOddOrder.lTromino_hasOrder_two": "True",
+      "PolyominoOddOrder.lemma2_no_opposite_corners": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (_ : 2 ≤ k) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k), True",
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (_ : 2 ≤ k) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k) (_ : (0, 0) ∈ t i) (_ : (a - 1, 0) ∈ t i) (x : ℤ) (_ : 0 ≤ x) (_ : x < a), True",
+      "PolyominoOddOrder.monomino_hasOrder_one": "True",
+      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
+      "PolyominoOddOrder.search_families_empty_small": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ) (_ : n ≤ 2) (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ), True",
+      "PolyominoOddOrder.sides_are_intervals": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (k : ℕ) (a : ℤ) (b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsTiling P a b t) (i : Fin k), True",
+      "PolyominoOddOrder.theorem21_search_bridge": "∃ (num : PolyominoOddOrder.Placement → ℕ) (_ : Function.Injective num) (n : ℕ) (_ : ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X) (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (_ : P.card = n), True",
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), True",
+      "PolyominoOddOrder.theorem8_c5t_le_460": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ) (_ : 1 ≤ n) (_ : n ≤ 460), True",
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "∃ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), True",
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), True",
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "∃ (P : Finset PolyominoOddOrder.Cell) (k : ℕ) (x₀ : ℤ) (y₀ : ℤ) (a : ℤ) (b : ℤ), True"
+    },
+    "ok": true,
     "orphan_instances": [],
     "sanity_theorems": [
       {
@@ -12062,6 +12088,26 @@
         ],
         "name": "PolyominoOddOrder.Sanity.not_familyI_box",
         "statement": "¬PolyominoOddOrder.FamilyI 5 PolyominoOddOrder.Sanity.numS 3 3 5 3 1 ![PolyominoOddOrder.Sanity.o, PolyominoOddOrder.Sanity.o, { t := 0, x := 0, y := 4 }, { t := 0, x := 0, y := 4 }, { t := 0, x := 0, y := 2 }]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.IsPolyomino",
+          "PolyominoOddOrder.IsRectangular",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.IsTiling",
+          "PolyominoOddOrder.GridIso.apply",
+          "PolyominoOddOrder.ySpan"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma14_spines_nonvacuous",
+        "statement": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : ¬PolyominoOddOrder.IsRectangular P) (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (g : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.IsTiling P a b t) (_ : ∀ (i : Fin k), Finset.image (g i).apply P = t i) (_ : ∀ (x : ℤ), 0 ≤ x → x < a → (x, 0) ∈ t i₀) (_ : PolyominoOddOrder.ySpan (t i₀) = Finset.Ico 0 d), True"
       },
       {
         "axioms": [
@@ -12325,6 +12371,22 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.TypeH1"
+        ],
+        "name": "PolyominoOddOrder.Sanity.proposition19_square_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (κ : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.TypeH1 a b d t i₀ κ) (_ : 2 ≤ k) (_ : d = a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "negative",
         "constants": [
           "PolyominoOddOrder.IsPolyomino",
@@ -12409,6 +12471,22 @@
         ],
         "name": "PolyominoOddOrder.Sanity.t36_isTiling",
         "statement": "PolyominoOddOrder.IsTiling PolyominoOddOrder.Sanity.p7 3 6 PolyominoOddOrder.Sanity.t36"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.TypeH1"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma20_top_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (κ : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.TypeH1 a b d t i₀ κ) (_ : 2 ≤ k), True"
       },
       {
         "axioms": [
@@ -12660,11 +12738,48 @@
         "class": "affirmative",
         "constants": [
           "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.R",
+          "PolyominoOddOrder.EdgeConnected",
+          "PolyominoOddOrder.OnBoundary",
+          "PolyominoOddOrder.CyclicOrder4",
+          "PolyominoOddOrder.bpos"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma10_interlacing_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset PolyominoOddOrder.Cell) (S' : Finset PolyominoOddOrder.Cell) (_ : S ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S) (_ : S' ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S') (p : PolyominoOddOrder.Cell) (q : PolyominoOddOrder.Cell) (p' : PolyominoOddOrder.Cell) (q' : PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.OnBoundary a b p) (_ : PolyominoOddOrder.OnBoundary a b q) (_ : PolyominoOddOrder.OnBoundary a b p') (_ : PolyominoOddOrder.OnBoundary a b q') (_ : p ∈ S) (_ : p' ∈ S) (_ : q ∈ S') (_ : q' ∈ S') (_ : PolyominoOddOrder.CyclicOrder4 (PolyominoOddOrder.bpos a b p) (PolyominoOddOrder.bpos a b q) (PolyominoOddOrder.bpos a b p') (PolyominoOddOrder.bpos a b q')), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
           "PolyominoOddOrder.IsPolyomino",
           "PolyominoOddOrder.IsRectangular"
         ],
         "name": "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous",
         "statement": "∃ (P : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.IsPolyomino P) (_ : PolyominoOddOrder.IsRectangular P), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolyominoOddOrder.TypeH1",
+          "PolyominoOddOrder.Sanity.tiling26",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.GridIso.one",
+          "PolyominoOddOrder.GridIso.mk"
+        ],
+        "name": "PolyominoOddOrder.Sanity.not_typeH1_tiling26_one",
+        "statement": "¬PolyominoOddOrder.TypeH1 2 6 2 PolyominoOddOrder.Sanity.tiling26 0 ![PolyominoOddOrder.GridIso.one, { swap := true, negX := true, negY := true, shift := (1, 2) }, PolyominoOddOrder.GridIso.one, { swap := true, negX := true, negY := true, shift := (1, 5) }]"
       },
       {
         "axioms": [
@@ -12899,6 +13014,24 @@
         ],
         "name": "PolyominoOddOrder.Sanity.congruent_mirror",
         "statement": "PolyominoOddOrder.Congruent {(1, 0), (2, 0), (0, 1), (1, 1)} {(0, 0), (1, 0), (1, 1), (2, 1)}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.R",
+          "PolyominoOddOrder.EdgeConnected",
+          "PolyominoOddOrder.IsUnionOfComponents",
+          "PolyominoOddOrder.Meets"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma48_enclosure_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (T : Finset PolyominoOddOrder.Cell) (T' : Finset PolyominoOddOrder.Cell) (Ω : Finset PolyominoOddOrder.Cell) (γ : List PolyominoOddOrder.Cell) (_ : ∀ c ∈ γ, c ∈ T) (_ : T' ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected T') (_ : Disjoint T T') (_ : PolyominoOddOrder.IsUnionOfComponents (PolyominoOddOrder.R a b \\ γ.toFinset) Ω) (dirX : Bool) (dirY : Bool) (_ : ∀ c ∈ Ω, (∃ (x : ℤ), (if dirX = true then x < c.1 else c.1 < x) ∧ (x, c.2) ∈ γ) ∧ ∃ (y : ℤ), (if dirY = true then y < c.2 else c.2 < y) ∧ (c.1, y) ∈ γ) (_ : (∃ c ∈ Ω, c.1 = if dirX = true then a - 1 else 0) → ∃ (y : ℤ), (if dirX = true then a - 1 else 0, y) ∈ T) (_ : (∃ c ∈ Ω, c.2 = if dirY = true then b - 1 else 0) → ∃ (x : ℤ), (x, if dirY = true then b - 1 else 0) ∈ T) (_ : PolyominoOddOrder.Meets T' Ω), True"
       },
       {
         "axioms": [
@@ -13399,6 +13532,22 @@
         ],
         "name": "PolyominoOddOrder.Sanity.scat5_isTiling",
         "statement": "PolyominoOddOrder.IsTiling PolyominoOddOrder.Sanity.scattered 5 6 PolyominoOddOrder.Sanity.scat5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.Frame"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma15_blocks_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (κ : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.Frame a b d t i₀ κ), True"
       },
       {
         "axioms": [],
@@ -13985,6 +14134,22 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.TypeH1"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma24_bottom_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (κ : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.TypeH1 a b d t i₀ κ) (_ : 2 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "negative",
         "constants": [
           "PolyominoOddOrder.IsSolution",
@@ -14023,6 +14188,21 @@
         ],
         "name": "PolyominoOddOrder.Sanity.mutantA19_six_copies",
         "statement": "¬∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 6 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.EdgeConnected"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma52_roworder_nonvacuous",
+        "statement": "∃ (H : ℤ) (T : Finset PolyominoOddOrder.Cell) (T' : Finset PolyominoOddOrder.Cell) (_ : PolyominoOddOrder.EdgeConnected T) (_ : PolyominoOddOrder.EdgeConnected T') (_ : Disjoint T T') (_ : ∀ c ∈ T, 0 ≤ c.2 ∧ c.2 < H) (_ : ∀ c ∈ T', 0 ≤ c.2) (x₁ : ℤ) (x₂ : ℤ) (x₁' : ℤ) (_ : (x₁, 0) ∈ T) (_ : (x₂, H - 1) ∈ T) (_ : (x₁', 0) ∈ T') (_ : ∃ c ∈ T', H - 1 ≤ c.2) (_ : x₁ < x₁'), True"
       },
       {
         "axioms": [
@@ -14219,6 +14399,23 @@
         ],
         "name": "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous",
         "statement": "∃ (a : ℤ) (b : ℤ) (_ : 2 ≤ a) (_ : 2 ≤ b) (S : Finset PolyominoOddOrder.Cell) (S' : Finset PolyominoOddOrder.Cell) (_ : S ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.leftCol a b)) (_ : PolyominoOddOrder.Meets S (PolyominoOddOrder.rightCol a b)) (_ : S' ⊆ PolyominoOddOrder.R a b) (_ : PolyominoOddOrder.EdgeConnected S') (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.bottomRow a b)) (_ : PolyominoOddOrder.Meets S' (PolyominoOddOrder.topRow a b)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolyominoOddOrder.Cell",
+          "PolyominoOddOrder.GridIso",
+          "PolyominoOddOrder.Frame",
+          "PolyominoOddOrder.GridIso.swap"
+        ],
+        "name": "PolyominoOddOrder.Sanity.lemma18_travel_nonvacuous",
+        "statement": "∃ (a : ℤ) (b : ℤ) (d : ℤ) (k : ℕ) (t : Fin k → Finset PolyominoOddOrder.Cell) (i₀ : Fin k) (κ : Fin k → PolyominoOddOrder.GridIso) (_ : PolyominoOddOrder.Frame a b d t i₀ κ) (i : Fin k) (_ : (κ i).swap = true), True"
       },
       {
         "axioms": [
@@ -14656,6 +14853,24 @@
         "bad_axioms": [],
         "class": "affirmative",
         "constants": [
+          "PolyominoOddOrder.IsTiling",
+          "PolyominoOddOrder.Sanity.ltromino",
+          "PolyominoOddOrder.Sanity.tiling26",
+          "PolyominoOddOrder.TypeH1",
+          "PolyominoOddOrder.Sanity.kappa26"
+        ],
+        "name": "PolyominoOddOrder.Sanity.tiling26_typeH1",
+        "statement": "PolyominoOddOrder.IsTiling PolyominoOddOrder.Sanity.ltromino 2 6 PolyominoOddOrder.Sanity.tiling26 ∧ PolyominoOddOrder.TypeH1 2 6 2 PolyominoOddOrder.Sanity.tiling26 0 PolyominoOddOrder.Sanity.kappa26"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
           "PolyominoOddOrder.Meets",
           "PolyominoOddOrder.Cell"
         ],
@@ -14710,165 +14925,185 @@
         "statement": "PolyominoOddOrder.IsRectangular PolyominoOddOrder.Sanity.domino"
       }
     ],
-    "definition_tests": {
-      "affirmative": [
-        "PolyominoOddOrder.Sanity.R_card",
-        "PolyominoOddOrder.Sanity.R_edgeConnected",
-        "PolyominoOddOrder.Sanity.R_isRectangular",
-        "PolyominoOddOrder.Sanity.adj_right",
-        "PolyominoOddOrder.Sanity.adj_symm",
-        "PolyominoOddOrder.Sanity.apply22_bounds",
-        "PolyominoOddOrder.Sanity.bottomRow_sample",
-        "PolyominoOddOrder.Sanity.boundingBox_ltromino",
-        "PolyominoOddOrder.Sanity.boxSymm_R22",
-        "PolyominoOddOrder.Sanity.boxSymm_image_box",
-        "PolyominoOddOrder.Sanity.boxSymm_isGridIso",
-        "PolyominoOddOrder.Sanity.boxSymm_origin_images",
-        "PolyominoOddOrder.Sanity.colInterval_of_image",
-        "PolyominoOddOrder.Sanity.congruent_ltromino_tileB",
-        "PolyominoOddOrder.Sanity.congruent_mirror",
-        "PolyominoOddOrder.Sanity.corner_sample",
-        "PolyominoOddOrder.Sanity.corner_thin",
-        "PolyominoOddOrder.Sanity.cover_cell",
-        "PolyominoOddOrder.Sanity.discProto_card_six",
-        "PolyominoOddOrder.Sanity.discTiles_zero_eq",
-        "PolyominoOddOrder.Sanity.dom5_cornersInDistinctTiles",
-        "PolyominoOddOrder.Sanity.dom5_isTiling",
-        "PolyominoOddOrder.Sanity.domino_isPolyomino",
-        "PolyominoOddOrder.Sanity.domino_isRectangular",
-        "PolyominoOddOrder.Sanity.edgeConnected_of_hub",
-        "PolyominoOddOrder.Sanity.edge_step",
-        "PolyominoOddOrder.Sanity.familyH1_g26",
-        "PolyominoOddOrder.Sanity.familyH1_gH13",
-        "PolyominoOddOrder.Sanity.familyH2_gH23",
-        "PolyominoOddOrder.Sanity.familyI_gI5",
-        "PolyominoOddOrder.Sanity.familyI_t34",
-        "PolyominoOddOrder.Sanity.gridIso_apply_sample",
-        "PolyominoOddOrder.Sanity.gridIso_eight_distinct",
-        "PolyominoOddOrder.Sanity.gridIso_eight_symmetries",
-        "PolyominoOddOrder.Sanity.isPlacement_sample",
-        "PolyominoOddOrder.Sanity.isPlacement_vertical_sample",
-        "PolyominoOddOrder.Sanity.isVertical_sample",
-        "PolyominoOddOrder.Sanity.knownH1_g26",
-        "PolyominoOddOrder.Sanity.knownH2_sample",
-        "PolyominoOddOrder.Sanity.knownI_t34",
-        "PolyominoOddOrder.Sanity.lTromino_mem_origin",
-        "PolyominoOddOrder.Sanity.leftCol_sample",
-        "PolyominoOddOrder.Sanity.ltromino_colInterval",
-        "PolyominoOddOrder.Sanity.ltromino_edgeConnected",
-        "PolyominoOddOrder.Sanity.ltromino_isPolyomino",
-        "PolyominoOddOrder.Sanity.ltromino_rowInterval",
-        "PolyominoOddOrder.Sanity.meets_bottom",
-        "PolyominoOddOrder.Sanity.meets_iff",
-        "PolyominoOddOrder.Sanity.mem_R_sample",
-        "PolyominoOddOrder.Sanity.mixed5_isPolyomino",
-        "PolyominoOddOrder.Sanity.monomino_hasOrder_one_sanity",
-        "PolyominoOddOrder.Sanity.monomino_tilesRectangle_one",
-        "PolyominoOddOrder.Sanity.p7_isPolyomino",
-        "PolyominoOddOrder.Sanity.placement_apply_sample",
-        "PolyominoOddOrder.Sanity.preimageAt_t34",
-        "PolyominoOddOrder.Sanity.preimage_sample",
-        "PolyominoOddOrder.Sanity.properH1_g26",
-        "PolyominoOddOrder.Sanity.properI_t34",
-        "PolyominoOddOrder.Sanity.proposition3_form_iff",
-        "PolyominoOddOrder.Sanity.reach_col_R",
-        "PolyominoOddOrder.Sanity.reach_row_R",
-        "PolyominoOddOrder.Sanity.reach_symm",
-        "PolyominoOddOrder.Sanity.remark11a_t34",
-        "PolyominoOddOrder.Sanity.rightCol_sample",
-        "PolyominoOddOrder.Sanity.rowInterval_of_image",
-        "PolyominoOddOrder.Sanity.scat5_cornersInDistinctTiles",
-        "PolyominoOddOrder.Sanity.scat5_isTiling",
-        "PolyominoOddOrder.Sanity.searchSolution_H1_3",
-        "PolyominoOddOrder.Sanity.searchSolution_H1_5",
-        "PolyominoOddOrder.Sanity.searchSolution_H2_5",
-        "PolyominoOddOrder.Sanity.searchSolution_I5",
-        "PolyominoOddOrder.Sanity.t34_cornersInDistinctTiles",
-        "PolyominoOddOrder.Sanity.t34_isTiling",
-        "PolyominoOddOrder.Sanity.t36_cornersInDistinctTiles",
-        "PolyominoOddOrder.Sanity.t36_isTiling",
-        "PolyominoOddOrder.Sanity.theoremA18_form_iff",
-        "PolyominoOddOrder.Sanity.tile34_edgeConnected",
-        "PolyominoOddOrder.Sanity.tiling23_isTiling",
-        "PolyominoOddOrder.Sanity.tiling26_isTiling",
-        "PolyominoOddOrder.Sanity.topRow_sample",
-        "PolyominoOddOrder.Sanity.xSpan_ltromino",
-        "PolyominoOddOrder.Sanity.ySpan_ltromino"
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "PolyominoOddOrder.corollary1a_crossing": "717a1134391e97fbefc18a7588a96e58ba723f5c841033fe62128ccd7b78ca03",
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "2ebd4b8b41154435d09bbb9107fca0ecb321f43991cebfd19f68309d571684c8",
+      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "8cb89544b1cb957e8d78a0fe94148efdb5cbbbaaf8857dab66982ff02c30dd8b",
+      "PolyominoOddOrder.disconnected_five_copy_witness": "bd35f47388116513780458b40170bc7a06fa32f4d2e0049d8233a2826ffdf9f2",
+      "PolyominoOddOrder.hasOrder_ne_three": "1c92256815aed9f6bdb5e0c6930970cde244650db5365364a742e84b4c918310",
+      "PolyominoOddOrder.isRectangular_hasOrder_one": "d76a92f0cc1a1d9302a7471cf7b5892d6afee927b17053f7ec7ab6c6a1939e42",
+      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "9c9901ff214c20232e8895ee3d0cd6c91d0386787122357550ddadb1951615a7",
+      "PolyominoOddOrder.lTromino_hasOrder_two": "8e61c926489f06f51c2a7afe14e481eadfcd74db648b35f3493eafbe119f2f8f",
+      "PolyominoOddOrder.lemma2_no_opposite_corners": "083039e43e13b8ae099f2d7e3a3429ab36f770bbb020c47f90453cf688b1e266",
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "71f7a293bbf1b5529f7fa9879aa7c45bc42562802cc9e3862c66ee6ded0053d0",
+      "PolyominoOddOrder.monomino_hasOrder_one": "1aa15060896712f5993ed6e18eea33f38f415d7cf3718230df559d0da045343e",
+      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "97fe0fee65c7fcd1a12587d373cdc91bffade82fb8a864c50587e3d5f024a2f0",
+      "PolyominoOddOrder.search_families_empty_small": "1e641654e40089691b60588eb3a408fd82e422024be0f2a648e940acf4affdc2",
+      "PolyominoOddOrder.sides_are_intervals": "ac636776aaa44d568b8489a86aa2da5f8983e9cc9ab65de1822d744d5897ddd5",
+      "PolyominoOddOrder.theorem21_search_bridge": "28c94b7e8a10dd45b5ac17e03323e2da645472137b96ff8d23f012769dbbcae2",
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "654b31f700922d3cb6d34f3d6b4e268690711585a0ee68eda960fe988b105f2e",
+      "PolyominoOddOrder.theorem8_c5t_le_460": "fdaddc7f35b68598b7b3dfd4faf3a98647f9287872b555900b688985e0f3b66c",
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "6def413aedbf96a9e6d6deb42629be6ddb69cc71c6edcffcbf45a97fa4fef988",
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "ed5bcaebab7f17a7cf9f824a4e58f6b31a51cfdb861be6e5e36f0e4ee3d43681",
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "7beca7ac673d664b962677572310d8f1e5a1179afd641078f06c6f2a59f3a423"
+    },
+    "statements": {
+      "PolyominoOddOrder.corollary1a_crossing": "∀ (a b : ℤ), 2 ≤ a → 2 ≤ b → ∀ (S S' : Finset PolyominoOddOrder.Cell), S ⊆ PolyominoOddOrder.R a b → PolyominoOddOrder.EdgeConnected S → PolyominoOddOrder.Meets S (PolyominoOddOrder.leftCol a b) → PolyominoOddOrder.Meets S (PolyominoOddOrder.rightCol a b) → S' ⊆ PolyominoOddOrder.R a b → PolyominoOddOrder.EdgeConnected S' → PolyominoOddOrder.Meets S' (PolyominoOddOrder.bottomRow a b) → PolyominoOddOrder.Meets S' (PolyominoOddOrder.topRow a b) → PolyominoOddOrder.Meets S S'",
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.HasOrder P 5",
+      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
+      "PolyominoOddOrder.disconnected_five_copy_witness": "¬PolyominoOddOrder.EdgeConnected PolyominoOddOrder.discProto ∧ ¬PolyominoOddOrder.IsRectangular PolyominoOddOrder.discProto ∧ PolyominoOddOrder.IsTiling PolyominoOddOrder.discProto 5 6 PolyominoOddOrder.discTiles ∧ PolyominoOddOrder.CornersInDistinctTiles 5 6 PolyominoOddOrder.discTiles",
+      "PolyominoOddOrder.hasOrder_ne_three": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.HasOrder P 3",
+      "PolyominoOddOrder.isRectangular_hasOrder_one": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → PolyominoOddOrder.IsRectangular P → PolyominoOddOrder.HasOrder P 1",
+      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "∀ {P : Finset PolyominoOddOrder.Cell}, PolyominoOddOrder.HasOrder P 1 → PolyominoOddOrder.IsRectangular P",
+      "PolyominoOddOrder.lTromino_hasOrder_two": "PolyominoOddOrder.HasOrder PolyominoOddOrder.lTromino 2",
+      "PolyominoOddOrder.lemma2_no_opposite_corners": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ), 2 ≤ k → ∀ (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), ¬((0, 0) ∈ t i ∧ (a - 1, b - 1) ∈ t i) ∧ ¬((a - 1, 0) ∈ t i ∧ (0, b - 1) ∈ t i)",
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ), 2 ≤ k → ∀ (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), (0, 0) ∈ t i → (a - 1, 0) ∈ t i → ∀ (x : ℤ), 0 ≤ x → x < a → (x, 0) ∈ t i",
+      "PolyominoOddOrder.monomino_hasOrder_one": "PolyominoOddOrder.HasOrder PolyominoOddOrder.monomino 1",
+      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬(PolyominoOddOrder.IsTiling P a b t ∧ ¬PolyominoOddOrder.CornersInDistinctTiles a b t)",
+      "PolyominoOddOrder.search_families_empty_small": "∀ (num : PolyominoOddOrder.Placement → ℕ), ∀ n ≤ 2, ∀ (a b w h : ℤ), (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyI 5 num n a b w h g) ∧ (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH1 5 num n a b w h g) ∧ (∀ (g : Fin 5 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH2 5 num n a b w h g) ∧ (∀ (g : Fin 3 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH1 3 num n a b w h g) ∧ ∀ (g : Fin 3 → PolyominoOddOrder.Placement), ¬PolyominoOddOrder.FamilyH2 3 num n a b w h g",
+      "PolyominoOddOrder.sides_are_intervals": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ∀ (k : ℕ) (a b : ℤ) (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t → ∀ (i : Fin k), PolyominoOddOrder.RowInterval (t i) 0 ∧ PolyominoOddOrder.RowInterval (t i) (b - 1) ∧ PolyominoOddOrder.ColInterval (t i) 0 ∧ PolyominoOddOrder.ColInterval (t i) (a - 1)",
+      "PolyominoOddOrder.theorem21_search_bridge": "∀ (num : PolyominoOddOrder.Placement → ℕ), Function.Injective num → ∀ (n : ℕ), (¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X) → ∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → P.card = n → (∀ (a b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t) ∧ ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 3 → Finset PolyominoOddOrder.Cell), ¬PolyominoOddOrder.IsTiling P a b t",
+      "PolyominoOddOrder.theorem8_c5t_le_460": "∀ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), 1 ≤ n → n ≤ 460 → ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X",
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "∀ (num : PolyominoOddOrder.Placement → ℕ) (n : ℕ), ¬∃ (a : ℤ) (b : ℤ) (w : ℤ) (h : ℤ) (X : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬PolyominoOddOrder.IsRectangular X",
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "∀ (P : Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsPolyomino P → ¬PolyominoOddOrder.IsRectangular P → ∀ (a b : ℤ) (t : Fin 5 → Finset PolyominoOddOrder.Cell), ¬(PolyominoOddOrder.IsTiling P a b t ∧ PolyominoOddOrder.CornersInDistinctTiles a b t)",
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "∀ (P : Finset PolyominoOddOrder.Cell) {k : ℕ} (x₀ y₀ a b : ℤ), (∃ (t : Fin k → Finset PolyominoOddOrder.Cell), (∀ (i : Fin k), PolyominoOddOrder.Congruent P (t i)) ∧ (∀ (i j : Fin k), i ≠ j → Disjoint (t i) (t j)) ∧ Finset.univ.biUnion t = Finset.Ico x₀ (x₀ + a) ×ˢ Finset.Ico y₀ (y₀ + b)) ↔ ∃ (t : Fin k → Finset PolyominoOddOrder.Cell), PolyominoOddOrder.IsTiling P a b t"
+    },
+    "surface": [
+      "PolyominoOddOrder.topRow",
+      "PolyominoOddOrder.R",
+      "PolyominoOddOrder.Cell",
+      "PolyominoOddOrder.bottomRow",
+      "PolyominoOddOrder.rightCol",
+      "PolyominoOddOrder.leftCol",
+      "PolyominoOddOrder.Meets",
+      "PolyominoOddOrder.EdgeConnected",
+      "PolyominoOddOrder.Adj",
+      "PolyominoOddOrder.IsTiling",
+      "PolyominoOddOrder.IsTiling.mk",
+      "PolyominoOddOrder.Congruent",
+      "PolyominoOddOrder.GridIso.apply",
+      "PolyominoOddOrder.GridIso",
+      "PolyominoOddOrder.GridIso.mk",
+      "PolyominoOddOrder.IsPolyomino",
+      "PolyominoOddOrder.IsRectangular",
+      "PolyominoOddOrder.boundingBox",
+      "PolyominoOddOrder.ySpan",
+      "PolyominoOddOrder.xSpan",
+      "PolyominoOddOrder.IsSearchSolution",
+      "PolyominoOddOrder.knownH2",
+      "PolyominoOddOrder.FamilyH2",
+      "PolyominoOddOrder.Placement.IsVertical",
+      "PolyominoOddOrder.Placement",
+      "PolyominoOddOrder.Placement.mk",
+      "PolyominoOddOrder.IsPlacement",
+      "PolyominoOddOrder.Placement.apply",
+      "PolyominoOddOrder.boxSymm",
+      "PolyominoOddOrder.knownH1",
+      "PolyominoOddOrder.corner",
+      "PolyominoOddOrder.preimageAt",
+      "PolyominoOddOrder.Placement.preimage",
+      "PolyominoOddOrder.FamilyH1",
+      "PolyominoOddOrder.knownI",
+      "PolyominoOddOrder.IsProperSolution",
+      "PolyominoOddOrder.IsSolution",
+      "PolyominoOddOrder.IsSolution.mk",
+      "PolyominoOddOrder.FamilyI",
+      "PolyominoOddOrder.CornersInDistinctTiles",
+      "PolyominoOddOrder.HasOrder",
+      "PolyominoOddOrder.TilesRectangle",
+      "PolyominoOddOrder.monomino",
+      "PolyominoOddOrder.lTromino",
+      "PolyominoOddOrder.discTiles",
+      "PolyominoOddOrder.discProto",
+      "PolyominoOddOrder.ColInterval",
+      "PolyominoOddOrder.RowInterval"
+    ],
+    "witness_coverage": {
+      "PolyominoOddOrder.corollary1a_crossing": "required",
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": "required",
+      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": "required",
+      "PolyominoOddOrder.disconnected_five_copy_witness": "inapplicable",
+      "PolyominoOddOrder.hasOrder_ne_three": "required",
+      "PolyominoOddOrder.isRectangular_hasOrder_one": "required",
+      "PolyominoOddOrder.isRectangular_of_hasOrder_one": "required",
+      "PolyominoOddOrder.lTromino_hasOrder_two": "inapplicable",
+      "PolyominoOddOrder.lemma2_no_opposite_corners": "required",
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": "required",
+      "PolyominoOddOrder.monomino_hasOrder_one": "inapplicable",
+      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": "required",
+      "PolyominoOddOrder.search_families_empty_small": "required",
+      "PolyominoOddOrder.sides_are_intervals": "required",
+      "PolyominoOddOrder.theorem21_search_bridge": "required",
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": "required",
+      "PolyominoOddOrder.theorem8_c5t_le_460": "required",
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": "required",
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": "required",
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": "required"
+    },
+    "witnesses": {
+      "PolyominoOddOrder.corollary1a_crossing": [
+        "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous"
       ],
-      "negative": [
-        "PolyominoOddOrder.Sanity.boundingBox_ltromino_ne",
-        "PolyominoOddOrder.Sanity.boxSymm_five_ne_six",
-        "PolyominoOddOrder.Sanity.boxSymm_one_ne_id",
-        "PolyominoOddOrder.Sanity.corner_ne",
-        "PolyominoOddOrder.Sanity.discProto_not_mem_gap",
-        "PolyominoOddOrder.Sanity.discTiles_zero_ne_one",
-        "PolyominoOddOrder.Sanity.empty_not_isPolyomino",
-        "PolyominoOddOrder.Sanity.gapCol_not_colInterval",
-        "PolyominoOddOrder.Sanity.gapRow_not_edgeConnected",
-        "PolyominoOddOrder.Sanity.gapRow_not_isPolyomino",
-        "PolyominoOddOrder.Sanity.gapRow_not_rowInterval",
-        "PolyominoOddOrder.Sanity.gridIso_identity_not_swap",
-        "PolyominoOddOrder.Sanity.lTromino_not_mem_diag",
-        "PolyominoOddOrder.Sanity.ltromino_not_isRectangular",
-        "PolyominoOddOrder.Sanity.monomino_not_hasOrder_two",
-        "PolyominoOddOrder.Sanity.monomino_not_tilesRectangle_zero",
-        "PolyominoOddOrder.Sanity.mutantA18_four_copies",
-        "PolyominoOddOrder.Sanity.mutantA18_not_congruent",
-        "PolyominoOddOrder.Sanity.mutantA18_not_connected",
-        "PolyominoOddOrder.Sanity.mutantA18_overlap_allowed",
-        "PolyominoOddOrder.Sanity.mutantA18_packing",
-        "PolyominoOddOrder.Sanity.mutantA18_rectangular_allowed",
-        "PolyominoOddOrder.Sanity.mutantA18_six_copies",
-        "PolyominoOddOrder.Sanity.mutantA19_four_copies",
-        "PolyominoOddOrder.Sanity.mutantA19_not_congruent",
-        "PolyominoOddOrder.Sanity.mutantA19_not_connected",
-        "PolyominoOddOrder.Sanity.mutantA19_rectangular_allowed",
-        "PolyominoOddOrder.Sanity.mutantA19_six_copies",
-        "PolyominoOddOrder.Sanity.mutantA19_two_copies",
-        "PolyominoOddOrder.Sanity.mutantProp3_rectangular_allowed",
-        "PolyominoOddOrder.Sanity.mutant_sides_are_intervals_not_connected",
-        "PolyominoOddOrder.Sanity.no_solution_I5_R35",
-        "PolyominoOddOrder.Sanity.not_adj_diagonal",
-        "PolyominoOddOrder.Sanity.not_adj_self",
-        "PolyominoOddOrder.Sanity.not_congruent_monomino_domino",
-        "PolyominoOddOrder.Sanity.not_familyH1_g2",
-        "PolyominoOddOrder.Sanity.not_familyH1_g3",
-        "PolyominoOddOrder.Sanity.not_familyH1_order",
-        "PolyominoOddOrder.Sanity.not_familyH1_vertical",
-        "PolyominoOddOrder.Sanity.not_familyH2_t",
-        "PolyominoOddOrder.Sanity.not_familyH2_y",
-        "PolyominoOddOrder.Sanity.not_familyI_box",
-        "PolyominoOddOrder.Sanity.not_familyI_corner",
-        "PolyominoOddOrder.Sanity.not_familyI_g1",
-        "PolyominoOddOrder.Sanity.not_familyI_outside",
-        "PolyominoOddOrder.Sanity.not_familyI_three",
-        "PolyominoOddOrder.Sanity.not_familyI_transposed",
-        "PolyominoOddOrder.Sanity.not_isPlacement_right",
-        "PolyominoOddOrder.Sanity.not_isPlacement_vertical",
-        "PolyominoOddOrder.Sanity.not_isSolution_shifted",
-        "PolyominoOddOrder.Sanity.not_isVertical_three",
-        "PolyominoOddOrder.Sanity.not_meets_top",
-        "PolyominoOddOrder.Sanity.not_mem_R_sample",
-        "PolyominoOddOrder.Sanity.not_mem_bottomRow",
-        "PolyominoOddOrder.Sanity.not_mem_knownH1_g26",
-        "PolyominoOddOrder.Sanity.not_mem_knownH2",
-        "PolyominoOddOrder.Sanity.not_mem_knownI_t34",
-        "PolyominoOddOrder.Sanity.not_mem_leftCol",
-        "PolyominoOddOrder.Sanity.not_mem_preimage",
-        "PolyominoOddOrder.Sanity.not_mem_preimageAt_t34",
-        "PolyominoOddOrder.Sanity.not_mem_rightCol",
-        "PolyominoOddOrder.Sanity.not_mem_topRow",
-        "PolyominoOddOrder.Sanity.not_mem_xSpan",
-        "PolyominoOddOrder.Sanity.not_mem_ySpan",
-        "PolyominoOddOrder.Sanity.not_properI_missing_known",
-        "PolyominoOddOrder.Sanity.overlap_not_isTiling",
-        "PolyominoOddOrder.Sanity.p7_not_isRectangular",
-        "PolyominoOddOrder.Sanity.placement_apply_ne",
-        "PolyominoOddOrder.Sanity.rows5_not_cornersInDistinctTiles",
-        "PolyominoOddOrder.Sanity.scattered_not_isRectangular",
-        "PolyominoOddOrder.Sanity.search_hypothesis_three",
-        "PolyominoOddOrder.Sanity.short_cover_not_isTiling",
-        "PolyominoOddOrder.Sanity.tiling26_not_cornersInDistinctTiles"
+      "PolyominoOddOrder.corollary67_no_polyomino_order_five": [
+        "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
+        "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous"
+      ],
+      "PolyominoOddOrder.corollaryA19_no_five_copy_tiling": [
+        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
+        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
+        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
+      ],
+      "PolyominoOddOrder.disconnected_five_copy_witness": [],
+      "PolyominoOddOrder.hasOrder_ne_three": [
+        "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
+        "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous"
+      ],
+      "PolyominoOddOrder.isRectangular_hasOrder_one": [
+        "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous"
+      ],
+      "PolyominoOddOrder.isRectangular_of_hasOrder_one": [
+        "PolyominoOddOrder.Sanity.isRectangular_of_hasOrder_one_nonvacuous"
+      ],
+      "PolyominoOddOrder.lTromino_hasOrder_two": [],
+      "PolyominoOddOrder.lemma2_no_opposite_corners": [
+        "PolyominoOddOrder.Sanity.lemma2_no_opposite_corners_nonvacuous"
+      ],
+      "PolyominoOddOrder.lemma3_adjacent_corners_full_row": [
+        "PolyominoOddOrder.Sanity.lemma3_adjacent_corners_full_row_nonvacuous"
+      ],
+      "PolyominoOddOrder.monomino_hasOrder_one": [],
+      "PolyominoOddOrder.proposition3_corners_in_distinct_tiles": [
+        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
+        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
+        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
+      ],
+      "PolyominoOddOrder.search_families_empty_small": [
+        "PolyominoOddOrder.Sanity.search_families_empty_small_nonvacuous"
+      ],
+      "PolyominoOddOrder.sides_are_intervals": [
+        "PolyominoOddOrder.Sanity.sides_are_intervals_nonvacuous"
+      ],
+      "PolyominoOddOrder.theorem21_search_bridge": [
+        "PolyominoOddOrder.Sanity.theorem21_search_bridge_nonvacuous"
+      ],
+      "PolyominoOddOrder.theorem62_no_three_copy_tiling": [
+        "PolyominoOddOrder.Sanity.theorem62_no_three_copy_tiling_nonvacuous"
+      ],
+      "PolyominoOddOrder.theorem8_c5t_le_460": [
+        "PolyominoOddOrder.Sanity.theorem8_c5t_le_460_nonvacuous"
+      ],
+      "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution": [
+        "PolyominoOddOrder.Sanity.theorem8_no_nonrectangular_search_solution_nonvacuous"
+      ],
+      "PolyominoOddOrder.theoremA18_no_case_one_tiling": [
+        "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
+        "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
+        "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous"
+      ],
+      "PolyominoOddOrder.tilesTranslatedRectangle_iff": [
+        "PolyominoOddOrder.Sanity.tilesTranslatedRectangle_iff_nonvacuous"
       ]
     }
   }

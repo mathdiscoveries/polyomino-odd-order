@@ -1,5 +1,5 @@
-"""Write Main.lean: the frozen statements of Spec.lean, copied character for
-character, each with its proof from the internal statements of the library.
+"""Write Main.lean from the original seven statements in the v1 Spec.lean,
+each with its proof from the internal statements of the library.
 
 Usage: gen_main.py SPEC OUT. The statement text (doc comment, name, binders,
 type) is the Spec's; only `:= by\n  sorry` is replaced. A statement in the Spec
@@ -16,16 +16,15 @@ public import PolyominoOddOrder.CaseIOpposite
 public import PolyominoOddOrder.CaseIClosure
 
 /-!
-# The frozen statements, proved (`Main.lean`)
+# Proofs of the seven original compared statements (`Main.lean`)
 
-The frozen statements of `Spec.lean` under the Spec's names, each copied character
-for character from the Spec by `tools/gen_main.py` (see `BLUEPRINT.md`, section
-"Comparator") and proved from the internal statement of the library that
-carries the mathematics. No proof unit edits this file: a unit proves the
-internal statements, and the lines below do not change.
+This module proves statements (a)–(d), (h), (i) and (j) of `Challenge.lean`
+using the corresponding library theorems. `CaseI.lean` proves
+`sides_are_intervals` and `MaxLeanOrderSearch.lean` proves the other twelve
+compared statements. `Solution.lean` re-exports all twenty proofs.
 
-This module and `Spec.lean` declare the same names and are never imported
-together.
+This module and `Challenge.lean` share the seven original theorem names and
+are never imported together.
 -/
 
 @[expose] public section

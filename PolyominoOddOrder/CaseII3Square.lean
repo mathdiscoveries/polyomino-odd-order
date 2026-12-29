@@ -13,8 +13,7 @@ public import PolyominoOddOrder.H1Top
 Blueprint unit II3a. Type H2 with five tiles and `d = a`: `report-4.md`, section
 5d (Lemma 40, Theorem 41).
 
-The binding statement of this file is `theorem41`. The statements of Lemma 40
-are marked PROVISIONAL: the owner of the file may restate them.
+The binding statement of this file is `theorem41`.
 
 Notation: `T = t i₀` on row 0, `T' = t i₁` with spine row `b - 1`;
 `u_0 = colCount (t i₀) 0`, `u_1 = colCount (t i₀) (a - 1)`,
@@ -285,7 +284,7 @@ end Frames
 
 /-! ## Section 5d: the square box -/
 
-/-- Lemma 40 (a). PROVISIONAL. Source: `report-4.md`, Lemma 40 (a) (line 315): for
+/-- Lemma 40 (a). Source: `report-4.md`, Lemma 40 (a) (line 315): for
 `d = a`, "Every tile meets column 0 and column a - 1, each in an interval of
 rows." Proof idea: every box has the columns `[0, a)`; `interlace_left`. -/
 theorem lemma40a (H : TypeH2 a b d t i₀ i₁ κ) (hd : d = a) (i : Fin 5) :
@@ -294,7 +293,7 @@ theorem lemma40a (H : TypeH2 a b d t i₀ i₁ κ) (hd : d = a) (i : Fin 5) :
   exact ⟨square_left H.frame hd i, square_right H.frame hd i, square_left_interval H.frame hd i,
     square_right_interval H.frame hd i⟩
 
-/-- Lemma 40 (b). PROVISIONAL. Source: `report-4.md`, Lemma 40 (b) (line 315): "The
+/-- Lemma 40 (b). Source: `report-4.md`, Lemma 40 (b) (line 315): "The
 five tiles occur in the same order, from the bottom, on both walls". -/
 theorem lemma40b (H : TypeH2 a b d t i₀ i₁ κ) (hd : d = a) (i j : Fin 5) (hij : i ≠ j) :
     (∀ y y' : ℤ, (0, y) ∈ t i → (0, y') ∈ t j → y < y') ↔
@@ -314,7 +313,7 @@ theorem lemma40b (H : TypeH2 a b d t i₀ i₁ κ) (hd : d = a) (i j : Fin 5) (h
     have hne : w ≠ w' := fun e => hij (F.isTiling.tile_unique hw (e ▸ hw'))
     exact no_cross F hij.symm hw' hw hz' hz (by omega) (h z z' hz hz')
 
-/-- Lemma 40 (c), second sentence. PROVISIONAL. Source: `report-4.md`, Lemma 40 (c)
+/-- Lemma 40 (c), second sentence. Source: `report-4.md`, Lemma 40 (c)
 (line 315): "A vertical tile with spine column 0 has a cells in column 0 and t in
 column a - 1; with spine column a - 1, t and a." For `d = a` the box of a vertical
 tile has the columns `[0, a)`. -/

@@ -18,8 +18,7 @@ Both entry statements assume `q ≤ p` (the closure file exchanges the axes of
 By (Full) both runs of every mark are whole sides (`four_runs`), so the side
 equations (1) are equations between the widths `W_i` alone.
 
-Entry statements (binding): `four_O`, `four_N`. A proof unit may reshape the
-nodes marked PROVISIONAL.
+Entry statements (binding): `four_O`, `four_N`.
 
 Source: `report-A2.md`, section 4.
 -/
@@ -146,8 +145,7 @@ theorem n42_swaps (F : FrameN P p q a b t o x5 y5) (S : Four P p q) :
 connected part of `T_5` inside `box(T_1) = [0, W) x [0, H)` with a cell in the
 right column and a cell in the top row of that box does not exist, because
 `T_1` joins `(0, 0)` to `(W - 1, H - 1)` inside the same box (`interlace`).
-PROVISIONAL: a leaf of `n42_quadrants`; the unit chooses how the part of the
-path is given. -/
+This is the crossing argument used in `n42_quadrants`. -/
 theorem n42_quad_Q1 (F : FrameN P p q a b t o x5 y5) (S : Four P p q) (C : Finset Cell)
     (hC : EdgeConnected C) (hsub : C ⊆ t 4)
     (hbox : ∀ c ∈ C, c.1 < (o 0).W p q ∧ c.2 < (o 0).H p q) {x y : ℤ}

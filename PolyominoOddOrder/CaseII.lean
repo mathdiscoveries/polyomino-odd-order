@@ -12,9 +12,10 @@ public import PolyominoOddOrder.CaseII3
 # Case (II) of five copies is empty (`CaseII.lean`)
 
 No blueprint unit: the one statement of this file is proved from the entry
-statements of the units before it. It is Corollary 63 of `report-4.md`
-section 8 in its internal form, used by the frozen statement
-`corollary63_corners_in_distinct_tiles` and by `SearchBridge.lean`.
+statements of the units before it. The implication `corners_in_distinct_tiles`
+from Corollary 63 of `report-4.md`, section 8, proves the compared statement
+`proposition3_corners_in_distinct_tiles` in `MaxLeanOrderSearch.lean`.
+`CaseIClosure.lean` and `SearchBridge.lean` also use the implication.
 
 Source: `report-4.md`, section 8, Corollary 63 (lines 595-600).
 -/

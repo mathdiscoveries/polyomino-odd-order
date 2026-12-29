@@ -18,8 +18,8 @@ Re-exports all 20 non-vacuous compared theorems of `Challenge.lean` directly fro
 Proposition 4 holding for any polyomino and any number of tiles `k`), and
 `PolyominoOddOrder.MaxLeanOrderSearch` (the 12 additional non-vacuous v2
 statements: formal `HasOrder`, Corollary 66, Theorem 8 for all `n` and
-`1 ≤ n ≤ 460`, Proposition 3 in non-vacuous Case (II) form, order-1/2/3/5
-witnesses, and the disconnected 5-copy witness).
+`1 ≤ n ≤ 460`, Proposition 3 in non-vacuous Case (II) form, witnesses for orders 1 and 2 and
+exclusions of orders 3 and 5, and the disconnected 5-copy witness).
 
 All 1,072 declarations explicitly listed in `PolyominoOddOrder/Verify.lean`
 (including all 20 compared theorems) depend exclusively on subsets of Lean's

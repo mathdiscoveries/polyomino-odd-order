@@ -48,9 +48,10 @@ Build (Lake 5.0 has no `-j`):
 
     nice -n 15 env LEAN_NUM_THREADS=1 lake build PolyominoOddOrder.Main
 
-The default target (`lake build`) builds the root, which imports the library
-(`Basic` and `Main`) and none of `Spec`, `Sanity` or `Verify` (section 2). `Main.lean` and `Challenge.lean` declare
-the same names, so they cannot be imported together; see section 2.
+The `lake build` defaults include the library root. Its imports were
+`Basic` and `Main` in v1 and now also include `Witness` and the four MaxLean
+modules. `Main.lean` and `Challenge.lean` share the seven original theorem
+names, so they cannot be imported together (section 2).
 
 ## 2. Comparator: the form of the target statements
 
@@ -79,11 +80,10 @@ comparison is the kernel check above, recorded in `PolyominoOddOrder/receipt.jso
 
     python3 tools/comparator_check.py .
 
-**Last step (made).** The root file imports `PolyominoOddOrder.Basic` and
-`PolyominoOddOrder.Main`, and not `Spec`, `Sanity` or `Verify`. `Verify.lean`
-imports `PolyominoOddOrder.Main` in place of the Spec (its `#print axioms` lines
-stay). `Sanity.lean` imports `PolyominoOddOrder.Main` in place of the Spec;
-in the second increment its receipts for 57(a), 57(b) and 59+60 used Corollary
+**Last step in v1.** The root file imported `PolyominoOddOrder.Basic` and
+`PolyominoOddOrder.Main`. `Verify.lean` and `Sanity.lean` imported
+`PolyominoOddOrder.Main` directly in v1. Both now import the library root
+`PolyominoOddOrder`. In the second increment the `Sanity.lean` receipts for 57(a), 57(b) and 59+60 used Corollary
 63's proof, and in the third those three statements and Corollary 63 left the
 Spec (`SPEC-CHANGES.md`), so their receipts went with them. The
 three changes go together: when `Sanity` imports `Main` while the root still

@@ -31,7 +31,7 @@ Pure-kernel Lean 4 formalizations (`0 sorry`, `0 native_decide`, standard axioms
     from `(a, b)`, prototype `T₁`, and three square symmetries `h₂, h₃, h₄`, with
     `T₅` as the complement.
 - **Section 4 (Case (I): The Sides of the Rectangle)**:
-  - `lemma48_enclosure` (`lem:enclosure`): exact paper form for any cell path `γ`
+  - `lemma48_enclosure` (`lem:enclosure`): stronger form for any list of cells `γ`
     in `T`, any union of components `Ω` of `R \ γ`, and any of the four pairs of
     horizontal/vertical directions `(dirX, dirY)`.
   - `proposition49_sides` (`prop:sides`): complete classification of the sides
@@ -735,14 +735,18 @@ theorem corollary17_placement (P : Finset Cell) (hP : IsPolyomino P) (hnr : ¬ I
     · exact absurd (Or.inr hi) hnot
     · exact hi
 
-/-! ## Lemma 48 (`lem:enclosure`): Exact paper statement for path `γ` and union of components `Ω` -/
+/-! ## Lemma 47 (`lem:enclosure`), generalized to a list `γ` and a union of components `Ω` -/
 
 /-- `Ω` is a union of connected components of `A`: it is a subset of `A` that is
 closed under adjacency inside `A`. -/
 def IsUnionOfComponents (A Ω : Finset Cell) : Prop :=
   Ω ⊆ A ∧ ∀ c ∈ Ω, ∀ d ∈ A, Adj c d → d ∈ Ω
 
-/-- **Lemma 48 (`lem:enclosure`)**: Exact statement of the paper.
+/-- **Lemma 47 (`lem:enclosure`)**. The following is a specialization of the Lean result.
+Lean requires only a list in T, T′ in the board, disjointness, connectivity of T′
+and the component, ray, side and meeting conditions. The paper takes two tiles
+and a boundary-to-boundary path.
+
 Let `T, T' ⊆ R(a, b)` be disjoint with `T'` edge-connected, let `γ` be a cell
 path in `T` (so `γ.toFinset ⊆ T`), and let `Ω` be a union of connected
 components of `R(a, b) \ γ.toFinset`. Fix a horizontal direction `dirX` (`false`
@@ -887,9 +891,9 @@ theorem lemma48_enclosure {a b : ℤ} {T T' Ω : Finset Cell} {γ : List Cell}
       unfold height; rw [hspan, Int.card_Icc, Int.toNat_of_nonneg (by omega)]; omega
   exact ⟨hsub, hw, hh, not_congruent_of_smaller hw hh⟩
 
-/-! ## Proposition 49 (`prop:sides`): Sides `T₅` can meet -/
+/-! ## Proposition 48 (`prop:sides`): Sides `T₅` can meet -/
 
-/-- **Proposition 49 (`prop:sides`)**: In case (I), the left-over tile `T₅` meets
+/-- **Proposition 48 (`prop:sides`)**: In case (I), the left-over tile `T₅` meets
 no side of `R`, or exactly one side, or two opposite sides. Moreover:
 - if it meets the left and right sides, then `p = max (width P) (height P) = a < b`,
   `q = min (width P) (height P) ≤ a - 1`, `box(T₅)` is `a × q`, and every corner

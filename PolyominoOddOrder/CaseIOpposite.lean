@@ -12,8 +12,9 @@ public import PolyominoOddOrder.ThreeCopy
 # Case (I): the fifth tile does not meet two opposite sides (`CaseIOpposite.lean`)
 
 Blueprint unit I2. `report-4.md`, section 7: Proposition 57 (d), Proposition 58
-(the fifth tile across the rectangle), Proposition 60, and with Corollary 59 the
-internal form `free_tile_one_side` of the frozen statement (g).
+(the fifth tile across the rectangle), and Proposition 60. Together with
+Corollary 59, Proposition 60 gives the first conjunct of
+`proposition6_free_tile_one_side` in `MaxLeanOrderSearch.lean`.
 
 The binding statement of this file is `free_tile_one_side`. Every node of the file
 is proved; it uses `sides_are_intervals`, `corner_tile_sides`,
@@ -489,7 +490,7 @@ open CaseIOpposite
 
 /-! ## Proposition 57 (d) -/
 
-/-- Proposition 57 (d). PROVISIONAL. Source: `report-4.md`, Proposition 57 (d)
+/-- Proposition 57 (d). Source: `report-4.md`, Proposition 57 (d)
 (line 510): "If T_5 meets two opposite sides, say the left and the right one, then
 p = a < b, box(T_5) is a wide and q high, and every corner tile has a box q wide
 and a high with q <= a - 1." In case (I) with five tiles, every tile other than
@@ -683,7 +684,7 @@ theorem free_row (_D : PatternD P a b t i₅) {y₅ : ℤ}
 
 /-! ### Proposition 58 -/
 
-/-- Proposition 58 (a). PROVISIONAL. Source: `report-4.md`, Proposition 58 (a)
+/-- Proposition 58 (a). Source: `report-4.md`, Proposition 58 (a)
 (line 528): "Every cell of T_1 or T_2 has a cell of T_5 strictly above it in its
 column; every cell of T_3 or T_4 has one strictly below." Proof: `crossing`
 ("a connected set that avoids T_5 and contains (0, 0) and a cell of the top side
@@ -856,7 +857,7 @@ theorem prop58b_weak (D : PatternD P a b t i₅) {y₅ : ℤ}
       omega
   omega
 
-/-- Proposition 58 (c). PROVISIONAL. Source: `report-4.md`, Proposition 58 (c)
+/-- Proposition 58 (c). Source: `report-4.md`, Proposition 58 (c)
 (line 530): "P contains neither long side of its box in full." Proof idea (line
 536): a full bottom row of `box(T_5)` gives `y_5 = a` and a 3-copy tiling of
 `[0, a) x [a, b)` by `T_5`, `T_3`, `T_4`; the report cites Proposition 27, and
@@ -944,7 +945,7 @@ theorem prop58c (D : PatternD P a b t i₅) {y₅ : ℤ}
       · exact absurd (D.tiling.tile_unique h2 h) (hi 2)
       · exact (D.rows_top h hp).1
 
-/-- Proposition 58 (b). PROVISIONAL. Source: `report-4.md`, Proposition 58 (b)
+/-- Proposition 58 (b). Source: `report-4.md`, Proposition 58 (b)
 (line 529), with `q = height (t i₅)`, `[y₅, y₅ + q)` the rows of `box(T_5)` and
 `m = b - y₅ - q`: "T_5 meets neither the bottom nor the top side.
 a + 1 - q <= y_5 <= a - 1 and a + 1 - q <= m <= a - 1. The rows [0, y_5) lie in T_1
@@ -991,7 +992,7 @@ theorem mem_tile_iff {i : Fin 5} {g : GridIso} (hg : (t i₅).image g.apply = t 
   rw [← hg]
   exact g.apply_injective.mem_finset_image
 
-/-- Proposition 58 (d), first sentence. PROVISIONAL. Source: `report-4.md`,
+/-- Proposition 58 (d), first sentence. Source: `report-4.md`,
 Proposition 58 (d) (line 531): "Each corner tile T_i puts a corner cell K_i of
 box(P) on its corner of R". With `g` an isometry carrying `T_5` onto the corner
 tile, the preimage `K_i` of the corner of `R` is one of the four corner cells of
@@ -1060,7 +1061,7 @@ theorem prop58d (D : PatternD P a b t i₅) {y₅ : ℤ}
       simp only at e1 e2
       omega
 
-/-- Proposition 58 (e), in row counts. PROVISIONAL. Source: `report-4.md`,
+/-- Proposition 58 (e), in row counts. Source: `report-4.md`,
 Proposition 58 (e) (line 532): the rows below `y_5` are shared by `T_1` and `T_2`
 ("u[c_1(j)] + u[c_2(j)] = a for 0 <= j < y_5"), and "In row y_5 each of T_1, T_2
 has a cell". -/
@@ -1629,9 +1630,9 @@ theorem free_tile_not_opposite (P : Finset Cell) (hP : IsPolyomino P)
   · exact hh hs' hs
   · exact hv hs hs'
 
-/-- Corollary 59 with Proposition 60: the internal statement behind the frozen
-`corollary59_proposition60_free_tile_one_side`, with the Spec's conclusion (no
-two different sides are both met). Sources: `report-4.md`, Corollary 59
+/-- `proposition6_free_tile_one_side` in `MaxLeanOrderSearch.lean` uses this
+lemma for its first conjunct and derives the zero-or-one alternative from it.
+Sources: `report-4.md`, Corollary 59
 (line 542) and Proposition 60 (line 553). Two different sides are adjacent or
 opposite. -/
 theorem free_tile_one_side (P : Finset Cell)

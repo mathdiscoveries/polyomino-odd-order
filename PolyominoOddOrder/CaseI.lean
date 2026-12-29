@@ -20,9 +20,9 @@ component of a cell in `R` minus `T` lies in its component in `R` minus `gamma`,
 condition (i) of the lemma passes to it, and the proof is the same. No list of
 cells is then needed.
 
-The binding statements of this file are `sides_are_intervals` and
-`corner_tile_sides`, the internal forms of the frozen statements (f), and
-`free_tile_not_adjacent`. The last two are corollaries of
+The main results here are the compared theorem `sides_are_intervals` and
+the two lemmas `corner_tile_sides` and `free_tile_not_adjacent`.
+The last two are corollaries of
 `corner_mem_of_adjacent_sides`: in any tiling by a polyomino, a tile that meets two
 adjacent sides holds the corner cell between them (no case (I), any number of
 tiles). It is the argument of Proposition 57 (b) and of Corollary 59, which the
@@ -414,8 +414,9 @@ theorem bottom_is_interval (P : Finset Cell) (hP : IsPolyomino P) (k : ℕ) (a b
     · have h' := CaseI.bpos_left ha h0 hcR'.2.2
       omega
 
-/-- Proposition 57 (a): the internal statement behind the frozen
-`proposition57a_sides_are_intervals`, for any number of tiles. Source:
+/-- The compared form of Proposition 4 allows any number of tiles.
+`proposition4_sides_are_intervals` in `MaxLeanOrderSearch.lean` specializes
+it to five copies in Case (I). Source:
 `report-4.md`, Proposition 57 (a) (line 507): "Every tile meets every side of R in
 an interval of cells (possibly empty)." Proof idea: `bottom_is_interval` for the
 tilings `IsTiling.flipY`, `IsTiling.transpose` and both. -/
@@ -544,8 +545,8 @@ theorem CaseI.corner_mem_sides {a b : ℤ} {j : Fin 4} (h : corner a b j ∈ R a
   · exact ⟨mem_topRow.2 ⟨h, rfl⟩, mem_rightCol.2 ⟨h, rfl⟩⟩
   · exact ⟨mem_leftCol.2 ⟨h, rfl⟩, mem_topRow.2 ⟨h, rfl⟩⟩
 
-/-- Proposition 57 (b): the internal statement behind the frozen
-`proposition57b_corner_tile_sides`. Source: `report-4.md`, Proposition 57 (b)
+/-- This lemma proves `proposition5_corner_tile_sides` in
+`MaxLeanOrderSearch.lean`. Source: `report-4.md`, Proposition 57 (b)
 (line 508): "A corner tile meets only the two sides at its corner." Proof: a side
 not at the corner `j` is adjacent to one that is, so `corner_mem_of_adjacent_sides`
 puts a second corner cell in the tile. -/

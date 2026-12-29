@@ -23,7 +23,7 @@ barrier (4) (`o53_four`), `p = q` (`o53_sq`), and for a tall `T_5` the cases (a)
 | (7), (8) of case (c) | `SetupC.h7`, `SetupC.h8` |
 
 Entry statements (binding): `o53_four`, `o53_sq` (used by `ThreeOWide.lean`) and
-`o53_tall`. A proof unit may reshape the nodes marked PROVISIONAL.
+`o53_tall`.
 
 Source: `report-A2.md`, section 5.3.
 -/
@@ -163,8 +163,7 @@ structure SetupB (P : Finset Cell) (p q a b : ℤ) (o : Fin 5 → Orient) (x5 : 
   h6 : ∀ c : ℤ, 0 ≤ c → c < 2 * p - 2 * q → colCount P c = q
 
 /-- `report-A2.md`, 5.3 (b), from "Lemma 5.1: on top a = 2p" to "(6) kappa_c = q
-for c < 2p - 2q. T_3 has u_3 = p, so its mark is E or A." PROVISIONAL (the unit
-may split it: dimensions; the cell `(p - 1, q)` and `x*`; (5); (6)). -/
+for c < 2p - 2q. T_3 has u_3 = p, so its mark is E or A." -/
 theorem o53_b_setup (F : FrameO P p q a b t o x5 y5) (S : ThreeFull P p q) (hq : q < p)
     (h4 : (o 4).swap = true) (h0 : (o 0).swap = false) (h1 : (o 1).swap = true)
     (h2 : (o 2).swap = false) (h3 : (o 3).swap = false) : SetupB P p q a b o x5 := by

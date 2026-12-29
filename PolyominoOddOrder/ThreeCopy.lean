@@ -13,7 +13,7 @@ public import PolyominoOddOrder.H1Top
 Blueprint unit T. Proposition 61 and Theorem 62 of `report-4.md` section 8: no
 rectangle is tiled by exactly three congruent non-rectangular polyominoes.
 
-This is printed prior work, credited to S. J. Maltby, "Trisecting a rectangle",
+This is printed prior work, credited to Samuel J. Maltby, "Trisecting a rectangle",
 J. Combin. Theory Ser. A 66 (1994) (`report.md`, section 3, lines 323-326); the
 proof formalized here is the reports' own second route.
 

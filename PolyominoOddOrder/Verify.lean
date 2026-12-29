@@ -10,9 +10,10 @@ public import PolyominoOddOrder
 /-!
 # `PolyominoOddOrder` complete axiom verification entrypoint
 
-Every public theorem exported across the `PolyominoOddOrder` import closure
-has its Lean 4 kernel axiom footprint printed below; the allowed set is
-`{propext, Classical.choice, Quot.sound}` (`allow_native_decide: false`).
+The Lean 4 kernel axiom footprint of each of the 1,072 declarations explicitly
+listed below is printed. Compiler-generated equation lemmas are not separately
+queried. The allowed set is `{propext, Classical.choice, Quot.sound}`
+(`allow_native_decide: false`).
 -/
 
 #print axioms PolyominoOddOrder.Adj.ne

@@ -6,7 +6,7 @@
     }
   ],
   "title": "Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem",
-  "description": "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims; zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) on tilings of a rectangle by congruent copies of one polyomino, proving Corollary A19 (no rectangle is tiled by five congruent copies of a non-rectangular polyomino), Corollary 66 (no polyomino has order 5), Theorem 8, and Theorem 62. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims; zero sorry in Solution.lean and library proofs, zero native_decide, standard axioms only) on tilings of a rectangle by congruent copies of one polyomino, proving, in the numbering of the paper, Theorem 1 (no rectangle is tiled by five congruent copies of a non-rectangular polyomino), Corollary 66 (no polyomino has order 5), Theorem 8, and Theorem 9 (the known three-copy theorem). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -45,6 +45,61 @@
     },
     {
       "identifier": "https://doi.org/10.1016/j.disc.2022.112800",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00029890.1984.11971517",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1006/jcta.1997.2860",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0097-3165(89)90082-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0097-3165(89)90084-8",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.46298/dmtcs.2313",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/bf03027292",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00026-014-0226-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2015.08.009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3917/pls.582.0070",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/s0021-9800(69)80044-x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0097-3165(94)90049-3",
       "relation": "references",
       "resource_type": "publication-article"
     }

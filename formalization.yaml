@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem"
-  description: "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean across 44 closure files, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims with zero sorry in library proofs, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Corollary A19 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 62 (three-copy theorem, independently proved), formal polyomino order (HasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including 1 <= n <= 460), Proposition 3 (four corners in distinct tiles), general Proposition 4 (sides_are_intervals), and the disconnected 5-copy witness. No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order"
+  description: "Lean 4.35 + Mathlib pure-kernel formalization of 20 compared statements (1,072 declarations explicitly listed in PolyominoOddOrder/Verify.lean across 44 closure files, covering all 4 of 4 main results, all 5 of 5 abstract claims, and all 66 of 66 numbered paper claims with zero sorry in library proofs, zero native_decide, and standard axioms only) on tilings of a rectangle by congruent copies of one polyomino (rotations and reflections allowed): Theorem 1 (no rectangle is tiled by five congruent non-rectangular polyominoes), Theorem 9 (three-copy theorem, independently proved), formal polyomino order (HasOrder, no polyomino of order 3 or 5, order-1 rectangular characterization, monomino order 1, L-tromino order 2), Theorem 8 / C5-T search theorem (no non-rectangular proper solution in the five search families for all n, including 1 <= n <= 460), Proposition 3 (four corners in distinct tiles), general Proposition 4 (sides_are_intervals), and the disconnected 5-copy witness. No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/polyomino-odd-order"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -24,12 +24,12 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (edition 2026-12-07-v4). Main results: 4 of 4 in Lean (100%);
+      The companion paper. Main results: 4 of 4 in Lean (100%);
       abstract claims: 5 of 5 in Lean (100%); all 66 of 66 numbered theorems,
       propositions, lemmas, and corollaries proved unconditionally in pure-kernel
       Lean 4.35 + Mathlib (1,072 declarations explicitly listed in
       PolyominoOddOrder/Verify.lean across 44 closure files, zero sorry in Solution.lean and library proofs, zero
-      native_decide, standard axioms only). Theorem 62 (three copies) is printed
+      native_decide, standard axioms only). Theorem 9 (three copies) is printed
       prior work and is listed below; the proof here is an independent proof.
       Theorem 8 (theorem8_no_nonrectangular_search_solution and
       theorem8_c5t_le_460) and formal polyomino order
@@ -37,6 +37,18 @@ sources:
       the pure Lean 4 kernel without relying on external search logs. AI systems
       generated and checked this work. No human mathematician has yet refereed
       the proof.
+  - title: "The Jordan Curve Theorem Via the Brouwer Fixed Point Theorem"
+    authors:
+      - "Ryuji Maehara"
+    id: "https://doi.org/10.1080/00029890.1984.11971517"
+    type: paper
+    location: "The American Mathematical Monthly 91 (1984), no. 10, 641–643"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      An earlier draft cited Maehara for the Jordan curve theorem.
+      Lemma 10 of the paper and PolyominoOddOrder.lemma10_interlacing
+      prove interlacing directly by counting crossings modulo two on the grid.
   - title: "Polyominoes of order 3 do not exist"
     authors:
       - "I. N. Stewart"
@@ -49,20 +61,22 @@ sources:
     note: >-
       Read in full. Its Theorem: if three congruent copies of a connected
       polyomino tile a rectangle, then the polyomino is itself rectangular
-      (reflections allowed). This contains the statement of Theorem 62. It calls
+      (reflections allowed). This contains the statement of Theorem 9. It calls
       the existence of odd orders greater than one an open question. Theorem
-      62 is proved here independently.
+      9 is proved here independently.
   - title: "Trisecting a rectangle"
     authors:
-      - "S. J. Maltby"
+      - "Samuel J. Maltby"
+    id: "https://doi.org/10.1016/0097-3165(94)90049-3"
     type: paper
-    location: "Journal of Combinatorial Theory, Series A 66 (1994)"
+    location: "Journal of Combinatorial Theory, Series A 66 (1994), 40-52"
     relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
-      Read in full by AI systems in this work. It generalises the
-      three-copy result to all trisections of a rectangle; Theorem 62 is its
-      polyomino case, proved here independently.
+      Read in full by AI systems in this work. Theorem 9 of the companion paper
+      (PolyominoOddOrder.theorem62_no_three_copy_tiling) independently proves
+      the polyomino case of the rectangularity conclusion of Maltby's Theorem
+      (p. 40).
   - title: "Some Open Problems in Polyomino Tilings"
     authors:
       - "Andrew Winslow"
@@ -75,7 +89,7 @@ sources:
       In Developments in Language Theory (DLT 2018). Read in full in the
       9-page author's copy (SHA-256 bf4bad6e6482ee54a4e48e6d3e2a10aefbed187a668eedcaaf46136ae8e99c9d),
       where the question is Open Problem 11: "Is there a polyomino of order 5?".
-      Corollary A19 and corollary67_no_polyomino_order_five of this package answer it
+      Theorem 1 and corollary67_no_polyomino_order_five of this package answer it
       using formal polyomino order (HasOrder). Citations here are scoped strictly to
       the author's copy; the LNCS published pagination was not consulted.
   - title: "Tiling Rectangles and Half Strips with Congruent Polyominoes"
@@ -103,16 +117,16 @@ sources:
   - title: "No polyomino with at most 24 cells tiles a rectangle with exactly 5, 7 or 9 copies"
     authors:
       - "fransys-code (GitHub account)"
-    id: "https://github.com/fransys-code/polyomino-odd-rectangles"
+    id: "https://github.com/fransys-code/math-computations/tree/HEAD/polyomino-odd-rectangles"
     type: other
-    location: "GitHub repository, created 2026-11-22"
+    location: "Folder polyomino-odd-rectangles of the GitHub repository math-computations (2026); first read at an earlier address"
     relationship: background
     author_endorsement: not-contacted
     note: >-
       README read. An exhaustive computer search: no non-rectangular polyomino
-      with at most 24 cells tiles a rectangle with exactly 5, 7 or 9 copies (its
-      French summary says that size 24 is still running). It calls the general
-      question open and says the search has not been checked by a third party.
+      with at most 24 cells tiles a rectangle with exactly 5, 7 or 9 copies. It calls
+      7 and 9 copies open and says that the search has not been checked by a
+      third party.
   - title: "Comment on MathOverflow question 11753, Cutting a rectangle into an odd number of congruent non-rectangular pieces"
     authors:
       - "Zomulgustar (MathOverflow user)"
@@ -122,9 +136,9 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: >-
-      Read in full. An exhaustive search of the non-rectangular polyominoes with
-      at most 13 cells found no rectangle tiled by 5, 7 or 9 copies, with "a few
-      13-ominos left".
+      Read in full. A search of the non-rectangular polyominoes with at most 13
+      cells, unfinished at 13 cells ("a few 13-ominos left"), found no rectangle
+      tiled by 5, 7 or 9 copies.
   - title: "Dissecting a square into congruent polygons"
     authors:
       - "Hui Rao"
@@ -157,9 +171,9 @@ sources:
       full; citations here are scoped strictly to arXiv:2104.04940v4 (the Elsevier
       typeset version was not consulted). It reports that
       Yuan, Zamfirescu and Zamfirescu verified the convex case for five tiles,
-      and that a conjecture attributed to Danzer, for five congruent polygons
-      that need not be convex, remains open. A polyomino that is not a rectangle
-      is not convex.
+      and, in this version of 22 November 2021, that a conjecture attributed to
+      Danzer, for five congruent polygons that need not be convex, remains open.
+      A polyomino that is not a rectangle is not convex.
   - title: "Similar dissection of sets"
     authors:
       - "Shigeki Akiyama"
@@ -173,15 +187,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Introduction, p. 1. Credits Maltby with the only dissection of a square into three congruent pieces; nothing on five copies."
-  - title: "Rectangular tileability and complementary tileability are undecidable"
-    authors:
-      - "Jed Yang"
-    id: "arXiv:1212.3380"
-    type: paper
-    location: "https://arxiv.org/abs/1212.3380"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch. Published/alternate record: doi:10.1016/j.ejc.2014.03.008."
   - title: "On Dividing a Rectangle"
     authors:
       - "Robert Dumitru"
@@ -238,6 +243,33 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "ZbMATH review. An infinite family of polyominoes of order eight; nothing on order five."
+  - title: "Polyominoes which tile rectangles"
+    authors:
+      - "Solomon W. Golomb"
+    id: "https://doi.org/10.1016/0097-3165(89)90082-4"
+    type: paper
+    location: "J. Combin. Theory Ser. A (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review; the article itself was not opened. Talon (arXiv:2002.11615, Theorem 4.4, p. 96) credits it with a polyomino of order n for every positive multiple n of four. Nothing on order five in the review."
+  - title: "A heptomino of order 76"
+    authors:
+      - "Karl A. Dahlke"
+    id: "https://doi.org/10.1016/0097-3165(89)90084-8"
+    type: paper
+    location: "J. Combin. Theory Ser. A (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "ZbMATH review. The even orders 92 and 76 of two particular polyominoes."
+  - title: "Tiling a Rectangle with Polyominoes"
+    authors:
+      - "Olivier Bodini"
+    id: "https://doi.org/10.46298/dmtcs.2313"
+    type: paper
+    location: "Discrete Math. Theor. Comput. Sci. Proc. (2003)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract. Bricks tiled by a family of polycubes are those tiled by a finite set of bricks; no result on order five."
   - title: "Mathematical entertainments: Tiling rectangles with polyominoes"
     authors:
       - "David Gale"
@@ -258,24 +290,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Abstract, as quoted in a scholar search; the article itself was not opened. Odd numbers of copies for particular L-shaped polyominoes, not five."
-  - title: "Polyominoes which tile rectangles"
-    authors:
-      - "Solomon W. Golomb"
-    id: "https://doi.org/10.1016/0097-3165(89)90082-4"
-    type: paper
-    location: "J. Combin. Theory Ser. A (1989)"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "ZbMATH review. Examples for every order that is a multiple of four; nothing on order five."
-  - title: "A heptomino of order 76"
-    authors:
-      - "Karl A. Dahlke"
-    id: "https://doi.org/10.1016/0097-3165(89)90084-8"
-    type: paper
-    location: "J. Combin. Theory Ser. A (1989)"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "ZbMATH review. The even orders 92 and 76 of two particular polyominoes."
   - title: "Dissecting the square into five congruent parts"
     authors:
       - "Liping Yuan"
@@ -287,15 +301,6 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "As reported in two papers read in full, by Rao, Ren and Wang and by Maldonado and Roldán-Pensado. Five congruent convex tiles of a square; a non-rectangular polyomino is not convex."
-  - title: "Packing a rectangle with congruent N-ominoes"
-    authors:
-      - "David A. Klarner"
-    id: "doi:10.1016/s0021-9800(69)80044-x"
-    type: paper
-    location: "https://doi.org/10.1016/s0021-9800(69)80044-x"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
   - title: "Inépuisables polyominos"
     authors:
       - "Jean-Paul Delahaye"
@@ -305,15 +310,24 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Text extracted from the public PDF, searched for the orders three and five. A popular article that states the theorem on three copies and says nothing on five."
-  - title: "Tiling a Rectangle with Polyominoes"
+  - title: "Rectangular tileability and complementary tileability are undecidable"
     authors:
-      - "Olivier Bodini"
-    id: "https://doi.org/10.46298/dmtcs.2313"
+      - "Jed Yang"
+    id: "arXiv:1212.3380"
     type: paper
-    location: "Discrete Math. Theor. Comput. Sci. Proc. (2003)"
+    location: "https://arxiv.org/abs/1212.3380"
     relationship: background
     author_endorsement: not-contacted
-    note: "Abstract. Bricks tiled by a family of polycubes are those tiled by a finite set of bricks; no result on order five."
+    note: "Background prior-work reference surfaced in litsearch. Published/alternate record: doi:10.1016/j.ejc.2014.03.008."
+  - title: "Packing a rectangle with congruent N-ominoes"
+    authors:
+      - "David A. Klarner"
+    id: "doi:10.1016/s0021-9800(69)80044-x"
+    type: paper
+    location: "https://doi.org/10.1016/s0021-9800(69)80044-x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations:
   - name: "No rectangle is tiled by five congruent copies of a non-rectangular polyomino (v1 Palomar registration)"
@@ -352,21 +366,26 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical verification was performed by the Lean 4 kernel; Palomar Comparator verification runs in the Palomar submission pipeline after submission, and no Palomar run report is pinned in this repository."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: >-
-    Lemma 3 is stated for the bottom side. Corollary A19 is stated as its
+    Some source labels are those of the project notes: Corollary 1a, Lemmas 2
+    and 3, Theorems 62, 21 and A18 and Corollary A19 are Corollary 11, Lemmas 12
+    and 13 and Theorems 9, 7, 2 and 1 of the paper. Lemma 3 is stated for the bottom side. Corollary A19 is stated as its
     sentence before the parentheses, which give its derivation. Theorem A18 and
     Proposition 3 are stated with the 5-copy tiling and corner condition inside
     the negation (matching hypothesis-satisfiability checks; Sanity.lean proves equivalence to
-    the implication forms). A rectangle is R a b, with lower-left cell (0, 0).
+    the implication forms). The integers a and b are arbitrary. If both are
+    positive, R a b is the rectangle with a columns, b rows and lower-left cell
+    (0, 0). Otherwise R a b is empty, and no tiling of it by k >= 1 copies of a
+    polyomino exists, since a tile is not empty.
 
 review:
   status: agent-reviewed
@@ -457,7 +476,7 @@ alignment:
       lean: "PolyominoOddOrder.lTromino_hasOrder_two"
       module: "Solution"
       status: proved
-      note: "The 3-cell L-tromino is non-rectangular and has order 2."
+      note: "The 3-cell L-tromino has order 2. The separate lemma lTromino_not_isRectangular proves that it is non-rectangular."
     - source: "Theorem 8 (no non-rectangular proper solution in the five search families, all n)"
       lean: "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution"
       module: "Solution"
@@ -472,7 +491,7 @@ alignment:
       lean: "PolyominoOddOrder.search_families_empty_small"
       module: "Solution"
       status: proved
-      note: "Unconditional emptiness of proper non-rectangular solutions for small n."
+      note: "For every placement numbering and every natural n <= 2, the five families I(5), H1(5), H2(5), H1(3) and H2(3) contain no tuples."
     - source: "Proposition 3 (four corners lie in four distinct tiles)"
       lean: "PolyominoOddOrder.proposition3_corners_in_distinct_tiles"
       module: "Solution"

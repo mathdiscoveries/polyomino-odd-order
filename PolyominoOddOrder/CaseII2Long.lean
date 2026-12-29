@@ -16,9 +16,7 @@ Propositions 33 and 34, Corollary 35). The other half (`b - a <= d`) is
 `CaseII2.lean`.
 
 The binding statements of this file are `proposition34` and `corollary35`.
-Everything else here is marked PROVISIONAL: it is the reports' intermediate
-lemma in the coordinates of `Spine.lean`, stated in the parts that later steps
-use, and the owner of the file may restate it.
+The intermediate lemmas use the coordinates of `Spine.lean`.
 
 Notation: `h = b - a`; `u_0 = colCount (t i₀) 0`, `u_1 = colCount (t i₀) (a - 1)`,
 `t = rowCount (t i₀) (d - 1)` (the size of the top row of `T`). A tile at the left
@@ -609,7 +607,7 @@ theorem ord_top (g : GridIso) (a b : ℤ) (h : g.boxY a = b - a) :
   split <;> omega
 
 /-- The mirror image of a layout is a layout with the two walls exchanged.
-PROVISIONAL (used for "and mirror images"). -/
+This handles "and mirror images". -/
 theorem mirror (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
     Layout31 a b d (fun i => (t i).image (GridIso.flipX a).apply) i₀
       (fun i => (GridIso.flipX a).comp ((κ i).comp (GridIso.flipX a))) w₂ w₁ z₂ z₁ := by
@@ -646,7 +644,7 @@ theorem mirror (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
     rw [e₃, f₃]
     omega
 
-/-- Proposition 31 (iii). PROVISIONAL. Source: `report-4.md`, Proposition 31 (line
+/-- Proposition 31 (iii). Source: `report-4.md`, Proposition 31 (line
 164): "Z_1 contains [0, a - d) x [d, h) and Z_2 contains [d, a) x [d, h); W_1
 contains [0, a - d) x [y_1 + a, b) and W_2 contains [d, a) x [y_2 + a, b)". -/
 theorem prop31_iii (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
@@ -704,7 +702,7 @@ theorem prop31_iii (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
     · have := L.bz₂ h
       omega
 
-/-- Proposition 31 (vi). PROVISIONAL. Source: `report-4.md`, Proposition 31 (lines
+/-- Proposition 31 (vi). Source: `report-4.md`, Proposition 31 (lines
 167, 169): "not both y_1 = h - a and y_2 = h - a ... Otherwise the line y = h is
 clean, and T, Z_1, Z_2 tile R(a, h) with T on row 0 and two vertical tiles, against
 Proposition 27". Proof idea: `IsTiling.lower_part`, then `three_copy`. -/
@@ -889,7 +887,7 @@ theorem y₂_le (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
   exact (L.bz₂ ((h3 (colCount (t i₀) (a - 1))).2 ⟨le_rfl, by omega⟩)).2.2.1
 
 
-/-- Lemma 32 (a). PROVISIONAL. Source: `report-4.md`, Lemma 32 (a) (line 186): "T
+/-- Lemma 32 (a). Source: `report-4.md`, Lemma 32 (a) (line 186): "T
 meets column 0 in rows 0, ..., u_0 - 1 exactly, and column a - 1 in rows
 0, ..., u_1 - 1." Proof idea: `interlace_left` on `T`, `Z_1`, `T`, `Z_1`. -/
 theorem lemma32a (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
@@ -897,7 +895,7 @@ theorem lemma32a (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
       ∀ y : ℤ, (a - 1, y) ∈ t i₀ ↔ 0 ≤ y ∧ y < colCount (t i₀) (a - 1) := by
   exact ⟨L.col0_T, L.colA_T⟩
 
-/-- Lemma 32 (b). PROVISIONAL. Source: `report-4.md`, Lemma 32 (b) (line 187):
+/-- Lemma 32 (b). Source: `report-4.md`, Lemma 32 (b) (line 187):
 column 0 reads `T`, `Z_1`, `W_1` from the bottom, so `y_1 <= u_0`. -/
 theorem lemma32b (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) :
     (κ z₁).boxY a ≤ colCount (t i₀) 0 ∧
@@ -1029,7 +1027,7 @@ theorem count_C' (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ z�
   exact colCount_of_interval (by omega) (L.colA_top_outer hw)
 
 
-/-- Lemma 32 (d), case A (`Z_1`, `W_1` outer). PROVISIONAL. Source: `report-4.md`,
+/-- Lemma 32 (d), case A (`Z_1`, `W_1` outer). Source: `report-4.md`,
 Lemma 32 (d) (line 190): `u_0 = y_1 = h - a`. -/
 theorem lemma32d_A (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ z₁).negX = false)
     (hw : (κ w₁).negX = false) :
@@ -1041,7 +1039,7 @@ theorem lemma32d_A (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ 
     (fun y => (L.w₁_spine hw y).symm.trans (h2 y)) (by omega)
   exact ⟨h1, by omega⟩
 
-/-- Lemma 32 (d), case B (`Z_1` outer, `W_1` inner). PROVISIONAL. Source:
+/-- Lemma 32 (d), case B (`Z_1` outer, `W_1` inner). Source:
 `report-4.md`, Lemma 32 (d) (line 191): `u_0 = y_1`, `t = h - y_1`, and Top is an
 end interval of `t` columns. -/
 theorem lemma32d_B (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ z₁).negX = false)
@@ -1074,7 +1072,7 @@ theorem lemma32d_B (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ 
     have h5 : rowCount (t i₀) (d - 1) = b - a - (κ z₁).boxY a := by omega
     exact ⟨h1, h5, Or.inl (by rw [h5]; exact h3)⟩
 
-/-- Lemma 32 (d), case C (`Z_1` inner, `W_1` outer). PROVISIONAL. Source:
+/-- Lemma 32 (d), case C (`Z_1` inner, `W_1` outer). Source:
 `report-4.md`, Lemma 32 (d) (line 192): `t = h - u_0`, and Top is the interval
 `sigma_1([u_0 - y_1, h - y_1))`. -/
 theorem lemma32d_C (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ z₁).negX = true)
@@ -1087,7 +1085,7 @@ theorem lemma32d_C (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ 
   rw [← place_eq]
   exact L.top_C hz hw x
 
-/-- Lemma 32 (d), case D (`Z_1`, `W_1` inner). PROVISIONAL. Source: `report-4.md`,
+/-- Lemma 32 (d), case D (`Z_1`, `W_1` inner). Source: `report-4.md`,
 Lemma 32 (d) (line 193): `y_1 = h - a`, `t = a`, `u_0 = u_1 = d` and `h = a + d`. -/
 theorem lemma32d_D (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ z₁).negX = true)
     (hw : (κ w₁).negX = true) :
@@ -1123,7 +1121,7 @@ theorem lemma32d_D (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz : (κ 
     colCount_of_interval (lo := colCount (t i₀) 0) (hi := b - a) (by omega) h3] at hc
   exact ⟨hy, ht, by omega, by omega, by omega⟩
 
-/-- Lemma 32a. PROVISIONAL. Source: `report-4.md`, Lemma 32a (line 214): "In the
+/-- Lemma 32a. Source: `report-4.md`, Lemma 32a (line 214): "In the
 layout of Proposition 31, if W_1 or W_2 is inner then a = 2d." -/
 theorem lemma32a_inner (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂)
     (h : (κ w₁).negX = true ∨ (κ w₂).negX = false) : a = 2 * d := by
@@ -1141,7 +1139,7 @@ theorem lemma32a_inner (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂)
 
 /-! ## Sections 5a, 5b: the ten pairs of wall cases -/
 
-/-- Case D is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 34 (line
+/-- Case D is excluded. Source: `report-4.md`, Proposition 34 (line
 226): "Lemma 32a gives a = 2d and Lemma 32 (d) gives h = a + d, so a + h = 5d,
 against Proposition 31 (i)." Covers every pair with D; the pairs with D' are its
 mirror images. -/
@@ -1216,7 +1214,7 @@ theorem full_end (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hw : (κ w�
     omega
 
 
-/-- The pair AA' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 33
+/-- The pair AA' is excluded. Source: `report-4.md`, Proposition 33
 (line 203): both `y_i = h - a`, against Proposition 31 (vi). -/
 theorem excl_AA (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = false)
     (hw₁ : (κ w₁).negX = false) (hz₂ : (κ z₂).negX = true) (hw₂ : (κ w₂).negX = true) :
@@ -1226,7 +1224,7 @@ theorem excl_AA (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ 
   rw [mirror_boxY L.vz₂] at h2
   exact L.prop31_vi ⟨h1.2, h2.2⟩
 
-/-- The pair BB' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 33
+/-- The pair BB' is excluded. Source: `report-4.md`, Proposition 33
 (line 203). -/
 theorem excl_BB (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = false)
     (hw₁ : (κ w₁).negX = true) (hz₂ : (κ z₂).negX = true) (hw₂ : (κ w₂).negX = false) :
@@ -1446,7 +1444,7 @@ theorem CC_lt (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z�
   exact L.uniq h1 h2 L.ne.1.2.2.2
 
 
-/-- The pair CC' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 33
+/-- The pair CC' is excluded. Source: `report-4.md`, Proposition 33
 (line 203) for `a - d >= d - 1` and Proposition 34 (lines 230-235), steps (1) to
 (5), for `a - d <= d - 2`. -/
 theorem excl_CC (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = true)
@@ -1465,7 +1463,7 @@ theorem excl_CC (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ 
     rw [mirror_boxY L.vz₁, mirror_boxY L.vz₂]
     exact h
 
-/-- The pair AB' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 34
+/-- The pair AB' is excluded. Source: `report-4.md`, Proposition 34
 (line 224): `W_2` inner gives `a = 2d`, and `y_1 = h - a` makes `W_1` its whole
 box. -/
 theorem excl_AB (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = false)
@@ -1674,7 +1672,7 @@ theorem AC_step4 (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ
   exact L.uniq c2 c1 L.ne.1.2.2.1
 
 
-/-- The pair AC' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 34
+/-- The pair AC' is excluded. Source: `report-4.md`, Proposition 34
 (lines 237-243), steps (1) to (4b). -/
 theorem excl_AC (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = false)
     (hw₁ : (κ w₁).negX = false) (hz₂ : (κ z₂).negX = false) (hw₂ : (κ w₂).negX = true) :
@@ -1693,7 +1691,7 @@ theorem excl_AC (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ 
   · rw [place_rev hk₁, place_rev hk₂] at h
     omega
 
-/-- The pair BC' is excluded. PROVISIONAL. Source: `report-4.md`, Proposition 34
+/-- The pair BC' is excluded. Source: `report-4.md`, Proposition 34
 (line 228). -/
 theorem excl_BC (L : Layout31 a b d t i₀ κ w₁ w₂ z₁ z₂) (hz₁ : (κ z₁).negX = false)
     (hw₁ : (κ w₁).negX = true) (hz₂ : (κ z₂).negX = false) (hw₂ : (κ w₂).negX = true) :

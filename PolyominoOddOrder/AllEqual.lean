@@ -19,8 +19,7 @@ The report's `e_i` (which direction of `box(P)` is horizontal at `T_i`) is
 `(o i).swap`; with equal marks, `e_i = e_j` is `o i = o j`
 (`SameMarks.eq_of_swap`).
 
-Entry statements (binding): `allEqual_N`, `allEqual_O`. The other nodes are the
-steps of the report; a proof unit may reshape those marked PROVISIONAL.
+Entry statements (binding): `allEqual_N`, `allEqual_O`.
 
 Source: `report-A2.md`, section 3.
 -/
@@ -315,7 +314,6 @@ Steps of the report: (1) `T_5` is the union of the sets `Q_i \ T_i`, and
 `(0, 0)` cannot pass the two segments); (4) every `Q_i \ T_i` is a rectangle
 with sides `k - x5`, `k - y5` at the centre; (5) from `Q_2` and `Q_4`,
 `k = 2 x5 = 2 y5`; (6) `T_5` is a `k x k` square, so `P` is a rectangle.
-PROVISIONAL: the unit may split this node along these steps.
 
 Route of the proof: steps (1) to (3) are `ll_centre`, `ll_full`, `ll_seg`,
 `ll_miss`; with them `P` is `box(P)` without `D_1` read through the code of

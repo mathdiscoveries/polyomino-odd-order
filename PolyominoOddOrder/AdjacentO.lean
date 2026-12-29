@@ -25,8 +25,7 @@ the reflection of `R a b` in its vertical midline, `(h, v, h, v)`,
 | (12) | `Setup12`, `o63_vvhh_12` |
 | profiles are 0 outside the box | `Frame5.colCount_zero`, `Frame5.rowCount_zero` |
 
-Entry statement (binding): `adj_O`. A proof unit may reshape the nodes marked
-PROVISIONAL.
+Entry statement (binding): `adj_O`.
 
 Source: `report-A2.md`, section 6.3.
 -/

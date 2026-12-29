@@ -300,7 +300,7 @@ theorem theorem8_c5t_le_460 (num : Placement → ℕ) (n : ℕ) (_hn1 : 1 ≤ n)
       IsSearchSolution num n a b w h X ∧ ¬ IsRectangular X :=
   theorem8_no_nonrectangular_search_solution num n
 
-/-- Section 6 observation (line 1917): for `n = 1` or `n = 2`, all five search
+/-- For `n = 1` or `n = 2`, all five search
 families are empty (`w ≥ 2`, `h ≥ 2`, and `n ≥ 3` are forced). -/
 theorem search_families_empty_small (num : Placement → ℕ) (n : ℕ) (hn : n ≤ 2)
     (a b w h : ℤ) :
@@ -335,7 +335,7 @@ theorem search_families_empty_small (num : Placement → ℕ) (n : ℕ) (hn : n 
 
 /-! ### Written proof of Theorem 7: direct reductions to `H1(k)` and `H2(k)`
 
-Lines 1935–1936 of the paper note that the Lean proof of `theorem21_search_bridge`
+Section 7 of Draft 3 (line 696) and Section 6 of Draft 2 (line 1918) note that the Lean proof of `theorem21_search_bridge`
 bypassed `H1` and `H2` using Case (II) exclusion. Below we formalize the direct
 written-proof reductions to `H1(k)` and `H2(k)` as well (Lemma 15 (b) and (c)). -/
 
@@ -452,7 +452,7 @@ private theorem exists_sorted_reindex {k : ℕ} (f : Fin k → ℕ) (hf : Functi
   have : (i : ℕ) < (j : ℕ) := hij
   omega
 
-/-- Direct written-proof reduction to `FamilyH1 k` (Lemma 15 (b) of Section 6):
+/-- Direct written-proof reduction to `FamilyH1 k` (`report-3.md` Lemma 15 (b); printed proof of Theorem 7 in Section 7 of Draft 3):
 any `TypeH1` tiling (`k ≥ 2`, with `k ≥ 3` when `d < a`) yields a non-rectangular
 proper solution of a tuple in `FamilyH1 k`. -/
 theorem familyH1_of_typeH1 (num : Placement → ℕ) (hnum : Function.Injective num)
@@ -608,7 +608,7 @@ theorem familyH1_of_typeH1 (num : Placement → ℕ) (hnum : Function.Injective 
         exact preimageAt_subset g ⟨1, by omega⟩ hmem1
       · simp [ite_eq_right hlt]
 
-/-- Direct written-proof reduction to `FamilyH2 k` (Lemma 15 (c) of Section 6):
+/-- Direct written-proof reduction to `FamilyH2 k` (`report-3.md` Lemma 15 (c); printed proof of Theorem 7 in Section 7 of Draft 3):
 any `TypeH2` tiling (`k ≥ 2`) yields a non-rectangular proper solution of a
 tuple in `FamilyH2 k`. -/
 theorem familyH2_of_typeH2 (num : Placement → ℕ) (hnum : Function.Injective num)

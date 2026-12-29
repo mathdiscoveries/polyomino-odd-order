@@ -15,23 +15,19 @@ Blueprint unit X. The discrete replacement of the topological fact (F) of
 (crossing) and the Remark after Lemma 56 of `report-4.md` (the boundary of a
 cut-off region). No topology is used: (F) is replaced by a parity count.
 
-**The count.** Let `l` be a chain of cells of `R a b` from a boundary cell `p` to a
-boundary cell `p'`. For a cell `c = (x, y)` not on `l`, count the steps of `l`
-that go between the columns `x - 1` and `x` in a row below `y` (`crossCount`),
-and add a correction for each end of `l` that lies in column 0 or in row 0
-(`endCorr`). The parity `walkPot` of the total is the same at two adjacent
-cells of `R a b` off `l` (`walkPot_adj`): a step of `l` enters or leaves the
-part of column `x` below `c` only sideways, since `c` is not on `l`. On the
-boundary of `R a b` the parity counts the ends of `l` passed on the way round
-from the corner `(0, 0)` (`walkPot_boundary`). So two boundary cells off `l`
-that are separated by exactly one end of `l` lie in different components of
-`R a b` minus `l`: that is Lemma 1.
+**The count.** Let `a, b ≥ 2` and let `l` be a chain of edge-adjacent cells in
+`R a b` from a boundary cell `p` to a boundary cell `p'`. At a cell `c = (x, y)`
+off the chain, `walkPot` counts the steps of `l` between columns `x - 1` and `x`
+below row `y` (`crossCount`) and adds a correction for each end (`endCorr`).
+By `walkPot_adj`, the count has the same parity at adjacent cells of `R a b`
+off the chain. By `walkPot_boundary`, at a boundary cell off the chain this
+parity is that of the number of ends passed on the counterclockwise walk
+from `(0, 0)` to the cell. An end at `(0, 0)` is passed last. So two boundary
+cells off the chain separated by exactly one end lie in different components
+of `R a b` minus the chain.
 
-The three binding statements of this file, used by every other unit, are
-`interlace` (Lemma 1), `crossing` (Corollary 1a) and `component_boundary`
-(the Remark). The definitions `crossCount`, `endCorr`, `walkPot` and the two
-statements about them are a proposed route, marked PROVISIONAL: the owner of
-this file may replace them, as long as the binding statements stay.
+The argument gives `interlace` (Lemma 1), `crossing` (Corollary 1a) and
+`component_boundary` (the Remark).
 
 Sources: `report.md` section 2, fact (F) (lines 54-66), Lemma 1 (lines 68-113),
 Corollary 1a (lines 115-132); `report-4.md` section 7, Remark after Lemma 56
@@ -128,16 +124,16 @@ theorem bpos_injective {a b : ℤ} (ha : 2 ≤ a) (hb : 2 ≤ b) {p q : Cell}
     (try rw [bpos_left ha (by omega : y' ≠ 0)] at h) <;>
     rw [Prod.mk.injEq] <;> omega
 
-/-! ## The parity count (PROVISIONAL route to `exists_separation`) -/
+/-! ## The parity count for `exists_separation` -/
 
-/-- PROVISIONAL. The number of steps of the chain `l` that go between the columns
+/-- The number of steps of the chain `l` that go between the columns
 `x - 1` and `x`, in either direction, in a row below `y`. -/
 def crossCount (l : List Cell) (x y : ℤ) : ℕ :=
   ((l.zip l.tail).filter fun uv =>
     decide (uv.1.2 = uv.2.2 ∧ uv.1.2 < y ∧
       ((uv.1.1 + 1 = x ∧ uv.2.1 = x) ∨ (uv.1.1 = x ∧ uv.2.1 + 1 = x)))).length
 
-/-- PROVISIONAL. The correction for an end `e` of the chain: an end in column 0
+/-- The correction for an end `e` of the chain: an end in column 0
 counts for the cells of column 0 above it, an end in row 0 (outside column 0)
 for the cells in the columns to its right. -/
 def endCorr (e c : Cell) : ℕ :=
@@ -145,7 +141,7 @@ def endCorr (e c : Cell) : ℕ :=
   else if e.2 = 0 then (if e.1 < c.1 then 1 else 0)
   else 0
 
-/-- PROVISIONAL. The count whose parity separates the two sides of the chain `l`
+/-- The count whose parity separates the two sides of the chain `l`
 from `p` to `p'`. -/
 def walkPot (l : List Cell) (p p' c : Cell) : ℕ :=
   crossCount l c.1 c.2 + endCorr p c + endCorr p' c
@@ -292,7 +288,7 @@ theorem walkPot_right {a b : ℤ} {l : List Cell} (hl : l.IsChain Adj) {p p' : C
   simp only [walkPot]
   omega
 
-/-- PROVISIONAL. The parity is the same at adjacent cells off the chain. This is
+/-- The parity is the same at adjacent cells off the chain. This is
 the step that replaces fact (F). Only the two cells and the two ends have to be in
 `R a b`; the chain between its ends may be anywhere. -/
 theorem walkPot_adj {a b : ℤ} {l : List Cell} (hl : l.IsChain Adj)
@@ -363,7 +359,7 @@ theorem endCorr_left {a b : ℤ} (ha : 2 ≤ a) (hb : 2 ≤ b) {e : Cell} (he : 
     (try rw [bpos_left ha (by omega : z ≠ 0)]) <;>
     (try split_ifs) <;> omega
 
-/-- PROVISIONAL. On the boundary the parity counts the ends of the chain passed on
+/-- On the boundary the parity counts the ends of the chain passed on
 the way round from `(0, 0)`, where an end at `(0, 0)` itself counts as passed last
 (position `2 (a - 1) + 2 (b - 1)`). The two ends may be equal. -/
 theorem walkPot_boundary {a b : ℤ} (ha : 2 ≤ a) (hb : 2 ≤ b) {l : List Cell}

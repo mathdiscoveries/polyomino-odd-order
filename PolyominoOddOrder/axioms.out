@@ -26,7 +26,7 @@
 'PolyominoOddOrder.CaseII2.NF38.W₁_box' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PolyominoOddOrder.CaseII2.NF38.Z₁_box' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PolyominoOddOrder.CaseII2.NF38.Z₁_col' depends on axioms: [propext, Quot.sound]
-'PolyominoOddOrder.CaseII2.NF38.Z₁_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyominoOddOrder.CaseII2.NF38.Z₁_spine' depends on axioms: [propext, Quot.sound]
 'PolyominoOddOrder.CaseII2.NF38.step3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PolyominoOddOrder.CaseII2.NF38.step4' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PolyominoOddOrder.CaseII2.NF38.tail' depends on axioms: [propext, Classical.choice, Quot.sound]

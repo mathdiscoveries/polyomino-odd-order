@@ -193,7 +193,7 @@ corners `corner a b 0`, ..., `corner a b 3`. -/
 def CornersInDistinctTiles (a b : ℤ) {k : ℕ} (t : Fin k → Finset Cell) : Prop :=
   ∀ (i : Fin k) (j j' : Fin 4), corner a b j ∈ t i → corner a b j' ∈ t i → j = j'
 
-/-! ## Frozen statements (proofs not part of this increment) -/
+/-! ## Frozen statements (a)–(d), proved in `Main.lean` -/
 
 /-- (a) Corollary 1a (crossing). Source: `report.md`, section 2, Corollary 1a
 (lines 117-119):
@@ -258,7 +258,7 @@ is a translate of one of these, and congruence is invariant under translation.
 "Three congruent non-rectangular polyominoes" is read as three tiles each
 congruent to one non-rectangular polyomino `P`.
 
-This is printed prior work, credited to S. J. Maltby, "Trisecting a rectangle",
+This is printed prior work, credited to Samuel J. Maltby, "Trisecting a rectangle",
 J. Combin. Theory Ser. A 66 (1994). `report.md`, section 3 (lines 323-326):
 
 > Maltby's paper has since been read in full: its Theorem (p. 40) is the statement above, for

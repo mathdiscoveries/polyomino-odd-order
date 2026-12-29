@@ -25,11 +25,10 @@ reflection of `R a b` in its vertical midline.
 | (17), (19) | in `o73_wide_left`, `o73_tall_right` |
 | "Let m_1 = A, m_3 = C (names)" | the half turn of `P`: `FrameO.flipPX`, `FrameO.flipPY`, `Opposite.turnP` (`o73_wide_c`) |
 
-The steps of 7.3 that are arithmetic on (1) are proved here (`o73_wide_a`,
-`o73_wide_b`, `o73_tall_b`, `o73_tall_a`); the open nodes are the cell and line
-arguments.
-
-Entry statement (binding): `opp_O`.
+The proof of `opp_O` uses `o73` to split section 7.3 into two cases.
+For a wide fifth tile, `o73_wide` combines the arithmetic of (1) with
+the cell and line arguments in `o73_wide_left` and `o73_wide_c`. For a
+tall fifth tile, `o73_tall` uses `o73_tall_right` and `o73_tall_c`.
 
 Source: `report-A2.md`, section 7.3.
 -/

@@ -10,16 +10,15 @@ public import PolyominoOddOrder.CaseIOpposite
 public import PolyominoOddOrder.CaseIClosure
 
 /-!
-# The frozen statements, proved (`Main.lean`)
+# Proofs of the seven original compared statements (`Main.lean`)
 
-The frozen statements of `Challenge.lean` under the Spec's names, each copied character
-for character from the Spec by `tools/gen_main.py` (see `BLUEPRINT.md`, section
-"Comparator") and proved from the internal statement of the library that
-carries the mathematics. No proof unit edits this file: a unit proves the
-internal statements, and the lines below do not change.
+This module proves statements (a)–(d), (h), (i) and (j) of `Challenge.lean`
+using the corresponding library theorems. `CaseI.lean` proves
+`sides_are_intervals` and `MaxLeanOrderSearch.lean` proves the other twelve
+compared statements. `Solution.lean` re-exports all twenty proofs.
 
-This module and `Challenge.lean` declare the same names and are never imported
-together.
+This module and `Challenge.lean` share the seven original theorem names and
+are never imported together.
 -/
 
 @[expose] public section
@@ -93,7 +92,7 @@ is a translate of one of these, and congruence is invariant under translation.
 "Three congruent non-rectangular polyominoes" is read as three tiles each
 congruent to one non-rectangular polyomino `P`.
 
-This is printed prior work, credited to S. J. Maltby, "Trisecting a rectangle",
+This is printed prior work, credited to Samuel J. Maltby, "Trisecting a rectangle",
 J. Combin. Theory Ser. A 66 (1994). `report.md`, section 3 (lines 323-326):
 
 > Maltby's paper has since been read in full: its Theorem (p. 40) is the statement above, for

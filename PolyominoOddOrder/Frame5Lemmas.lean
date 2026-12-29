@@ -11,18 +11,18 @@ public import PolyominoOddOrder.Frame5Tools
 # Case (I): lemmas shared by the case files (`Frame5Lemmas.lean`)
 
 Blueprint: no unit (third increment); every statement here is proved from the
-statements of `Frame5.lean`, `Frame5Sides.lean`, `Frame5Tools.lean`. The file
-belongs to the architect of the increment; a case unit that needs one more
-shared lemma states it in its own file.
+statements of `Frame5.lean`, `Frame5Sides.lean`, `Frame5Tools.lean`.
 
 * the corners of `box(P)` under the three symmetries of `P`
   (`cornerP_mem_flipPX`, `cornerP_mem_flipPY`, `cornerP_mem_transposeP`) and the
   normal forms `Four`, `Three`, `Adjacent`, `Opposite` under them;
 * marks: `Frame5.mark_mem`, the far ends of the two sides at a mark
-  (`Frame5.far_h`, `Frame5.far_v`), `SameMarks.eq_of_swap`;
-* `Frame5.normalize`: after renaming the corners of `box(P)` the set `S` of the
-  occupied corners is in one of the normal forms of `report-A2.md`, sections 3
-  to 7.
+  (`Frame5.far_h`, `Frame5.far_v`), `SameMarks.eq_of_swap`.
+
+In `CaseIClosure.lean`, `frame_absurd` moves an occupied corner of `box(P)`
+to `(0, 0)` by reflections as needed. Then `frame_absurd_c00` splits into
+the cases of `report-A2.md`, sections 3 to 7, according to which other
+corners are occupied.
 
 Source: `report-A2.md`, sections 1.2
 and 3 ("Consequences").

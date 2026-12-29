@@ -18,9 +18,7 @@ square box `d = a` is `CaseII3Square.lean`.
 The binding statement of this file is `theorem55`. Its proof below is complete
 given `theorem41` (`CaseII3Square.lean`), `counts_bottom_top`, `proposition53` and
 `proposition54`.
-Everything else is marked PROVISIONAL: the reports' intermediate lemma in the
-coordinates of `Spine.lean`, stated in the parts that later steps use; the owner
-of the file may restate it.
+The intermediate lemmas use the coordinates of `Spine.lean`.
 
 Not on the path to Theorem 55 and not stated here (`report-4.md`, line 476: "For
 G = H section 5g is a second route to the same exclusion (Corollary 51); the wall
@@ -188,7 +186,7 @@ private theorem low_middle (H : TypeH2 a b d t i₀ i₁ κ) {x y : ℤ} (hx : 0
     omega
   · exact h
 
-/-- Corollary 42. PROVISIONAL (not used by Theorem 55 beyond `d < a`). Source:
+/-- Corollary 42. Source:
 `report-4.md`, Corollary 42 (line 335): "In case (II.3): 2 <= d < a <= min(3d, b - 2),
 and every vertical tile has s <= y_i <= h - s". -/
 theorem corollary42 (H : TypeH2 a b d t i₀ i₁ κ) {s : ℤ} (hs : FullRows (t i₀) a s) :
@@ -359,7 +357,7 @@ private theorem low_mem_flipX {S : Finset Cell} {x y : ℤ} :
     rw [GridIso.flipX_apply]
     simp
 
-/-- Lemma 43 (a). PROVISIONAL. Source: `report-4.md`, Lemma 43 (a) (line 347): "T
+/-- Lemma 43 (a). Source: `report-4.md`, Lemma 43 (a) (line 347): "T
 meets column 0 in the rows [0, u_0) and column a - 1 in [0, u_1)". (What it says
 about `T'` follows by `TypeH2.top_mem`.) -/
 theorem lemma43a (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) :
@@ -384,7 +382,7 @@ so that it ends at row `b - 1 - s`. Source: `report-4.md`, section 5e (line 343)
 def upperTiles (a b s : ℤ) (κ : Fin 5 → GridIso) (i₀ i₁ : Fin 5) : Finset (Fin 5) :=
   Finset.univ.filter fun i => i ≠ i₀ ∧ i ≠ i₁ ∧ (κ i).boxY a = b - a - s
 
-/-- Lemma 43 (b). PROVISIONAL. Source: `report-4.md`, Lemma 43 (b) (line 348): "T'
+/-- Lemma 43 (b). Source: `report-4.md`, Lemma 43 (b) (line 348): "T'
 has no cell in row s and T none in row b - 1 - s. A bottom tile and a top tile
 exist." -/
 theorem lemma43b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
@@ -530,7 +528,7 @@ private theorem lemma43_three (H : TypeH2 a b d t i₀ i₁ κ) {s : ℤ}
     · exact two' p r hp hr hpr h (two q r hq hr hqr h')
     · exact two' p q hp hq hpq h h'
 
-/-- Lemma 43 (c). PROVISIONAL. Source: `report-4.md`, Lemma 43 (c) (line 349):
+/-- Lemma 43 (c). Source: `report-4.md`, Lemma 43 (c) (line 349):
 "h >= 2s + 1; so no tile is both." -/
 theorem lemma43c (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
     (hs : FullRows (t i₀) a s) : 2 * s + 1 ≤ b - a := by
@@ -1179,7 +1177,7 @@ private theorem prop44_stack (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s 
       prop44_mirror_fullRows hs, hv, hw, ⟨hu₀, hu₁⟩, ⟨huv, huw, hvw⟩, hall, hbs, ?_, ?_, ?_, ?_,
       ?_, ?_, ?_⟩ <;> omega
 
-/-- Proposition 44. PROVISIONAL. Source: `report-4.md`, Proposition 44 (line 355):
+/-- Proposition 44. Source: `report-4.md`, Proposition 44 (line 355):
 "In case (II.3) with d < a the row ranges [y_i, y_i + a) of any two vertical tiles
 overlap. So 2s + 1 <= h <= a + 2s - 1". -/
 theorem proposition44 (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
@@ -1508,8 +1506,8 @@ private theorem lemma45_top_col (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) 
   · simp only [ite_true, sub_zero, h1]
     omega
 
-/-- Lemma 45 (a), numeric part, at column 0. PROVISIONAL and UNSURE of the best
-form. Source: `report-4.md`, Lemma 45 (a) (lines 373-377): with `u'_0` the number of
+/-- Lemma 45 (a), numeric part, at column 0.
+Source: `report-4.md`, Lemma 45 (a) (lines 373-377): with `u'_0` the number of
 cells of `T'` in column 0, the vertical tiles with `x_i = 0` are none (state o,
 `u_0 + u'_0 = b`), one with spine column 0 (alpha, `y = u_0`, `u_0 + u'_0 = h`),
 one with spine column `d - 1` (beta, `t = a + h - u_0 - u'_0`) or two (gamma,
@@ -1688,7 +1686,7 @@ private theorem lemma45_t_bounds (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a)
     unfold rowCount
     omega
 
-/-- Lemma 45 (b). PROVISIONAL and UNSURE of the best form. Source: `report-4.md`,
+/-- Lemma 45 (b). Source: `report-4.md`,
 Lemma 45 (b) (line 378): "G = H: with K = u_0 + u_1 the two walls are in the same
 state, (o, o) with K = b, (alpha, alpha) with K = h, or (beta, beta) with
 t = a + h - K." Stated as: no wall has two vertical tiles, and the three numeric
@@ -1756,7 +1754,7 @@ theorem lemma45b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
 
 /-! ## Section 5g: end rows against spines -/
 
-/-- Lemma 48 (a). PROVISIONAL. Source: `report-4.md`, Lemma 48 (a) (line 407): for
+/-- Lemma 48 (a). Source: `report-4.md`, Lemma 48 (a) (line 407): for
 vertical tiles `X`, `Y` with `y_X <= y_Y`, the top row of `X` does not contain the
 spine column of `Y`, and the bottom row of `Y` does not contain the spine column
 of `X`. -/
@@ -1774,7 +1772,7 @@ theorem lemma48a (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {v w : Fin 5} (
   · intro h
     exact hvw (high_unique H (high_spine H hv₀ hv₁ (by omega) (by omega)) h)
 
-/-- Lemma 48 (b). PROVISIONAL. Source: `report-4.md`, Lemma 48 (b) (line 408): "If X
+/-- Lemma 48 (b). Source: `report-4.md`, Lemma 48 (b) (line 408): "If X
 and Y have the spine on the same side of the box, then
 |c_X - c_Y| >= min(u_0, u_1)." -/
 theorem lemma48b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {v w : Fin 5} (hv₀ : v ≠ i₀)
@@ -1803,7 +1801,7 @@ theorem lemma48b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {v w : Fin 5} (
     rw [hb] at h2
     omega
 
-/-- Lemma 48 (c). PROVISIONAL. Source: `report-4.md`, Lemma 48 (c) (line 409):
+/-- Lemma 48 (c). Source: `report-4.md`, Lemma 48 (c) (line 409):
 "min(u_0, u_1) <= a - d." -/
 theorem lemma48c (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) :
     min (colCount (t i₀) 0) (colCount (t i₀) (a - 1)) ≤ a - d := by
@@ -1835,7 +1833,7 @@ theorem lemma48c (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) :
 
 /-! ## Section 5h: the extreme rows -/
 
-/-- Lemma 52 (a), the count. PROVISIONAL. Source: `report-4.md`, Lemma 52 (a)
+/-- Lemma 52 (a), the count. Source: `report-4.md`, Lemma 52 (a)
 (line 445): the cells of row `s` outside `T` are the bottom rows of the bottom
 tiles, the cells of row `b - 1 - s` outside `T'` are the top rows of the top
 tiles, and `G` maps the first set onto the second; so the two sets have the same
@@ -1902,7 +1900,7 @@ theorem lemma52a (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
   rw [H.top_rowCount, show b - 1 - (b - 1 - s) = s by ring] at e2
   omega
 
-/-- Lemma 52 (b), first sentence. PROVISIONAL. Source: `report-4.md`, Lemma 52 (b)
+/-- Lemma 52 (b), first sentence. Source: `report-4.md`, Lemma 52 (b)
 (line 446): "If u_0 = u_1 then P = Q = 1." -/
 theorem lemma52b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
     (hs : FullRows (t i₀) a s) (hu : colCount (t i₀) 0 = colCount (t i₀) (a - 1)) :
@@ -1929,7 +1927,7 @@ theorem lemma52b (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {s : ℤ}
     exact_mod_cast heq
   omega
 
-/-- Lemma 52 (c). PROVISIONAL. Source: `report-4.md`, Lemma 52 (c) (line 447): "If
+/-- Lemma 52 (c). Source: `report-4.md`, Lemma 52 (c) (line 447): "If
 two vertical tiles X, Y have y_X = y_Y, the box of X does not contain the column
 c_Y." -/
 theorem lemma52c (H : TypeH2 a b d t i₀ i₁ κ) (hda : d < a) {v w : Fin 5} (hv₀ : v ≠ i₀)

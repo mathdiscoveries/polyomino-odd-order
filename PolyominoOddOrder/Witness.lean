@@ -17,8 +17,8 @@ Two definitions of the trusted surface on small inputs, each proved by
 * corner 2 of `R 2 6`, the corner opposite `(0, 0)`, is the cell `(1, 5)`.
 
 `Verify.lean` prints their axioms. `Sanity.lean` holds the same two tests
-among many others; this file imports only `Defs`, so the import closure of
-`Verify.lean` is that of `Main`, this file and `Verify.lean` itself.
+among many others. This file imports only `Defs`. `Verify.lean` imports the
+library root `PolyominoOddOrder`, which re-exports `Witness`.
 -/
 
 @[expose] public section
