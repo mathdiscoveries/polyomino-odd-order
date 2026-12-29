@@ -19,17 +19,18 @@ The paper's list of its claims ties no statement to a program.
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib.
+The timed runs used Python 3.11.2.
+The Python import scan found matplotlib.
 
 A folder that the paper names is here inside `paper/`: `data/` is `paper/data/`.
 
 The paper also names files that are not here. Not complete, or not here at all: `data/`.
 
-These files belong to the edition 2026-12-28-v10 of the paper.
+These files belong to the edition 2026-12-29-v11 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `5fc37336c05307df0a37ee66ea72696726aea4f3aba6ad678f544230d020d12c`; of this copy: `2610e77ef1226a3ac0fbd1515fbdd66f1ddb7a541f842a319f43c95b16ae6e85`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
