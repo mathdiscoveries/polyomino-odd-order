@@ -33,7 +33,7 @@ Every theorem must depend only on the three standard axioms:
 #print axioms PolyominoOddOrder.lemma2_no_opposite_corners
 #print axioms PolyominoOddOrder.lemma3_adjacent_corners_full_row
 
-/-! ## Section 1 & Section 6: Order, Theorem 8 (all n and 1 ≤ n ≤ 460), Propositions 3–6, Witnesses -/
+/-! ## Section 1, Section 5, Section 7 & Section 8: Order (Corollary 66), Theorem 8 (all n and 1 ≤ n ≤ 460), Propositions 3–6, Witnesses -/
 #print axioms PolyominoOddOrder.corollary67_no_polyomino_order_five
 #print axioms PolyominoOddOrder.theorem8_no_nonrectangular_search_solution
 #print axioms PolyominoOddOrder.theorem8_c5t_le_460

@@ -114,7 +114,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "PolyominoOddOrder/Sanity.lean",
   "source_files": 46,
-  "sources_sha256": "2e0c7f11381ebd1ea77ef4dd1fd6df9a33dadc376be0410e3cc92e5f654538ae",
+  "sources_sha256": "9d376f51e39e6ba69bbe497d61b10f10f3bf95cdeafa0e80f58c6b09189f7d96",
   "per_file_sha256": {
     "PolyominoOddOrder.lean": "7f073cddaf175042c90dd7158a3c41395878fd7d9a8235e73750970f90cb23f3",
     "PolyominoOddOrder/AdjacentN.lean": "f0b41b8419701244e031d3a9440119bfa188f4b897e2d477edb4eff5f7f38c46",
@@ -145,7 +145,7 @@
     "PolyominoOddOrder/Main.lean": "3cf7de3332ea3ccb15db3665b54dd3fe54671fe4fef38bb90abf2114aa98e9f0",
     "PolyominoOddOrder/MaxLeanCaseI.lean": "933b2244e10bb28f75ee2450be6c9738226246cc759fbeaccee05a349bb588b1",
     "PolyominoOddOrder/MaxLeanCaseII.lean": "00705d0a4a97ba68f1b711a8b234973d97dc02688e37a006e8e9dcf9d3e4ccf8",
-    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
+    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "22797d170736d95399c10a7dd5b265f22cc0e471cb5ba2a87cc103e4550b6e7a",
     "PolyominoOddOrder/MaxLeanSetup.lean": "ec2b3c4c84c8e99a1197b51af1aacfb12f2c01cab2dd761c5b61b1204ca56ef7",
     "PolyominoOddOrder/OppositeN.lean": "a7304dc8a591778982b689783a027aff2723f3a42a22cdb200d265f1dcf94e59",
     "PolyominoOddOrder/OppositeO.lean": "af0c3b8b84ffdd112cad1c410c9b3cec37446da655a785d21349a04ffe4807da",
@@ -160,7 +160,7 @@
     "PolyominoOddOrder/ThreeOWide.lean": "0aeb90b594e7b2a4de8fe2442c6aa0975805dbcad8f7d609756e1e3b19200a94",
     "PolyominoOddOrder/Tiling.lean": "9e2ff1fce902b856edd377b78e402ec5ee19bf5e9ab34393979fc82d17c39320",
     "PolyominoOddOrder/Verify.lean": "9f2c40b270be79a0cd6395a4cb6bcad0e209b3968bc0746569230c8d01a25fd7",
-    "PolyominoOddOrder/VerifyMaxLean.lean": "7d2f145473ec98257b139416a79b9bf5ada01eba39396c240deccf7e7d983c19",
+    "PolyominoOddOrder/VerifyMaxLean.lean": "b130da1ff374e909fbcb42a2ab68fe4fcb78843f56e6030510f90c5143d5e177",
     "PolyominoOddOrder/Witness.lean": "0d0bcea8c98163266af55b1e16bb9ee3c6ee298dc19ac8363f3452a07a2fa8a7"
   },
   "inputs_sha256": {
@@ -194,7 +194,7 @@
     "PolyominoOddOrder/Main.lean": "3cf7de3332ea3ccb15db3665b54dd3fe54671fe4fef38bb90abf2114aa98e9f0",
     "PolyominoOddOrder/MaxLeanCaseI.lean": "933b2244e10bb28f75ee2450be6c9738226246cc759fbeaccee05a349bb588b1",
     "PolyominoOddOrder/MaxLeanCaseII.lean": "00705d0a4a97ba68f1b711a8b234973d97dc02688e37a006e8e9dcf9d3e4ccf8",
-    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
+    "PolyominoOddOrder/MaxLeanOrderSearch.lean": "22797d170736d95399c10a7dd5b265f22cc0e471cb5ba2a87cc103e4550b6e7a",
     "PolyominoOddOrder/MaxLeanSetup.lean": "ec2b3c4c84c8e99a1197b51af1aacfb12f2c01cab2dd761c5b61b1204ca56ef7",
     "PolyominoOddOrder/OppositeN.lean": "a7304dc8a591778982b689783a027aff2723f3a42a22cdb200d265f1dcf94e59",
     "PolyominoOddOrder/OppositeO.lean": "af0c3b8b84ffdd112cad1c410c9b3cec37446da655a785d21349a04ffe4807da",

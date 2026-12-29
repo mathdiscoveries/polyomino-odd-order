@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "2e0c7f11381ebd1ea77ef4dd1fd6df9a33dadc376be0410e3cc92e5f654538ae",
+  "sources_sha256": "9d376f51e39e6ba69bbe497d61b10f10f3bf95cdeafa0e80f58c6b09189f7d96",
   "scope": {
     "axiom_reports": 1072,
     "specification_definitions": 57,

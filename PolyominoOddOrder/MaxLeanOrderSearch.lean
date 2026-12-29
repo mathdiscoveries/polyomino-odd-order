@@ -745,7 +745,7 @@ theorem proposition6_free_tile_one_side (P : Finset Cell) (hP : IsPolyomino P)
   · push Not at hex
     exact Or.inl hex
 
-/-! ## 4. Connectedness cannot be dropped (paper intro Python box) -/
+/-! ## 4. Connectedness cannot be dropped (paper Section 8 Python box) -/
 
 /-- The 6-cell disconnected prototype `{0, 3} × {0, 1, 3}` from the paper's
 "Connectedness Cannot Be Dropped" box. -/

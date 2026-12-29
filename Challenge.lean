@@ -599,7 +599,7 @@ def monomino : Finset Cell := {(0, 0)}
 /-- The L-tromino `{(0, 0), (1, 0), (0, 1)}`. -/
 def lTromino : Finset Cell := {(0, 0), (1, 0), (0, 1)}
 
-/-- The 6-cell disconnected prototile from the paper's Section 1 check box. -/
+/-- The 6-cell disconnected prototile from the paper's Section 8 check box. -/
 def discProto : Finset Cell :=
   {(0, 0), (0, 1), (0, 3), (3, 0), (3, 1), (3, 3)}
 

@@ -6156,193 +6156,6 @@
       ]
     },
     {
-      "path": "PolyominoOddOrder/MaxLeanOrderSearch.lean",
-      "source_sha256": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
-      "source_lines": 793,
-      "reader_sha256": "ed4ff89ead6327644848b472cf0ae871279b01cc181f7cd13e94bff99cbdc9c3",
-      "reader_lines": 793,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "e193dd1bbe2a2bcf7a681de5c51c7cc6fa54062f3041b74404058eecc4c2457f",
-      "dossier_code_sha256": "bf9d2fe56bc0e200f35af1d35113d66e519902a872dcdcdf032294a6f8962996",
-      "dossier_doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "mod_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          127,
-          false,
-          "decl_doc"
-        ],
-        [
-          142,
-          false,
-          "mod_doc"
-        ],
-        [
-          142,
-          false,
-          "decl_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          168,
-          false,
-          "decl_doc"
-        ],
-        [
-          204,
-          false,
-          "decl_doc"
-        ],
-        [
-          208,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "mod_doc"
-        ],
-        [
-          289,
-          false,
-          "decl_doc"
-        ],
-        [
-          343,
-          false,
-          "decl_doc"
-        ],
-        [
-          493,
-          false,
-          "decl_doc"
-        ],
-        [
-          575,
-          false,
-          "mod_doc"
-        ],
-        [
-          575,
-          false,
-          "decl_doc"
-        ],
-        [
-          579,
-          false,
-          "decl_doc"
-        ],
-        [
-          585,
-          false,
-          "decl_doc"
-        ],
-        [
-          592,
-          false,
-          "decl_doc"
-        ],
-        [
-          608,
-          false,
-          "mod_doc"
-        ],
-        [
-          608,
-          false,
-          "decl_doc"
-        ],
-        [
-          610,
-          false,
-          "decl_doc"
-        ],
-        [
-          616,
-          false,
-          "decl_doc"
-        ]
-      ]
-    },
-    {
       "path": "PolyominoOddOrder/MaxLeanSetup.lean",
       "source_sha256": "ec2b3c4c84c8e99a1197b51af1aacfb12f2c01cab2dd761c5b61b1204ca56ef7",
       "source_lines": 983,
@@ -8802,18 +8615,60 @@
       ]
     },
     {
+      "path": "PolyominoOddOrder/VerifyMaxLean.lean",
+      "source_sha256": "b130da1ff374e909fbcb42a2ab68fe4fcb78843f56e6030510f90c5143d5e177",
+      "source_lines": 113,
+      "reader_sha256": "b130da1ff374e909fbcb42a2ab68fe4fcb78843f56e6030510f90c5143d5e177",
+      "reader_lines": 113,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7d2f145473ec98257b139416a79b9bf5ada01eba39396c240deccf7e7d983c19",
+      "dossier_code_sha256": "5b79010bac68e64736404f21adccba6ae9b7bb69c4527adc7324153ff6ad8ad1",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "PolyominoOddOrder/fidelity.json",
       "source_sha256": "7426778b77aeef1f562953a8b73f45db86f17f50c5b26c85c9f546df50ce9ee2",
       "source_lines": 353,
-      "reader_sha256": "1e04d73908f531444d26582ba418c26784363165998b7fd5ca3eaf356d625182",
+      "reader_sha256": "d9857eb99c17d09deb34241e7353a4fb21789a1e27f5b8f15ddf938b4e064d85",
       "reader_lines": 316,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "PolyominoOddOrder/receipt.json",
-      "source_sha256": "fcd78231cead9b26631e915ee665d8c810c76f2ecd4b1aada09fbe0df5257306",
-      "source_lines": 15876,
-      "reader_sha256": "4224308f6d7cb30218fbac5b48c9642dc5336df3b18d1566fbb9846a5f50c674",
+      "source_sha256": "a31fb78c2c2cb158328aa49eee394008fd00492728332754f50bf988a71a2c77",
+      "source_lines": 15879,
+      "reader_sha256": "acbeb9d25fa44c187e8465ae3e08216ff0d35965b1da4a7d0d60b946e3c197a4",
       "reader_lines": 15110,
       "summary": "standalone reader metadata export"
     },
