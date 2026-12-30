@@ -41,6 +41,35 @@ Section 5 (`sec:caseone-end`) of the paper:
 15. `proposition64_c1_adj_o` (`prop:c1-adj-o`)
 16. `proposition65_c1_opp_n` (`prop:c1-opp-n`)
 17. `proposition66_c1_opp_o` (`prop:c1-opp-o`)
+
+**Numbers in the paper and in Lean.** For the items 47 to 66 of the paper, the number
+in the Lean name is one higher, 48 to 67. The 17 items of this file are:
+
+| paper | Lean |
+|---|---|
+| Lemma 49 (`lem:runs`) | `lemma50_runs` |
+| Lemma 50 (`lem:mirror`) | `lemma51_mirror` |
+| Lemma 51 (`lem:roworder`) | `lemma52_roworder` |
+| Lemma 52 (`lem:barrier`) | `lemma53_barrier` |
+| Lemma 53 (`lem:symmetry`) | `lemma54_symmetry` |
+| Lemma 54 (`lem:strip`) | `lemma55_strip` |
+| Proposition 55 (`prop:c1-equal`) | `proposition56_c1_equal` |
+| Corollary 56 (`cor:c1-two-used`) | `corollary57_c1_two_used` |
+| Proposition 57 (`prop:c1-four`) | `proposition58_c1_four` |
+| Lemma 58 (`lem:same-orientation`) | `lemma59_same_orientation` |
+| Proposition 59 (`prop:c1-three-n`) | `proposition60_c1_three_n` |
+| Proposition 60 (`prop:c1-three-o`) | `proposition61_c1_three_o` |
+| Lemma 61 (`lem:adj-free`) | `lemma62_adj_free` |
+| Proposition 62 (`prop:c1-adj-n`) | `proposition63_c1_adj_n` |
+| Proposition 63 (`prop:c1-adj-o`) | `proposition64_c1_adj_o` |
+| Proposition 64 (`prop:c1-opp-n`) | `proposition65_c1_opp_n` |
+| Proposition 65 (`prop:c1-opp-o`) | `proposition66_c1_opp_o` |
+
+The other three are Lemma 47 (`lem:enclosure`), `lemma48_enclosure`, and
+Proposition 48 (`prop:sides`), `proposition49_sides`, both in
+`PolyominoOddOrder/MaxLeanSetup.lean`, and Corollary 66 (`cor:order`),
+`corollary67_no_polyomino_order_five`, in
+`PolyominoOddOrder/MaxLeanOrderSearch.lean`.
 -/
 
 @[expose] public section

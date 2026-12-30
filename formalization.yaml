@@ -70,13 +70,19 @@ sources:
     id: "https://doi.org/10.1016/0097-3165(94)90049-3"
     type: paper
     location: "Journal of Combinatorial Theory, Series A 66 (1994), 40-52"
-    relationship: independently-proves
+    relationship: adapts
     author_endorsement: not-contacted
     note: >-
       Read in full by AI systems in this work. Theorem 9 of the companion paper
       (PolyominoOddOrder.theorem62_no_three_copy_tiling) independently proves
       the polyomino case of the rectangularity conclusion of Maltby's Theorem
-      (p. 40).
+      (p. 40). The written proof of Case (I) of five copies uses that case: its
+      strip argument (Lemma 54 of the companion paper) arrives at a rectangle
+      tiled by exactly three copies, which the three-copy theorem excludes. In
+      Lean this step rests on PolyominoOddOrder.Frame5.T5_bottom, which applies
+      PolyominoOddOrder.three_copy, the library theorem from which
+      theorem62_no_three_copy_tiling is derived, so no result of Maltby's is
+      assumed.
   - title: "Some Open Problems in Polyomino Tilings"
     authors:
       - "Andrew Winslow"
@@ -120,25 +126,32 @@ sources:
     id: "https://github.com/fransys-code/math-computations/tree/HEAD/polyomino-odd-rectangles"
     type: other
     location: "Folder polyomino-odd-rectangles of the GitHub repository math-computations (2026); first read at an earlier address"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
       README read. An exhaustive computer search: no non-rectangular polyomino
       with at most 24 cells tiles a rectangle with exactly 5, 7 or 9 copies. It calls
       7 and 9 copies open and says that the search has not been checked by a
-      third party.
+      third party. Theorem 1 of the companion paper
+      (PolyominoOddOrder.corollaryA19_no_five_copy_tiling) independently proves
+      the five-copy part of this reported result, without a search and for every
+      number of cells. Nothing is proved here about 7 or 9 copies.
   - title: "Comment on MathOverflow question 11753, Cutting a rectangle into an odd number of congruent non-rectangular pieces"
     authors:
       - "Zomulgustar (MathOverflow user)"
     id: "https://mathoverflow.net/questions/11753#comment587390_12239"
     type: web discussion
     location: "MathOverflow, comment of 2016-04-27 on an answer"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
       Read in full. A search of the non-rectangular polyominoes with at most 13
       cells, unfinished at 13 cells ("a few 13-ominos left"), found no rectangle
-      tiled by 5, 7 or 9 copies.
+      tiled by 5, 7 or 9 copies. The comment gives no code or proof. Theorem 1 of
+      the companion paper (PolyominoOddOrder.corollaryA19_no_five_copy_tiling)
+      independently proves the five-copy part of this reported result, without a
+      search and for every number of cells. Nothing is proved here about 7 or 9
+      copies.
   - title: "Dissecting a square into congruent polygons"
     authors:
       - "Hui Rao"
@@ -202,9 +215,13 @@ sources:
     id: "https://arxiv.org/abs/1808.06481"
     type: paper
     location: "arXiv:1808.06481"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Read in full. Proves that no square is trisected into non-rectangular congruent pieces; three copies only."
+    note: >-
+      Read in full. Proves that no square is trisected into non-rectangular congruent
+      pieces (Corollary 4); three copies only. Theorem 9 of the companion paper
+      (PolyominoOddOrder.theorem62_no_three_copy_tiling) independently proves the
+      case of polyomino pieces, and proves it for every rectangle R(a, b).
   - title: "On monohedral tilings of a regular polygon"
     authors:
       - "Bushra Basit"

@@ -37,6 +37,19 @@ Pure-kernel Lean 4 formalizations (`0 sorry`, `0 native_decide`, standard axioms
   - `proposition49_sides` (`prop:sides`): complete classification of the sides
     `T₅` can meet (0, 1, or 2 opposite sides) together with the exact box
     dimensions `(a, q)` and `(q, a)` (and the transposed bottom/top case).
+
+**Numbers in the paper and in Lean.** For the items 47 to 66 of the paper, the number
+in the Lean name is one higher, 48 to 67. Two of them are in this file:
+
+| paper | Lean |
+|---|---|
+| Lemma 47 (`lem:enclosure`) | `lemma48_enclosure` |
+| Proposition 48 (`prop:sides`) | `proposition49_sides` |
+
+Items 49 to 65 are `lemma50_runs` to `proposition66_c1_opp_o`, listed one by one in
+`PolyominoOddOrder/MaxLeanCaseI.lean`. Corollary 66 (`cor:order`) is
+`corollary67_no_polyomino_order_five` in `PolyominoOddOrder/MaxLeanOrderSearch.lean`.
+The other names listed above have the paper's own numbers.
 -/
 
 @[expose] public section

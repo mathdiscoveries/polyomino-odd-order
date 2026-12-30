@@ -34,10 +34,11 @@ stay as internal theorems (section 4).
 | library files added | 36 | `tools/stats.py .` |
 | nodes (Lean theorems) | 989 | same |
 | proved | 989 | same |
-| open (`sorry`) | 0 | same; the build of every module prints 7 sorry warnings, all from the Spec stubs |
+| open (`sorry`) | 0 | same; historical (v1): the build of every module printed 7 sorry warnings, all from the stubs of the seven-statement Spec |
 | target statements restated and derived from internal nodes | 7 of 7 | `Main.lean` has no `sorry` of its own |
 | target statements proved (no `sorryAx` in `Verify.lean`) | 7 of 7 | `Verify.lean`: every line shows `propext`, `Classical.choice`, `Quot.sound` only |
-| kernel comparator, `Main` against `Spec` | 7 theorems, 56 constants, 0 mismatches | the Lean verification CLI (section 2); the current comparison is recorded in `PolyominoOddOrder/receipt.json` (`kernel_fidelity`) |
+| historical (v1): kernel comparator, `Main` against `Spec` | 7 theorems, 56 constants, 0 mismatches | the Lean verification CLI (section 2), on the seven-statement Spec |
+| current: kernel comparator, library root `PolyominoOddOrder` against `Challenge.lean` | 20 theorems, 57 definitions, 0 mismatches | `PolyominoOddOrder/receipt.json` (`kernel_audit`) |
 | block quotations checked against the reports | 33 of 33 found | `tools/quote_check.py . R1 R2 R3 R4 A2 sources/excerpts.md` |
 
 "Derived" means: each target statement has a Lean proof from the internal
@@ -55,6 +56,19 @@ names, so they cannot be imported together (section 2).
 
 ## 2. Comparator: the form of the target statements
 
+**Current comparison.** The statement file is `Challenge.lean`. The check compares
+it with the library root `PolyominoOddOrder`, and
+`PolyominoOddOrder/receipt.json` records 20 theorems, 57 definitions and no
+mismatch (`kernel_audit`). The build by name is now:
+
+    lake build PolyominoOddOrder Challenge Solution PolyominoOddOrder.Sanity PolyominoOddOrder.Verify
+
+**Historical comparison (v1).** The statement file was the module
+`PolyominoOddOrder.Spec` with 7 statements, all proved in `Main.lean`. That
+comparison covered 7 theorems and 56 constants. Below, "the Spec" is that file. It is
+no longer in the package, and the same check now takes `Challenge.lean` in its
+place.
+
 `the Lean verification CLI` (function `run_kernel_surface_and_comparator` of
 Reported external computations (not included in this standalone package)) loads the Spec module and the library root in two separate
 environments and compares, by name, the kernel type of every Spec theorem and the
@@ -63,11 +77,19 @@ structural equality of kernel terms: binder names and binder kinds count. So:
 
 * The proved library declares the Spec's own names in the Spec's namespace and
   never imports `Challenge.lean`.
-* `Defs.lean` is the Spec's definition part, copied character for character by
+* Two files of the library supply the definitions of `Challenge.lean`.
+  `PolyominoOddOrder/MaxLeanOrderSearch.lean` declares six of them:
+  `TilesRectangle`, `HasOrder`, `monomino`, `lTromino`, `discProto` and
+  `discTiles`. `PolyominoOddOrder/Defs.lean` declares all the others.
+* `Defs.lean` is the definition part of the v1 Spec, copied character for character by
   `tools/gen_defs.py`. `Main.lean` is the Spec's 7 statements with their doc
   comments, copied by `tools/gen_main.py`, each followed by a one-line proof
-  from an internal node. Neither file is edited by hand. If the Spec gains a definition, rerun `gen_defs.py`; if it gains a
-  statement, `gen_main.py` stops until its proof table has an entry for it.
+  from an internal node. Neither file is edited by hand. In v1 a new definition of
+  the Spec meant a rerun of `gen_defs.py`, and at a new statement `gen_main.py`
+  stopped until its proof table had an entry for it. Neither script fits the
+  present `Challenge.lean`: `gen_defs.py` would also copy the six definitions of
+  `MaxLeanOrderSearch.lean`, and `gen_main.py` stops at the 13 statements added
+  in v2.
 * No proof unit touches `Defs.lean`, `Main.lean`, `Challenge.lean`, `Sanity.lean`,
   `Verify.lean` or the fidelity records.
 
@@ -88,13 +110,15 @@ comparison is the kernel check above, recorded in `PolyominoOddOrder/receipt.jso
 Spec (`SPEC-CHANGES.md`), so their receipts went with them. The
 three changes go together: when `Sanity` imports `Main` while the root still
 imports the Spec, the gate's audit of the root fails on the clash of names
-between the Spec and `Defs`. The default target (`lake build`) is then the
-proved library alone; `Spec`, `Sanity` and `Verify` are built by name:
+between the Spec and `Defs`. In v1 the default target (`lake build`)
+was the proved library alone, and `Spec`, `Sanity` and `Verify` were built by name
+(historical command; the current one is at the top of this section):
 
     lake build PolyominoOddOrder PolyominoOddOrder.Spec PolyominoOddOrder.Sanity PolyominoOddOrder.Verify
 
-`check-lean -f` builds the root, the Spec and Sanity itself, runs `Verify`, and
-compares the root against the Spec. Until Theorem A18 and Corollary A19 have
+`check-lean -f` builds the root, the statement file (`Spec` in v1, now
+`Challenge.lean`) and Sanity itself, runs `Verify`, and
+compares the root against the statement file. Until Theorem A18 and Corollary A19 have
 no open node, their lines in `Verify` show `sorryAx` and the gate does not bind
 them. Every merge of
 a proof changes `sources_sha256` of `fidelity.json`, which covers all `.lean`
