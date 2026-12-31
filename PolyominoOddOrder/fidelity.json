@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "1254e37c57aaa0defcf8aff18fbeb7f22ebf5d4310154bb8c5d5da19df29bb89",
+  "sources_sha256": "bbf5515c24a5afabe39baf0130bf22d12b7d10e96b38223b7170cb01c0192b04",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -10,48 +10,6 @@
     "supporting": 1052,
     "note": "PolyominoOddOrder/Verify.lean runs #print axioms on 1,072 declarations: the 20 library theorems that prove the statements compared in Challenge.lean and 1,052 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
-  "footgun_signoffs": [
-    {
-      "declaration": "PolyominoOddOrder.FamilyH1",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b, w, h have type Int in Challenge.lean, so b - 1, a + h - 1, a - h, and b - a are integer subtractions rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.FamilyH2",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b, w, h have type Int in Challenge.lean, so a + h - 1, b - h, b - 2, a - h, and b - a - 1 are integer subtractions rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.FamilyI",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b, w, h have type Int in Challenge.lean, so w + h - 1 is integer subtraction rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.boxSymm",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: w, h have type Int and c has type PolyominoOddOrder.Cell (Int x Int) in Challenge.lean, so w - 1 - c.1 and h - 1 - c.2 are integer subtractions rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.corner",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b have type Int in Challenge.lean, so a - 1 and b - 1 are integer subtractions rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.lemma2_no_opposite_corners",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b have type Int in Challenge.lean, so a - 1 and b - 1 are integer subtractions rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.lemma3_adjacent_corners_full_row",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b have type Int in Challenge.lean, so a - 1 is integer subtraction rather than truncating Nat subtraction."
-    },
-    {
-      "declaration": "PolyominoOddOrder.sides_are_intervals",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: a, b have type Int in Challenge.lean, so b - 1 and a - 1 are integer subtractions rather than truncating Nat subtraction."
-    }
-  ],
   "claims": [
     {
       "id": "C1",
@@ -63,7 +21,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollaryA19_no_five_copy_tiling_nonvacuous",
-      "justification": "PolyominoOddOrder.corollaryA19_no_five_copy_tiling quantifies over every P : Finset PolyominoOddOrder.Cell satisfying PolyominoOddOrder.IsPolyomino P and ¬ PolyominoOddOrder.IsRectangular P, all a b : Int, and all t : Fin 5 → Finset PolyominoOddOrder.Cell, proving ¬ PolyominoOddOrder.IsTiling P a b t where PolyominoOddOrder.Congruent uses all eight symmetries in PolyominoOddOrder.GridIso plus integer translation. Proved via PolyominoOddOrder.no_five_copy in PolyominoOddOrder/CaseIClosure.lean, with arbitrary translated rectangles equivalent by PolyominoOddOrder.tilesTranslatedRectangle_iff."
+      "justification": "PolyominoOddOrder.corollaryA19_no_five_copy_tiling (in PolyominoOddOrder/Main.lean) quantifies over every nonempty 4-neighbor edge-connected finite cell set (PolyominoOddOrder.IsPolyomino) that is not equal to its bounding box (PolyominoOddOrder.IsRectangular), all integers a and b, and every 5-tuple of cell sets, proving ¬ PolyominoOddOrder.IsTiling under full grid isometries (PolyominoOddOrder.GridIso, including all 8 dihedral symmetries and integer translations). Arbitrary translated grid rectangles are proved equivalent by PolyominoOddOrder.tilesTranslatedRectangle_iff."
     },
     {
       "id": "C2",
@@ -75,11 +33,11 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.theoremA18_no_case_one_tiling_nonvacuous",
-      "justification": "PolyominoOddOrder.theoremA18_no_case_one_tiling proves ¬ (PolyominoOddOrder.IsTiling P a b t ∧ PolyominoOddOrder.CornersInDistinctTiles a b t) for every non-rectangular polyomino P, all integers a and b, and every 5-tuple t, via PolyominoOddOrder.case_one_absurd in PolyominoOddOrder/CaseIClosure.lean. Equivalence with the implication form is checked by PolyominoOddOrder.Sanity.theoremA18_form_iff in PolyominoOddOrder/Sanity.lean."
+      "justification": "PolyominoOddOrder.theoremA18_no_case_one_tiling (in PolyominoOddOrder/Main.lean) rules out PolyominoOddOrder.IsTiling ∧ PolyominoOddOrder.CornersInDistinctTiles for every non-rectangular polyomino P, all integers a and b, and every 5-tuple t, via PolyominoOddOrder.case_one_absurd (in PolyominoOddOrder/CaseIClosure.lean). Classical equivalence with the implication form is proved by PolyominoOddOrder.Sanity.theoremA18_form_iff."
     },
     {
       "id": "C3",
-      "is_main": false,
+      "is_main": true,
       "informal_statement": "Let P be a non-rectangular polyomino and let T₁,…,T₅ be a 5-copy tiling of a\n> rectangle R(a,b) by P. Then no tile contains two of the four corner cells of\n> R(a,b). So the four corner cells lie in four distinct tiles.",
       "lean_theorem": "PolyominoOddOrder.proposition3_corners_in_distinct_tiles",
       "lean_statement_sha256": "97fe0fee65c7fcd1a12587d373cdc91bffade82fb8a864c50587e3d5f024a2f0",
@@ -87,7 +45,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.proposition3_corners_in_distinct_tiles_nonvacuous",
-      "justification": "PolyominoOddOrder.proposition3_corners_in_distinct_tiles proves ¬ (PolyominoOddOrder.IsTiling P a b t ∧ ¬ PolyominoOddOrder.CornersInDistinctTiles a b t) for every non-rectangular polyomino P, all integers a and b, and every 5-tuple t, directly from PolyominoOddOrder.corners_in_distinct_tiles in PolyominoOddOrder/CaseII.lean without invoking Case (I). Classical equivalence with the implication form is proved by PolyominoOddOrder.Sanity.proposition3_form_iff in PolyominoOddOrder/Sanity.lean."
+      "justification": "PolyominoOddOrder.proposition3_corners_in_distinct_tiles (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves ¬ (PolyominoOddOrder.IsTiling ∧ ¬ PolyominoOddOrder.CornersInDistinctTiles) for every non-rectangular polyomino P, all integers a and b, and every 5-tuple t. It is proved from Case (II) alone via PolyominoOddOrder.corners_in_distinct_tiles (in PolyominoOddOrder/CaseII.lean) without using Case (I), and classical equivalence with the implication form is proved by PolyominoOddOrder.Sanity.proposition3_form_iff."
     },
     {
       "id": "C4",
@@ -99,7 +57,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem21_search_bridge_nonvacuous",
-      "justification": "PolyominoOddOrder.theorem21_search_bridge takes any injective num : PolyominoOddOrder.Placement → Nat, any n : Nat (covering n = 0 vacuously since PolyominoOddOrder.IsPolyomino P implies 1 ≤ P.card), and the absence of any non-rectangular PolyominoOddOrder.IsSearchSolution num n a b w h X across PolyominoOddOrder.FamilyI, PolyominoOddOrder.FamilyH1, and PolyominoOddOrder.FamilyH2 (with PolyominoOddOrder.knownI, PolyominoOddOrder.knownH1, and PolyominoOddOrder.knownH2), and concludes that no non-rectangular polyomino P with P.card = n admits a 3-copy or 5-copy PolyominoOddOrder.IsTiling. Proved via PolyominoOddOrder.search_bridge in PolyominoOddOrder/SearchBridge.lean."
+      "justification": "PolyominoOddOrder.theorem21_search_bridge (in PolyominoOddOrder/Main.lean) takes any injective numbering num : PolyominoOddOrder.Placement → ℕ and any natural number n (covering n = 0 vacuously since PolyominoOddOrder.IsPolyomino implies nonemptiness), assumes no non-rectangular solution satisfies PolyominoOddOrder.IsSearchSolution across PolyominoOddOrder.FamilyI, PolyominoOddOrder.FamilyH1, and PolyominoOddOrder.FamilyH2 with their respective seed sets PolyominoOddOrder.knownI, PolyominoOddOrder.knownH1, and PolyominoOddOrder.knownH2, and proves that no non-rectangular n-cell polyomino tiles any PolyominoOddOrder.R with 3 or 5 copies. All five search-family predicates and box symmetries (PolyominoOddOrder.boxSymm) match the source definitions exactly."
     },
     {
       "id": "C5",
@@ -111,11 +69,11 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem8_no_nonrectangular_search_solution_nonvacuous",
-      "justification": "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution proves unconditionally for every num : PolyominoOddOrder.Placement → Nat (without injectivity) and every n : Nat (including n = 0 and 1 ≤ n ≤ 460, the latter also exported as PolyominoOddOrder.theorem8_c5t_le_460) that no non-rectangular PolyominoOddOrder.IsSearchSolution exists, via PolyominoOddOrder.IsProperSolution.toIsTiling, PolyominoOddOrder.corollaryA19_no_five_copy_tiling, and PolyominoOddOrder.theorem62_no_three_copy_tiling in PolyominoOddOrder/MaxLeanOrderSearch.lean. As noted in the informal claim ledger, the external search run and its logs are separate computational evidence not certified by Lean."
+      "justification": "PolyominoOddOrder.theorem8_no_nonrectangular_search_solution (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves for every function num : PolyominoOddOrder.Placement → ℕ (without requiring injectivity) and every natural number n (including n = 0) that no non-rectangular cell set satisfies PolyominoOddOrder.IsSearchSolution, via PolyominoOddOrder.IsProperSolution.toIsTiling, PolyominoOddOrder.corollaryA19_no_five_copy_tiling, and PolyominoOddOrder.theorem62_no_three_copy_tiling; PolyominoOddOrder.theorem8_c5t_le_460 specializes this to 1 ≤ n ≤ 460. As noted in the informal claim ledger, the parenthetical mention of the independent external program run is separate computational evidence outside Lean and is not needed by the proof."
     },
     {
       "id": "C6",
-      "is_main": false,
+      "is_main": true,
       "informal_statement": "No polyomino has order 5.",
       "lean_theorem": "PolyominoOddOrder.corollary67_no_polyomino_order_five",
       "lean_statement_sha256": "2ebd4b8b41154435d09bbb9107fca0ecb321f43991cebfd19f68309d571684c8",
@@ -123,7 +81,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollary67_no_polyomino_order_five_nonvacuous",
-      "justification": "PolyominoOddOrder.corollary67_no_polyomino_order_five proves ¬ PolyominoOddOrder.HasOrder P 5 for every PolyominoOddOrder.IsPolyomino P, where PolyominoOddOrder.HasOrder captures the least positive k satisfying PolyominoOddOrder.TilesRectangle P k. Proved in PolyominoOddOrder/MaxLeanOrderSearch.lean using PolyominoOddOrder.isRectangular_hasOrder_one for rectangular P and PolyominoOddOrder.corollaryA19_no_five_copy_tiling for non-rectangular P."
+      "justification": "PolyominoOddOrder.corollary67_no_polyomino_order_five (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves ¬ PolyominoOddOrder.HasOrder P 5 for every polyomino P (PolyominoOddOrder.IsPolyomino), where PolyominoOddOrder.HasOrder defines the least positive k for which PolyominoOddOrder.TilesRectangle P k holds. The identifier carries a documented +1 numbering offset relative to paper Corollary 66."
     },
     {
       "id": "S1",
@@ -135,7 +93,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.corollary1a_crossing_nonvacuous",
-      "justification": "PolyominoOddOrder.corollary1a_crossing matches the informal statement hypothesis for hypothesis: 2 ≤ a, 2 ≤ b, S and S' subsets of PolyominoOddOrder.R a b satisfying PolyominoOddOrder.EdgeConnected, meeting PolyominoOddOrder.leftCol, PolyominoOddOrder.rightCol, PolyominoOddOrder.bottomRow, and PolyominoOddOrder.topRow via PolyominoOddOrder.Meets, yielding PolyominoOddOrder.Meets S S'. Proved via PolyominoOddOrder.crossing in PolyominoOddOrder/Crossing.lean."
+      "justification": "PolyominoOddOrder.corollary1a_crossing (in PolyominoOddOrder/Main.lean) matches the informal statement verbatim for integers a, b >= 2, using PolyominoOddOrder.R, PolyominoOddOrder.EdgeConnected, PolyominoOddOrder.Meets, PolyominoOddOrder.leftCol, PolyominoOddOrder.rightCol, PolyominoOddOrder.bottomRow, and PolyominoOddOrder.topRow."
     },
     {
       "id": "S2",
@@ -147,7 +105,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.lemma2_no_opposite_corners_nonvacuous",
-      "justification": "Under the standing assumptions in the informal claim ledger (PolyominoOddOrder.IsPolyomino P, 2 ≤ k, PolyominoOddOrder.IsTiling P a b t), PolyominoOddOrder.lemma2_no_opposite_corners proves for every i : Fin k that t i contains neither both (0, 0) and (a - 1, b - 1) nor both (a - 1, 0) and (0, b - 1)."
+      "justification": "PolyominoOddOrder.lemma2_no_opposite_corners (in PolyominoOddOrder/Main.lean) assumes the standing hypotheses from the informal claim ledger (PolyominoOddOrder.IsPolyomino, k >= 2, integers a and b, and PolyominoOddOrder.IsTiling) and excludes both opposite corner pairs ((0, 0), (a - 1, b - 1)) and ((a - 1, 0), (0, b - 1)) from any tile."
     },
     {
       "id": "S3",
@@ -159,7 +117,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.lemma3_adjacent_corners_full_row_nonvacuous",
-      "justification": "Under the standing assumptions in the informal claim ledger (PolyominoOddOrder.IsPolyomino P, 2 ≤ k, PolyominoOddOrder.IsTiling P a b t), PolyominoOddOrder.lemma3_adjacent_corners_full_row proves that if (0, 0) ∈ t i and (a - 1, 0) ∈ t i, then (x, 0) ∈ t i for all x : Int with 0 ≤ x < a."
+      "justification": "PolyominoOddOrder.lemma3_adjacent_corners_full_row (in PolyominoOddOrder/Main.lean) assumes the standing hypotheses from the informal claim ledger (PolyominoOddOrder.IsPolyomino, k >= 2, integers a and b, and PolyominoOddOrder.IsTiling) and proves that if (0, 0) and (a - 1, 0) lie in tile t i, then (x, 0) lies in t i for every integer x with 0 <= x < a."
     },
     {
       "id": "S4",
@@ -171,7 +129,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem62_no_three_copy_tiling_nonvacuous",
-      "justification": "PolyominoOddOrder.theorem62_no_three_copy_tiling proves ¬ PolyominoOddOrder.IsTiling P a b t for every non-rectangular polyomino P, all integers a and b, and every 3-tuple t, via PolyominoOddOrder.three_copy in PolyominoOddOrder/ThreeCopy.lean, with arbitrary translated rectangles equivalent by PolyominoOddOrder.tilesTranslatedRectangle_iff."
+      "justification": "PolyominoOddOrder.theorem62_no_three_copy_tiling (in PolyominoOddOrder/Main.lean) proves ¬ PolyominoOddOrder.IsTiling for every non-rectangular polyomino P, all integers a and b, and every 3-tuple t under full grid isometries (PolyominoOddOrder.GridIso), proved independently inside Lean via PolyominoOddOrder.three_copy (in PolyominoOddOrder/ThreeCopy.lean). Translated grid rectangles are equivalent by PolyominoOddOrder.tilesTranslatedRectangle_iff."
     },
     {
       "id": "S5",
@@ -183,7 +141,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.sides_are_intervals_nonvacuous",
-      "justification": "PolyominoOddOrder.sides_are_intervals proves PolyominoOddOrder.RowInterval (t i) 0, PolyominoOddOrder.RowInterval (t i) (b - 1), PolyominoOddOrder.ColInterval (t i) 0, and PolyominoOddOrder.ColInterval (t i) (a - 1) for every PolyominoOddOrder.IsPolyomino P, k : Nat, a b : Int, PolyominoOddOrder.IsTiling P a b t, and i : Fin k in PolyominoOddOrder/CaseI.lean."
+      "justification": "PolyominoOddOrder.sides_are_intervals (in PolyominoOddOrder/CaseI.lean) matches the informal statement verbatim for every polyomino P, natural number k, integers a and b, and k-copy tiling (PolyominoOddOrder.IsTiling), proving PolyominoOddOrder.RowInterval on rows 0 and b - 1 and PolyominoOddOrder.ColInterval on columns 0 and a - 1 for every tile."
     },
     {
       "id": "S6",
@@ -195,7 +153,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.tilesTranslatedRectangle_iff_nonvacuous",
-      "justification": "PolyominoOddOrder.tilesTranslatedRectangle_iff proves the exact biconditional between existence of a k-tuple of pairwise disjoint sets congruent to P covering Finset.Ico x₀ (x₀ + a) ×ˢ Finset.Ico y₀ (y₀ + b) and existence of a k-tuple satisfying PolyominoOddOrder.IsTiling P a b t, for every P : Finset PolyominoOddOrder.Cell, k : Nat, and x₀ y₀ a b : Int."
+      "justification": "PolyominoOddOrder.tilesTranslatedRectangle_iff (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves the exact equivalence between partitioning [x0, x0 + a) x [y0, y0 + b) into k pairwise disjoint sets congruent (PolyominoOddOrder.Congruent) to P and admitting PolyominoOddOrder.IsTiling P a b t, for every finite cell set P, natural number k, and integers x0, y0, a, b."
     },
     {
       "id": "S7",
@@ -206,7 +164,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "PolyominoOddOrder.disconnected_five_copy_witness is a closed ground theorem proving ¬ PolyominoOddOrder.EdgeConnected PolyominoOddOrder.discProto, ¬ PolyominoOddOrder.IsRectangular PolyominoOddOrder.discProto, PolyominoOddOrder.IsTiling PolyominoOddOrder.discProto 5 6 PolyominoOddOrder.discTiles, and PolyominoOddOrder.CornersInDistinctTiles 5 6 PolyominoOddOrder.discTiles."
+      "justification": "PolyominoOddOrder.disconnected_five_copy_witness (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves all four conjuncts for the concrete 6-cell set PolyominoOddOrder.discProto and 5-tuple PolyominoOddOrder.discTiles: ¬ PolyominoOddOrder.EdgeConnected, ¬ PolyominoOddOrder.IsRectangular, PolyominoOddOrder.IsTiling on PolyominoOddOrder.R 5 6, and PolyominoOddOrder.CornersInDistinctTiles. It has zero outer binders."
     },
     {
       "id": "S8",
@@ -218,7 +176,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.isRectangular_hasOrder_one_nonvacuous",
-      "justification": "PolyominoOddOrder.isRectangular_hasOrder_one proves PolyominoOddOrder.HasOrder P 1 for every P satisfying PolyominoOddOrder.IsPolyomino P and PolyominoOddOrder.IsRectangular P."
+      "justification": "PolyominoOddOrder.isRectangular_hasOrder_one (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves PolyominoOddOrder.HasOrder P 1 for every finite cell set P satisfying PolyominoOddOrder.IsPolyomino and PolyominoOddOrder.IsRectangular."
     },
     {
       "id": "S9",
@@ -230,7 +188,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.isRectangular_of_hasOrder_one_nonvacuous",
-      "justification": "PolyominoOddOrder.isRectangular_of_hasOrder_one proves PolyominoOddOrder.IsRectangular P from PolyominoOddOrder.HasOrder P 1 for every P : Finset PolyominoOddOrder.Cell."
+      "justification": "PolyominoOddOrder.isRectangular_of_hasOrder_one (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves PolyominoOddOrder.IsRectangular P from PolyominoOddOrder.HasOrder P 1 for any finite cell set P (including the empty set), matching the informal claim ledger verbatim."
     },
     {
       "id": "S10",
@@ -242,7 +200,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.hasOrder_ne_three_nonvacuous",
-      "justification": "PolyominoOddOrder.hasOrder_ne_three proves ¬ PolyominoOddOrder.HasOrder P 3 for every PolyominoOddOrder.IsPolyomino P, using PolyominoOddOrder.isRectangular_hasOrder_one and PolyominoOddOrder.theorem62_no_three_copy_tiling in PolyominoOddOrder/MaxLeanOrderSearch.lean."
+      "justification": "PolyominoOddOrder.hasOrder_ne_three (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves ¬ PolyominoOddOrder.HasOrder P 3 for every polyomino P (PolyominoOddOrder.IsPolyomino), combining PolyominoOddOrder.isRectangular_hasOrder_one and PolyominoOddOrder.theorem62_no_three_copy_tiling."
     },
     {
       "id": "S11",
@@ -253,7 +211,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "PolyominoOddOrder.monomino_hasOrder_one is a closed ground theorem proving PolyominoOddOrder.HasOrder PolyominoOddOrder.monomino 1, where PolyominoOddOrder.monomino is {(0, 0)}."
+      "justification": "PolyominoOddOrder.monomino_hasOrder_one (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves PolyominoOddOrder.HasOrder PolyominoOddOrder.monomino 1, where PolyominoOddOrder.monomino is {(0, 0)}. It has zero outer binders."
     },
     {
       "id": "S12",
@@ -264,7 +222,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "PolyominoOddOrder.lTromino_hasOrder_two is a closed ground theorem proving PolyominoOddOrder.HasOrder PolyominoOddOrder.lTromino 2, where PolyominoOddOrder.lTromino is {(0, 0), (1, 0), (0, 1)}."
+      "justification": "PolyominoOddOrder.lTromino_hasOrder_two (in PolyominoOddOrder/MaxLeanOrderSearch.lean) proves PolyominoOddOrder.HasOrder PolyominoOddOrder.lTromino 2, where PolyominoOddOrder.lTromino is {(0, 0), (1, 0), (0, 1)}. It has zero outer binders."
     },
     {
       "id": "S13",
@@ -276,7 +234,7 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.theorem8_c5t_le_460_nonvacuous",
-      "justification": "PolyominoOddOrder.theorem8_c5t_le_460 proves ¬ ∃ a b w h X, PolyominoOddOrder.IsSearchSolution num n a b w h X ∧ ¬ PolyominoOddOrder.IsRectangular X for every num : PolyominoOddOrder.Placement → Nat and every n : Nat with 1 ≤ n ≤ 460, by specialization from PolyominoOddOrder.theorem8_no_nonrectangular_search_solution."
+      "justification": "PolyominoOddOrder.theorem8_c5t_le_460 (in PolyominoOddOrder/MaxLeanOrderSearch.lean) matches the informal statement verbatim for every function num : PolyominoOddOrder.Placement → ℕ and every natural number n with 1 <= n <= 460, ruling out any non-rectangular cell set satisfying PolyominoOddOrder.IsSearchSolution."
     },
     {
       "id": "S14",
@@ -288,7 +246,49 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "PolyominoOddOrder.Sanity.search_families_empty_small_nonvacuous",
-      "justification": "PolyominoOddOrder.search_families_empty_small proves emptiness of PolyominoOddOrder.FamilyI 5, PolyominoOddOrder.FamilyH1 5, PolyominoOddOrder.FamilyH2 5, PolyominoOddOrder.FamilyH1 3, and PolyominoOddOrder.FamilyH2 3 for every num : PolyominoOddOrder.Placement → Nat, every n ≤ 2, and all a b w h : Int."
+      "justification": "PolyominoOddOrder.search_families_empty_small (in PolyominoOddOrder/MaxLeanOrderSearch.lean) matches the informal statement verbatim, proving that for every function num : PolyominoOddOrder.Placement → ℕ, every natural number n <= 2, and all integers a, b, w, h, none of PolyominoOddOrder.FamilyI (at k = 5), PolyominoOddOrder.FamilyH1 (at k = 5 and k = 3), or PolyominoOddOrder.FamilyH2 (at k = 5 and k = 3) is satisfied by any placement tuple."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PolyominoOddOrder.FamilyH1",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 437 of Challenge.lean: the subtractions b - 1, a + h - 1, a - h, and b - a in PolyominoOddOrder.FamilyH1 operate on integers (a, b, h in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.FamilyH2",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 478 of Challenge.lean: the subtractions a + h - 1, b - h, b - 2, a - h, and b - a - 1 in PolyominoOddOrder.FamilyH2 operate on integers (a, b, w, h in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.FamilyI",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 402 of Challenge.lean: the subtraction w + h - 1 in PolyominoOddOrder.FamilyI operates on integers (w, h in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.boxSymm",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 302 of Challenge.lean: the subtractions w - 1 - c.1 and h - 1 - c.2 in PolyominoOddOrder.boxSymm operate on integers (w, h in Z and c in PolyominoOddOrder.Cell), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.corner",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 163 of Challenge.lean: the subtractions a - 1 and b - 1 in PolyominoOddOrder.corner operate on integers (a, b in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.lemma2_no_opposite_corners",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 230 of Challenge.lean: the subtractions a - 1 and b - 1 in PolyominoOddOrder.lemma2_no_opposite_corners operate on integers (a, b in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.lemma3_adjacent_corners_full_row",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 246 of Challenge.lean: the subtraction a - 1 in PolyominoOddOrder.lemma3_adjacent_corners_full_row operates on integers (a in Z), not on natural numbers; no truncating natural-number subtraction occurs."
+    },
+    {
+      "declaration": "PolyominoOddOrder.sides_are_intervals",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive at line 698 of Challenge.lean: the subtractions b - 1 and a - 1 in PolyominoOddOrder.sides_are_intervals operate on integers (a, b in Z), not on natural numbers; no truncating natural-number subtraction occurs."
     }
   ]
 }

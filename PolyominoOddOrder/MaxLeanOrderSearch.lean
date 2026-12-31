@@ -23,7 +23,7 @@ Pure-kernel Lean 4 formalizations (`0 sorry`, `0 native_decide`, standard axioms
    cell count `n : ℕ` (and in particular for `1 ≤ n ≤ 460`), no tuple of the
    five search families `I(5)`, `H1(5)`, `H2(5)`, `H1(3)`, `H2(3)` has a proper
    solution that is not a rectangle (`theorem8_no_nonrectangular_search_solution`,
-   `theorem8_c5t_le_460`), together with `search_families_empty_small` (`n = 1, 2`)
+   `theorem8_c5t_le_460`), together with `search_families_empty_small` (`n ≤ 2`)
    and the full written-proof reductions to `H1(k)` and `H2(k)`
    (`familyH1_of_typeH1`, `familyH2_of_typeH2`).
 3. **Propositions 3–6 (`thm:corners`, `thm:intervals`, `thm:corner-sides`,
@@ -300,7 +300,7 @@ theorem theorem8_c5t_le_460 (num : Placement → ℕ) (n : ℕ) (_hn1 : 1 ≤ n)
       IsSearchSolution num n a b w h X ∧ ¬ IsRectangular X :=
   theorem8_no_nonrectangular_search_solution num n
 
-/-- For `n = 1` or `n = 2`, all five search
+/-- For `n ≤ 2`, all five search
 families are empty (`w ≥ 2`, `h ≥ 2`, and `n ≥ 3` are forced). -/
 theorem search_families_empty_small (num : Placement → ℕ) (n : ℕ) (hn : n ≤ 2)
     (a b w h : ℤ) :

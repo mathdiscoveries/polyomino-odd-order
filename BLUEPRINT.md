@@ -6,9 +6,9 @@ and which unit owned which file. Every statement is now proved: 36 files, 989
 nodes, 0 open (`tools/stats.py .`); the first two increments are 20 files and
 561 of those nodes. The plan is kept as the record
 of the campaign; the sizes in section 6 are the estimates made before the
-proofs, about 27,000 lines, against the 15,971 lines that were written for the
+proofs, about 27,000 lines, against the 15,971 lines (currently 16,008 lines with license headers and later edits) that were written for the
 first two increments (with the nine-statement `Main.lean`). For the third, section
-11.4 estimated about 9,250 lines for the case units; its 16 files have 11,141
+11.4 estimated about 9,250 lines for the case units; its 16 files have 11,141 (currently 11,210 with license headers and later edits)
 lines in all.
 
 The third increment (case (I) of five copies: Theorem A18 and Corollary A19) is
@@ -125,7 +125,7 @@ a proof changes `sources_sha256` of `fidelity.json`, which covers all `.lean`
 files of the library, so it is recomputed after the last merge and before the
 final `check-lean -f` (which refuses a stale value).
 
-Palomar's limits: every file starts with `module` (checked by `tools/stats.py`),
+Palomar's limits: every file has a `module` header after its copyright/license comment (note `tools/stats.py` currently checks `startswith('module\n')` and rejects the 5-line Apache copyright header on the 36 files it checks),
 and no file may pass 10,000 lines; the largest estimate below is about 4,400.
 
 ## 3. The reports' words in Lean
