@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino (Full Pure-Kernel Lean 4 Formalization)"
+title: "Nonexistence of polyominoes of order five"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

@@ -1,4 +1,4 @@
-# No Rectangle Is Tiled by Five Congruent Copies of a Non-Rectangular Polyomino
+# Nonexistence of polyominoes of order five
 
 Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of **all 4 of 4 main results** (**5 of 5** abstract claims, **20** compared theorems, re-exported by `Solution.lean` and selected in `comparator.json` for the Palomar Comparator comparison that follows submission, with `Challenge.lean` intentionally holding `sorry` placeholders per the Palomar Comparator interface, and **66 of 66** numbered paper claims across **1,072** declarations explicitly listed in `PolyominoOddOrder/Verify.lean`; `0 sorry` in `Solution.lean` and library modules, `0 native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only). The completed local comparison recorded in `PolyominoOddOrder/receipt.json` is of the library root `PolyominoOddOrder` against `Challenge.lean`: 20 theorems and 57 definitions, with no mismatch.
 
